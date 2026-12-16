@@ -84,3 +84,7 @@ Verified on 2 Nov 2026 (details in [QA.md](QA.md)):
 - The live site (checked 2 Nov 2026, after the languages went live): all 342 sitemap pages load in their own language, every app route and web manifest works in all six, the security headers apply, map tiles load at phone size, and the app logs no console errors.
 
 Still to do on real hardware: installing to an iPhone Home Screen and on an Android phone, safe areas, and the Safari keyboard check. QA.md has the checklist.
+
+## Data credits
+
+The 2,045 OpenStreetMap places, the streets and the area boundaries are © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) and available under the [Open Database License (ODbL)](https://opendatacommons.org/licenses/odbl/). They are in `data/raw/` (the snapshot) and in the files built from it: `src/data/venues.json`, `src/data/areas.json` and `data/review/`. The app's map uses OpenStreetMap's tiles and shows the same credit.
