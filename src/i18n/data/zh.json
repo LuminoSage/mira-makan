@@ -1,0 +1,241 @@
+{
+  "kurasi-499-restoran": {
+    "deskripsi": "位于 Jalan A. Yani 的清真中餐馆。招牌菜有 499 炒饭、粿条和芙蓉蛋。",
+    "signature": "499 炒饭（Nasi goreng 499）",
+    "hargaTeks": "人均 Rp 50–100k（Google 地图）"
+  },
+  "kurasi-al-jazeerah-signature": {
+    "deskripsi": "位于 Jalan Ternate 的中东餐厅。菜单有 mandhi 饭、kabsah 饭、kebuli 饭和中东特色小吃。",
+    "signature": "mandhi 饭、kabsah 饭和 kebuli 饭（香料米饭）",
+    "hargaTeks": "Maqlubah 每份 Rp 150–200k（2026年5月菜单照片）"
+  },
+  "kurasi-ali-baba-restoran": {
+    "deskripsi": "位于 Jalan Karapitan 的巴基斯坦餐厅，靠近 Jalan Buah Batu。",
+    "hargaTeks": "人均 Rp 100–125k（Google 地图）"
+  },
+  "kurasi-angkringan-teteh": {
+    "deskripsi": "Jalan Braga 上的现代风 angkringan（爪哇街边小吃摊），傍晚营业到深夜。除了 angkringan 小吃，还有巽他家常菜，常有音乐表演。",
+    "signature": "巽他家常菜：椰浆蔬菜（sayur lodeh）、咸 sepat 鱼、炸鸡",
+    "hargaTeks": "人均 Rp 25–50k（Google 地图）"
+  },
+  "kurasi-ayam-gepuk-nuklir-telkom": {
+    "deskripsi": "在 Telkom 大学对面、2 号门附近的 Pujasera 美食广场。供应 ayam gepuk（拍扁的炸鸡）套餐，配米饭、豆腐和天贝，外加辣参巴酱。",
+    "signature": "ayam gepuk 套餐配辣参巴酱",
+    "hargaTeks": "人均 Rp 25k 以内（Google 地图）"
+  },
+  "kurasi-ayam-kremes-sambal-mangga-telkom": {
+    "deskripsi": "在 Telkom 大学对面的 Pujasera 美食广场。ayam kremes（裹脆屑的炸鸡）配酸甜辣的芒果参巴酱；也有鸡皮串、鸡肝鸡胗和鸡肠。",
+    "signature": "ayam kremes 配芒果参巴酱",
+    "hargaTeks": "人均 Rp 25k 以内（Google 地图）"
+  },
+  "kurasi-bakeslane": {
+    "deskripsi": "位于 Jl. Imam Bonjol 的面包店，入选 What's New Indonesia 的万隆人气面包店榜单。",
+    "hargaTeks": "人均 Rp 50–75k（Google 地图）"
+  },
+  "kurasi-bento-kopi-telkom": {
+    "deskripsi": "Bento Kopi 在 Sukapura 的 Jl. Mengger 分店，靠近 Telkom 校园。营业到凌晨 1 点。",
+    "hargaTeks": "人均 Rp 25–50k（Google 地图）"
+  },
+  "kurasi-bornga-bandung": {
+    "deskripsi": "位于 Jalan Dr. Rajiman 的韩式烤肉餐厅，有可预订的 VIP 包间，适合特别场合。",
+    "signature": "韩式烤肉",
+    "hargaTeks": "主菜 Rp 108–120k（2025年5月菜单照片）"
+  },
+  "kurasi-braci-bandung": {
+    "deskripsi": "位于 Jalan Sulanjana 的休闲高级餐厅，融合意大利、亚洲和西式风格，适合特别场合。",
+    "hargaTeks": "主菜 Rp 59–220k++（2026年6月菜单照片）"
+  },
+  "kurasi-braga-permai": {
+    "deskripsi": "Jalan Braga 上一家充满旧时光氛围的老字号餐厅。菜单有荷兰小松饼（poffertjes）、炸肉丸（bitterballen）和牛排等欧式经典，也有炒饭和沙爹。设有露台，周末常有音乐表演。",
+    "signature": "荷兰小松饼（poffertjes）",
+    "hargaTeks": "主菜 Rp 80–270k（2026年10月菜单照片）"
+  },
+  "kurasi-cafe-dpakar": {
+    "deskripsi": "位于 Dago Pakar 的咖啡馆，以自然环境闻名。周末开门更早。",
+    "hargaTeks": "人均 Rp 25–50k（Google 地图）"
+  },
+  "kurasi-chicken-katsuna-telkom": {
+    "deskripsi": "在 Telkom 大学对面 Pujasera 美食广场的小摊。专做日式炸鸡排和盖饭：各种酱汁的炸鸡排饭、炸鸡排套餐，还有汉堡。",
+    "signature": "日式炸鸡排和盖饭",
+    "hargaTeks": "人均 Rp 25k 以内（Google 地图）"
+  },
+  "kurasi-dago-panyawangan": {
+    "deskripsi": "位于 Jalan Ir. H. Juanda（Dago）的宽敞巽他餐厅，适合多人聚餐。巽他特色菜：古拉米鱼、椰丝香料鸡（ayam serundeng）、oncom 拌饭（nasi tutug oncom）、万隆 soto 汤、炒空心菜。",
+    "signature": "古拉米鱼和椰丝香料鸡",
+    "hargaTeks": "人均 Rp 75–100k（Google 地图）"
+  },
+  "kurasi-diagram-coffee-space": {
+    "deskripsi": "位于 Jl. Telekomunikasi 的咖啡店，离 Telkom 校园仅一步之遥。可以到店，也可以在线点单。",
+    "hargaTeks": "人均 Rp 25–50k（Google 地图）"
+  },
+  "kurasi-doroti": {
+    "deskripsi": "位于 Jl. Gempol Wetan 的面包店，以多种口味的盐面包闻名。也有菠萝包、咖喱面包、日式吐司和蛋糕。",
+    "signature": "多种口味的盐面包",
+    "hargaTeks": "人均 Rp 25–50k（Google 地图）"
+  },
+  "kurasi-fong-sheng-paskal": {
+    "deskripsi": "位于 Paskal Hyper Square 的港式面食和点心店。从早上营业到凌晨 3 点。",
+    "signature": "港式面",
+    "hargaTeks": "面和饭 Rp 32–35k（2025年7月菜单照片）"
+  },
+  "kurasi-golden-bay-seafood": {
+    "deskripsi": "位于 Jalan Riau 的活海鲜餐厅。有新加坡辣椒蟹、蒜蓉蒸生蚝和海鲜豆腐煲。",
+    "signature": "新加坡辣椒蟹"
+  },
+  "kurasi-hdl-293-seafood": {
+    "deskripsi": "位于 Jalan Cilaki 的老牌海鲜餐厅，海鲜菜品齐全，适合家庭聚餐。"
+  },
+  "kurasi-jalaseafood-lengkong": {
+    "deskripsi": "倒在桌上吃的海鲜（seafood tumpah）：螃蟹、虾和贝类，可选辣味巴东酱、咸蛋黄酱或黑胡椒酱。",
+    "signature": "倒桌海鲜（seafood tumpah）",
+    "hargaTeks": "人均 Rp 50–200k（Google 地图）"
+  },
+  "kurasi-joseon-korean-chicken-telkom": {
+    "deskripsi": "在 Telkom 大学对面的 Pujasera 美食广场。鸡肉饭配韩式酱汁，可选原味、芝士、柚子蛋黄酱或烧烤酱。",
+    "signature": "韩式酱汁鸡肉饭"
+  },
+  "kurasi-jung-chan-dining": {
+    "deskripsi": "据称是印尼第一家韩式高级餐厅，主打发酵食材。只有六个座位，最好提前预约。",
+    "signature": "以发酵食材为主的韩国菜",
+    "hargaTeks": "人均 Rp 250k 以上（Google 地图）"
+  },
+  "kurasi-karbon-dago-pakar": {
+    "deskripsi": "位于 Resort Dago Pakar 的高级餐饮体验，以明火烹饪为主，包括炭烤肉类。",
+    "signature": "明火烤肉",
+    "hargaTeks": "人均 Rp 250k 以上（Google 地图）"
+  },
+  "kurasi-kedai-sinai-adventure": {
+    "deskripsi": "位于 Telkom 大学环岛后面的咖啡馆。主打咖啡和茶，不是正餐。室内是复古风；没有空调，但依然凉爽。"
+  },
+  "kurasi-kepiting-chef-epi-pasteur": {
+    "deskripsi": "位于 Jalan Pasteur 的海鲜餐厅，以螃蟹闻名；虾卷也很受推荐。",
+    "signature": "螃蟹和虾卷",
+    "hargaTeks": "人均 Rp 100–250k（Google 地图）"
+  },
+  "kurasi-kitchen-korea": {
+    "deskripsi": "位于 Jalan Surya Sumantri 的韩国餐厅。据 Kumparan 报道，价格实惠，特别适合学生。",
+    "signature": "泡菜和 mujigae daebak",
+    "hargaTeks": "人均 Rp 25k 以内（Google 地图）"
+  },
+  "kurasi-kopi-laka-laka-telkom": {
+    "deskripsi": "位于 Jl. Telekomunikasi Raya 的咖啡店，就在 BNI 银行旁边，靠近 Telkom 校园。"
+  },
+  "kurasi-kopi-selasar-sunaryo": {
+    "deskripsi": "位于 Bukit Pakar Timur 的 Selasar Sunaryo 艺术空间内的咖啡店。喝杯咖啡，顺便逛逛美术馆。",
+    "hargaTeks": "人均 Rp 25–50k（Google 地图）"
+  },
+  "kurasi-kopi-toko-djawa-braga": {
+    "deskripsi": "位于 Jalan Braga 历史建筑中的咖啡店。环境安静，适合在咖啡馆办公或悠闲吃早餐。",
+    "signature": "印尼各地的单一产地咖啡",
+    "hargaTeks": "Rp 25–55k"
+  },
+  "kurasi-korean-house-bandung": {
+    "deskripsi": "位于 Jalan Sukajadi 的韩国餐厅，有室内座位和露天花园。提供韩式烤肉套餐。",
+    "signature": "韩式烤肉套餐"
+  },
+  "kurasi-latteria-gelato-paskal": {
+    "deskripsi": "位于 Paskal Hyper Square 的意式冰淇淋店，口味不只有经典款。逛街后来这里歇歇脚正好。"
+  },
+  "kurasi-luxury-fusion-bandung": {
+    "deskripsi": "位于 Jalan Asia Afrika，餐厅、开放式厨房、酒吧和休息区集于一体。菜式为融合菜：现代技法搭配跨文化风味。",
+    "signature": "龙虾叻沙和鱿鱼炒饭",
+    "hargaTeks": "人均 Rp 200–225k（Google 地图）"
+  },
+  "kurasi-ma-uneh-setiabudi": {
+    "deskripsi": "位于 Jl. Dr. Setiabudi 的巽他餐馆，从早到晚营业。"
+  },
+  "kurasi-matbakhi-arabian-food": {
+    "deskripsi": "位于 Jalan Talaga Bodas 的阿拉伯餐厅。有 kebuli 饭、山羊肉 mandhi 饭和库纳法；环境舒适，适合大家庭。",
+    "signature": "kebuli 饭和山羊肉 mandhi 饭",
+    "hargaTeks": "主菜 Rp 65–90k（官方菜单）"
+  },
+  "kurasi-matsuri-jiro": {
+    "deskripsi": "位于 Jalan Setiabudi 的日本料理店，有榻榻米包间。有下酒小菜、大阪烧、刺身和家庭套餐。",
+    "signature": "大阪烧和刺身",
+    "hargaTeks": "人均 Rp 100–250k（Google 地图）"
+  },
+  "kurasi-midori-bandung": {
+    "deskripsi": "安静的日本料理店，日式装潢。菜单从寿司、涮涮锅、烤鱼、日式咖喱到拉面都有。",
+    "signature": "寿司、涮涮锅和拉面",
+    "hargaTeks": "人均 Rp 75–200k（Google 地图）"
+  },
+  "kurasi-mmbs-restaurant": {
+    "deskripsi": "位于 Jalan Pelesiran 的现代巽他高级餐厅，只有 16 个座位，采用随心付费制。",
+    "hargaTeks": "随心付费；顾客反馈人均 Rp 175–200k（Google 地图）"
+  },
+  "kurasi-nasi-bancakan": {
+    "deskripsi": "自助式巽他餐馆：菜自己夹，从咸鱼、炸鸡到酸菜汤（sayur asem），配现做的参巴辣酱（sambal dadak）。午餐时间通常人很多。",
+    "signature": "巽他自助餐配现做参巴辣酱",
+    "hargaTeks": "人均 Rp 25–50k"
+  },
+  "kurasi-nichi-izakaya": {
+    "deskripsi": "位于 Jalan Sumbawa 的居酒屋，氛围温馨，装潢很有特色。据顾客说，这里的粥最好吃。",
+    "signature": "招牌粥",
+    "hargaTeks": "人均 Rp 75–200k（Google 地图）"
+  },
+  "kurasi-pancong-balap": {
+    "deskripsi": "位于 Jl. Sukapura 的 pancong（印尼椰子松饼）店，靠近校园。从中午营业到凌晨 3 点，深夜饿了的救星。",
+    "hargaTeks": "人均 Rp 25k 以内（Google 地图）"
+  },
+  "kurasi-parit-9-seafood": {
+    "deskripsi": "位于 Jalan Anggrek 的平价海鲜餐厅。招牌菜是新加坡酱螃蟹。",
+    "signature": "新加坡酱螃蟹",
+    "hargaTeks": "人均 Rp 50–200k（Google 地图）"
+  },
+  "kurasi-peach-of-cake": {
+    "deskripsi": "位于 Jl. Karangsari 的甜品咖啡馆，韩式装饰风格。有切块蛋糕、提拉米苏、派、可颂和饼干。",
+    "signature": "切块蛋糕和提拉米苏",
+    "hargaTeks": "人均 Rp 50–75k"
+  },
+  "kurasi-plataran-bandung": {
+    "deskripsi": "位于 Jalan Diponegoro 的高级餐厅，供应来自多个国家的传统佳肴。",
+    "hargaTeks": "人均 Rp 250k 以上（Google 地图）"
+  },
+  "kurasi-rui-bandung": {
+    "deskripsi": "位于 Jalan Bahureksa 的日本料理店，优雅又适合家庭；无论随意用餐还是特别场合都合适。",
+    "hargaTeks": "人均 Rp 100–250k（Google 地图）"
+  },
+  "kurasi-saisan-teppan-izakaya": {
+    "deskripsi": "位于 Jalan Dago 的铁板烧和居酒屋，氛围奢华。",
+    "signature": "铁板烧和炭火烧烤"
+  },
+  "kurasi-santung-restaurant": {
+    "deskripsi": "位于 Jalan Cibadak 的清真中餐馆，创立于 1972 年。以馄饨和甜酱油拌面（yamien）闻名。",
+    "signature": "馄饨和甜酱油拌面",
+    "hargaTeks": "人均 Rp 25–75k（Google 地图）"
+  },
+  "kurasi-sincere-paskal": {
+    "deskripsi": "选择很多的蛋糕店，从小块蛋糕到生日蛋糕都有。常被推荐的是韩式草莓奶油蛋糕。环境舒适，适合聚会。",
+    "signature": "韩式草莓奶油蛋糕",
+    "hargaTeks": "人均 Rp 25–50k（Google 地图）"
+  },
+  "kurasi-smulbits": {
+    "deskripsi": "位于 Surapati Core 的甜品店兼烘焙工作室。有蛋糕、饼干、司康、法式咸派和咖啡，有时还有蛋糕装饰课。常常满座，最好先预约。",
+    "signature": "味噌巴斯克芝士蛋糕",
+    "hargaTeks": "蛋糕每块 Rp 35–45k"
+  },
+  "kurasi-spice-affair": {
+    "deskripsi": "位于 Jalan Sukajadi 的印度餐厅，2018 年开业。以玛莎拉多萨等南印度菜闻名。",
+    "signature": "玛莎拉多萨、idli sambar、pani puri",
+    "hargaTeks": "人均 Rp 100–250k（Google 地图）"
+  },
+  "kurasi-the-deli-bakes-pudak": {
+    "deskripsi": "甜品咖啡馆，室内外空间温馨宽敞。招牌是巴斯克芝士蛋糕、可露丽和麻糬芝士蛋糕。常常客满，有时还要排候位。",
+    "signature": "巴斯克芝士蛋糕",
+    "hargaTeks": "人均 Rp 50–100k"
+  },
+  "kurasi-the-stone-cafe": {
+    "deskripsi": "位于 Dago 高处的休闲露天餐厅，三层楼建筑，景色优美。菜式为国际料理。",
+    "hargaTeks": "主菜 Rp 60–240k（2026年1月菜单照片）"
+  },
+  "kurasi-winglok-braga": {
+    "deskripsi": "Jalan Braga 上的港式点心，24 小时营业。",
+    "signature": "港式点心",
+    "hargaTeks": "人均 Rp 50–75k（Google 地图）"
+  },
+  "kurasi-winglok-sukajadi": {
+    "deskripsi": "Winglok 的 Jalan Sukajadi 分店：港式点心，24 小时营业。",
+    "signature": "港式点心",
+    "hargaTeks": "主菜 Rp 35–55k（2026年8月菜单照片）"
+  }
+}

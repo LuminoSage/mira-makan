@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- viewport-fit=cover for safe areas; zoom stays enabled on purpose (accessibility). -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <!-- Home page values. The build gives each screen and language its own copy with its own values and canonical link (scripts/build-place-pages.ts); inside the app, src/hooks/usePageMeta.ts keeps them in step. -->
+    <title>Mira Makan — Cari Tempat Makan di Bandung</title>
+    <meta name="description" content="Bingung mau makan di mana di Bandung? Pilih dari 2.000+ tempat makan: filter rasa, masakan, harga dan area, atau biar roulette yang milihin." />
+    <!-- Google Search Console ownership check for https://mira-makan.netlify.app/ (keep it, or Search Console loses access). -->
+    <meta name="google-site-verification" content="cY31vFpvcgJgBcyD9NmRuERnCZyEY6GOJMcScgCpxXg" />
+    <!-- Link previews (WhatsApp, Instagram, X) read these without running the app. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Mira Makan" />
+    <meta property="og:locale" content="id_ID" />
+    <meta property="og:title" content="Mira Makan — Cari Tempat Makan di Bandung" />
+    <meta property="og:description" content="Bingung mau makan di mana di Bandung? Pilih dari 2.000+ tempat makan: filter rasa, masakan, harga dan area, atau biar roulette yang milihin." />
+    <meta property="og:url" content="https://mira-makan.netlify.app/" />
+    <meta property="og:image" content="https://mira-makan.netlify.app/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Mira Makan: cabai kecil di atas piring, aplikasi cari tempat makan di Bandung" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <!-- Structured data for search engines. Not executable, so the CSP (script-src 'self') doesn't apply. -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://mira-makan.netlify.app/#website",
+            "name": "Mira Makan",
+            "url": "https://mira-makan.netlify.app/",
+            "inLanguage": "id-ID",
+            "description": "Aplikasi kecil untuk memutuskan mau makan di mana di Bandung."
+          },
+          {
+            "@type": "WebApplication",
+            "name": "Mira Makan",
+            "url": "https://mira-makan.netlify.app/",
+            "applicationCategory": "LifestyleApplication",
+            "operatingSystem": "iOS, Android, Windows, macOS",
+            "browserRequirements": "Requires JavaScript",
+            "inLanguage": "id-ID",
+            "isAccessibleForFree": true,
+            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "IDR" },
+            "description": "Pilih tempat makan di Bandung dari 2.000+ tempat: filter rasa, masakan, harga per orang dan area, roulette \"Laper apa hari ini?\", daftar Mau coba, dan bagi tagihan."
+          }
+        ]
+      }
+    </script>
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#FBF7F0" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#1E1714" media="(prefers-color-scheme: dark)" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
+    <!-- Opaque 180×180 PNG; iOS prefers it over manifest icons. -->
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <!-- Legacy home-screen web app support (iOS 16.4–18). -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Mira Makan" />
+    <!-- Content draws under the status bar; .status-bar-backdrop keeps it readable in both themes. -->
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="format-detection" content="telephone=no" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>Mira Makan butuh JavaScript supaya bisa jalan.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

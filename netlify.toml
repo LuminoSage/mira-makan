@@ -1,0 +1,267 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "24"
+
+# Static pages for the curated places, in every language (scripts/build-place-pages.ts).
+# Indonesian has no prefix; the others live under /en, /su, /zh, /ko, /ja.
+[[redirects]]
+  from = "/tempat"
+  to = "/tempat.html"
+  status = 200
+
+[[redirects]]
+  from = "/tempat/:slug"
+  to = "/tempat/:slug.html"
+  status = 200
+
+[[redirects]]
+  from = "/en/tempat"
+  to = "/en/tempat.html"
+  status = 200
+
+[[redirects]]
+  from = "/en/tempat/:slug"
+  to = "/en/tempat/:slug.html"
+  status = 200
+
+[[redirects]]
+  from = "/su/tempat"
+  to = "/su/tempat.html"
+  status = 200
+
+[[redirects]]
+  from = "/su/tempat/:slug"
+  to = "/su/tempat/:slug.html"
+  status = 200
+
+[[redirects]]
+  from = "/zh/tempat"
+  to = "/zh/tempat.html"
+  status = 200
+
+[[redirects]]
+  from = "/zh/tempat/:slug"
+  to = "/zh/tempat/:slug.html"
+  status = 200
+
+[[redirects]]
+  from = "/ko/tempat"
+  to = "/ko/tempat.html"
+  status = 200
+
+[[redirects]]
+  from = "/ko/tempat/:slug"
+  to = "/ko/tempat/:slug.html"
+  status = 200
+
+[[redirects]]
+  from = "/ja/tempat"
+  to = "/ja/tempat.html"
+  status = 200
+
+[[redirects]]
+  from = "/ja/tempat/:slug"
+  to = "/ja/tempat/:slug.html"
+  status = 200
+
+# Each app screen has its own copy of index.html (its head names that screen),
+# in every language. The add and edit screens under /tersimpan use Tersimpan's.
+[[redirects]]
+  from = "/jelajahi"
+  to = "/jelajahi.html"
+  status = 200
+
+[[redirects]]
+  from = "/peta"
+  to = "/peta.html"
+  status = 200
+
+[[redirects]]
+  from = "/tersimpan"
+  to = "/tersimpan.html"
+  status = 200
+
+[[redirects]]
+  from = "/tersimpan/*"
+  to = "/tersimpan.html"
+  status = 200
+
+[[redirects]]
+  from = "/en/jelajahi"
+  to = "/en/jelajahi.html"
+  status = 200
+
+[[redirects]]
+  from = "/en/peta"
+  to = "/en/peta.html"
+  status = 200
+
+[[redirects]]
+  from = "/en/tersimpan"
+  to = "/en/tersimpan.html"
+  status = 200
+
+[[redirects]]
+  from = "/en/tersimpan/*"
+  to = "/en/tersimpan.html"
+  status = 200
+
+[[redirects]]
+  from = "/su/jelajahi"
+  to = "/su/jelajahi.html"
+  status = 200
+
+[[redirects]]
+  from = "/su/peta"
+  to = "/su/peta.html"
+  status = 200
+
+[[redirects]]
+  from = "/su/tersimpan"
+  to = "/su/tersimpan.html"
+  status = 200
+
+[[redirects]]
+  from = "/su/tersimpan/*"
+  to = "/su/tersimpan.html"
+  status = 200
+
+[[redirects]]
+  from = "/zh/jelajahi"
+  to = "/zh/jelajahi.html"
+  status = 200
+
+[[redirects]]
+  from = "/zh/peta"
+  to = "/zh/peta.html"
+  status = 200
+
+[[redirects]]
+  from = "/zh/tersimpan"
+  to = "/zh/tersimpan.html"
+  status = 200
+
+[[redirects]]
+  from = "/zh/tersimpan/*"
+  to = "/zh/tersimpan.html"
+  status = 200
+
+[[redirects]]
+  from = "/ko/jelajahi"
+  to = "/ko/jelajahi.html"
+  status = 200
+
+[[redirects]]
+  from = "/ko/peta"
+  to = "/ko/peta.html"
+  status = 200
+
+[[redirects]]
+  from = "/ko/tersimpan"
+  to = "/ko/tersimpan.html"
+  status = 200
+
+[[redirects]]
+  from = "/ko/tersimpan/*"
+  to = "/ko/tersimpan.html"
+  status = 200
+
+[[redirects]]
+  from = "/ja/jelajahi"
+  to = "/ja/jelajahi.html"
+  status = 200
+
+[[redirects]]
+  from = "/ja/peta"
+  to = "/ja/peta.html"
+  status = 200
+
+[[redirects]]
+  from = "/ja/tersimpan"
+  to = "/ja/tersimpan.html"
+  status = 200
+
+[[redirects]]
+  from = "/ja/tersimpan/*"
+  to = "/ja/tersimpan.html"
+  status = 200
+
+# Every other address in each language (its home page included) gets that
+# language's index.html; the app handles the route. Static files are served first.
+[[redirects]]
+  from = "/en/*"
+  to = "/en/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/su/*"
+  to = "/su/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/zh/*"
+  to = "/zh/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/ko/*"
+  to = "/ko/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/ja/*"
+  to = "/ja/index.html"
+  status = 200
+
+# SPA: every other route serves the Indonesian index.html.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+# Netlify serves .webmanifest as application/octet-stream otherwise.
+[[headers]]
+  for = "/manifest.webmanifest"
+  [headers.values]
+    Content-Type = "application/manifest+json"
+
+[[headers]]
+  for = "/en/manifest.webmanifest"
+  [headers.values]
+    Content-Type = "application/manifest+json"
+
+[[headers]]
+  for = "/su/manifest.webmanifest"
+  [headers.values]
+    Content-Type = "application/manifest+json"
+
+[[headers]]
+  for = "/zh/manifest.webmanifest"
+  [headers.values]
+    Content-Type = "application/manifest+json"
+
+[[headers]]
+  for = "/ko/manifest.webmanifest"
+  [headers.values]
+    Content-Type = "application/manifest+json"
+
+[[headers]]
+  for = "/ja/manifest.webmanifest"
+  [headers.values]
+    Content-Type = "application/manifest+json"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Content-Security-Policy = "default-src 'self'; img-src 'self' data: https://tile.openstreetmap.org; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "geolocation=(self), camera=(), microphone=()"
+    X-Content-Type-Options = "nosniff"

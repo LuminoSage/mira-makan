@@ -1,0 +1,138 @@
+[
+  {
+    "kurasiId": "kurasi-kopi-selasar-sunaryo",
+    "kurasiName": "Kopi Selasar Sunaryo",
+    "osmId": "node/12069149739",
+    "osmName": "Kopi Selasar",
+    "distanceM": 0,
+    "match": "osmId"
+  },
+  {
+    "kurasiId": "kurasi-braga-permai",
+    "kurasiName": "Braga Permai",
+    "osmId": "way/519672860",
+    "osmName": "Braga Permai",
+    "distanceM": 0,
+    "match": "osmId"
+  },
+  {
+    "kurasiId": "kurasi-kopi-toko-djawa-braga",
+    "kurasiName": "Kopi Toko Djawa (Braga)",
+    "osmId": "node/5803815453",
+    "osmName": "Kopi Toko Djawa",
+    "distanceM": 0,
+    "match": "osmId"
+  },
+  {
+    "kurasiId": "kurasi-kopi-toko-djawa-braga",
+    "kurasiName": "Kopi Toko Djawa (Braga)",
+    "osmId": "node/12843721485",
+    "osmName": "Kopi Toko Djawa",
+    "distanceM": 0,
+    "match": "eksplisit"
+  },
+  {
+    "kurasiId": "kurasi-ma-uneh-setiabudi",
+    "kurasiName": "Ma' Uneh Setiabudi",
+    "osmId": "node/4329633659",
+    "osmName": "Ma' Uneh",
+    "distanceM": 0,
+    "match": "osmId"
+  },
+  {
+    "kurasiId": "kurasi-dago-panyawangan",
+    "kurasiName": "Dago Panyawangan",
+    "osmId": "node/32519052",
+    "osmName": "Dago Panyawangan",
+    "distanceM": 0,
+    "match": "osmId"
+  },
+  {
+    "kurasiId": "kurasi-dago-panyawangan",
+    "kurasiName": "Dago Panyawangan",
+    "osmId": "node/1341941792",
+    "osmName": "dago panyawangan",
+    "distanceM": 678,
+    "match": "eksplisit"
+  },
+  {
+    "kurasiId": "kurasi-the-stone-cafe",
+    "kurasiName": "The Stone Cafe",
+    "osmId": "node/4256147603",
+    "osmName": "The Stone Cafe",
+    "distanceM": 0,
+    "match": "osmId"
+  },
+  {
+    "kurasiId": "kurasi-cafe-dpakar",
+    "kurasiName": "Cafe D'Pakar",
+    "osmId": "node/4326877386",
+    "osmName": "Cafe D'Pakar",
+    "distanceM": 0,
+    "match": "osmId"
+  },
+  {
+    "kurasiId": "kurasi-winglok-braga",
+    "kurasiName": "Winglok Hongkong Dimsum (Braga)",
+    "osmId": "node/11991184982",
+    "osmName": "Wing Lok",
+    "distanceM": 0,
+    "match": "osmId"
+  },
+  {
+    "kurasiId": "kurasi-spice-affair",
+    "kurasiName": "Spice Affair",
+    "osmId": "node/9842973417",
+    "osmName": "Spice Affair",
+    "distanceM": 0,
+    "match": "osmId"
+  },
+  {
+    "kurasiId": "kurasi-bornga-bandung",
+    "kurasiName": "Bornga Korean Restaurant",
+    "osmId": "node/4321020958",
+    "osmName": "Bornga",
+    "distanceM": 0,
+    "match": "osmId"
+  },
+  {
+    "kurasiId": "kurasi-nichi-izakaya",
+    "kurasiName": "Nichi Izakaya",
+    "osmId": "way/512884399",
+    "osmName": "Nichi Izakaya Bar & Yakiniku",
+    "distanceM": 0,
+    "match": "osmId"
+  },
+  {
+    "kurasiId": "kurasi-midori-bandung",
+    "kurasiName": "Midori Japanese Restaurant",
+    "osmId": "way/376352109",
+    "osmName": "Midori",
+    "distanceM": 0,
+    "match": "osmId"
+  },
+  {
+    "kurasiId": "kurasi-saisan-teppan-izakaya",
+    "kurasiName": "Saisan Teppan & Izakaya",
+    "osmId": "node/4329516993",
+    "osmName": "Saisan",
+    "distanceM": 0,
+    "match": "osmId"
+  },
+  {
+    "kurasiId": "kurasi-parit-9-seafood",
+    "kurasiName": "Parit 9 Seafood",
+    "osmId": "node/4320870346",
+    "osmName": "Parit 9 Seafood",
+    "distanceM": 0,
+    "match": "osmId"
+  },
+  {
+    "kurasiId": "kurasi-golden-bay-seafood",
+    "kurasiName": "Golden Bay Live Seafood Restaurant",
+    "osmId": "node/13034037539",
+    "osmName": "Golden Bay",
+    "distanceM": 0,
+    "match": "osmId"
+  }
+]

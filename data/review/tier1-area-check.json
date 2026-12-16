@@ -1,0 +1,30 @@
+[
+  {
+    "id": "kurasi-cafe-dpakar",
+    "name": "Cafe D'Pakar",
+    "curatedArea": "dago",
+    "geometricArea": null,
+    "via": null
+  },
+  {
+    "id": "kurasi-jung-chan-dining",
+    "name": "Jung Chan Dining",
+    "curatedArea": "dago",
+    "geometricArea": null,
+    "via": null
+  },
+  {
+    "id": "kurasi-karbon-dago-pakar",
+    "name": "Karbon",
+    "curatedArea": "dago",
+    "geometricArea": null,
+    "via": null
+  },
+  {
+    "id": "kurasi-kopi-selasar-sunaryo",
+    "name": "Kopi Selasar Sunaryo",
+    "curatedArea": "dago",
+    "geometricArea": null,
+    "via": null
+  }
+]

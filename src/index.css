@@ -1,0 +1,339 @@
+@import 'tailwindcss';
+
+/* ------------------------------------------------------------------ tokens
+   "Warm foodie" palette. Contrast ratios (WCAG) were checked by hand:
+   ink on canvas 12+:1, ink-2 on canvas 6.5:1, primary-ink on canvas 5.7:1,
+   white on primary 4.7:1; dark: ink-2 9.5:1, primary on canvas 6:1. */
+:root {
+  --c-canvas: #fbf7f0;
+  --c-surface: #ffffff;
+  --c-surface-2: #f3ebdf;
+  --c-surface-3: #e9ddcb;
+  --c-ink: #3a2820;
+  --c-ink-2: #6b5548;
+  --c-primary: #c2502b;
+  --c-primary-ink: #a8421f;
+  --c-on-primary: #ffffff;
+  --c-primary-soft: #f8e2d7;
+  --c-sage-ink: #4f6b43;
+  --c-sage-soft: #e3ebdc;
+  --c-line: rgb(58 40 32 / 0.12);
+  --c-danger: #b3261e;
+  --c-star: #c77c12;
+  --c-focus: #2f6fdb;
+  --c-tabbar: rgb(251 247 240 / 0.8);
+  --c-statusbar: #c2502b;
+  --shadow-card: 0 1px 2px rgb(58 40 32 / 0.06), 0 6px 20px rgb(58 40 32 / 0.07);
+  --shadow-float: 0 2px 6px rgb(58 40 32 / 0.12), 0 14px 32px rgb(58 40 32 / 0.16);
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --c-canvas: #1e1714;
+    --c-surface: #2a201c;
+    --c-surface-2: #362a25;
+    --c-surface-3: #43342d;
+    --c-ink: #f6eee4;
+    --c-ink-2: #cdbbab;
+    --c-primary: #e8774f;
+    --c-primary-ink: #ef8a62;
+    --c-on-primary: #1e1714;
+    --c-primary-soft: #4a2a1f;
+    --c-sage-ink: #a9c79a;
+    --c-sage-soft: #2f3a2a;
+    --c-line: rgb(246 238 228 / 0.13);
+    --c-danger: #ff8a7a;
+    --c-star: #f2b547;
+    --c-focus: #8ab4ff;
+    --c-tabbar: rgb(30 23 20 / 0.8);
+    --c-statusbar: #1e1714;
+    --shadow-card: 0 1px 2px rgb(0 0 0 / 0.35), 0 6px 20px rgb(0 0 0 / 0.3);
+    --shadow-float: 0 2px 6px rgb(0 0 0 / 0.45), 0 14px 32px rgb(0 0 0 / 0.45);
+  }
+}
+
+@theme {
+  --font-sans: 'Plus Jakarta Sans Variable', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-display: 'Fredoka Variable', 'Plus Jakarta Sans Variable', ui-rounded, system-ui, sans-serif;
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-soft: cubic-bezier(0.22, 1, 0.36, 1);
+  --animate-pop: pop 420ms var(--ease-spring) both;
+  --animate-fade-in: fade-in 220ms var(--ease-soft) both;
+  --animate-slide-up: slide-up 380ms var(--ease-spring) both;
+  --animate-tab-bounce: tab-bounce 460ms var(--ease-spring);
+
+  @keyframes pop {
+    0% { transform: scale(0.6); opacity: 0; }
+    60% { transform: scale(1.06); opacity: 1; }
+    100% { transform: scale(1); }
+  }
+  @keyframes fade-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  @keyframes slide-up {
+    from { transform: translateY(24px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+  }
+  @keyframes tab-bounce {
+    0% { transform: translateY(0) scale(1); }
+    35% { transform: translateY(-4px) scale(1.12); }
+    100% { transform: translateY(0) scale(1); }
+  }
+}
+
+@theme inline {
+  --color-canvas: var(--c-canvas);
+  --color-surface: var(--c-surface);
+  --color-surface-2: var(--c-surface-2);
+  --color-surface-3: var(--c-surface-3);
+  --color-ink: var(--c-ink);
+  --color-ink-2: var(--c-ink-2);
+  --color-primary: var(--c-primary);
+  --color-primary-ink: var(--c-primary-ink);
+  --color-on-primary: var(--c-on-primary);
+  --color-primary-soft: var(--c-primary-soft);
+  --color-sage-ink: var(--c-sage-ink);
+  --color-sage-soft: var(--c-sage-soft);
+  --color-line: var(--c-line);
+  --color-danger: var(--c-danger);
+  --color-star: var(--c-star);
+  --shadow-card: var(--shadow-card);
+  --shadow-float: var(--shadow-float);
+}
+
+/* ------------------------------------------------------------------ base */
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    background-color: var(--c-canvas);
+  }
+  body {
+    background-color: var(--c-canvas);
+    color: var(--c-ink);
+    font-family: var(--font-sans);
+    font-size: 16px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+  /* iOS zooms into inputs under 16px; never go below. */
+  input,
+  select,
+  textarea {
+    font-size: max(16px, 1em);
+  }
+  /* No double-tap zoom delay on controls; pinch-zoom stays available. */
+  button,
+  a,
+  label,
+  summary,
+  [role='button'],
+  [role='tab'],
+  [role='radio'],
+  [role='switch'] {
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+  }
+  /* user-select:none only on controls — never on descriptions, notes or inputs. */
+  button,
+  summary,
+  [role='button'],
+  [role='tab'],
+  [role='radio'],
+  [role='switch'],
+  .select-none-control {
+    -webkit-user-select: none;
+    user-select: none;
+  }
+  :focus-visible {
+    outline: 3px solid var(--c-focus);
+    outline-offset: 2px;
+  }
+  ::selection {
+    background: color-mix(in srgb, var(--c-primary) 30%, transparent);
+  }
+}
+
+/* ------------------------------------------------------------------ pieces */
+@layer components {
+  .card {
+    background: var(--c-surface);
+    border: 1px solid var(--c-line);
+    border-radius: 20px;
+    box-shadow: var(--shadow-card);
+  }
+  .hairline {
+    border-color: var(--c-line);
+  }
+  .tabbar-glass {
+    background: var(--c-tabbar);
+    -webkit-backdrop-filter: blur(20px) saturate(1.6);
+    backdrop-filter: blur(20px) saturate(1.6);
+  }
+  .status-bar-backdrop {
+    position: fixed;
+    inset: 0 0 auto 0;
+    height: env(safe-area-inset-top, 0px);
+    background: var(--c-statusbar);
+    z-index: 60;
+    pointer-events: none;
+  }
+  .scroll-x {
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+  .scroll-x::-webkit-scrollbar {
+    display: none;
+  }
+  .squishy {
+    transition: transform 260ms var(--ease-spring);
+  }
+  .squishy:active {
+    transform: scale(0.9);
+  }
+  .press {
+    transition:
+      transform 180ms var(--ease-soft),
+      background-color 160ms ease,
+      border-color 160ms ease,
+      box-shadow 160ms ease;
+  }
+  .press:active {
+    transform: scale(0.97);
+  }
+}
+
+/* ------------------------------------------------------------------ sheet
+   Native modal <dialog>: bottom sheet on phones, centred card when wide. */
+html.sheet-open {
+  overflow: hidden;
+}
+.sheet {
+  position: fixed;
+  inset: auto 0 0 0;
+  margin: 0;
+  width: 100%;
+  max-width: 100%;
+  max-height: 92dvh;
+  padding: 0;
+  border: 0;
+  border-radius: 28px 28px 0 0;
+  background: var(--c-surface);
+  color: var(--c-ink);
+  box-shadow: var(--shadow-float);
+  overflow: hidden;
+}
+.sheet[open] {
+  animation: sheet-up 380ms var(--ease-spring);
+}
+.sheet::backdrop {
+  background: rgb(24 14 10 / 0.45);
+  -webkit-backdrop-filter: blur(2px);
+  backdrop-filter: blur(2px);
+}
+.sheet-scroll {
+  position: relative;
+  max-height: 92dvh;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+}
+@media (min-width: 768px) {
+  .sheet {
+    inset: 0;
+    margin: auto;
+    max-width: 560px;
+    max-height: min(88dvh, 860px);
+    border-radius: 28px;
+  }
+  .sheet-scroll {
+    max-height: min(88dvh, 860px);
+  }
+  .sheet[open] {
+    animation: sheet-pop 260ms var(--ease-soft);
+  }
+}
+@keyframes sheet-up {
+  from {
+    transform: translateY(40px);
+    opacity: 0.4;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+@keyframes sheet-pop {
+  from {
+    transform: scale(0.96);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* Confetti / heart pop for "Mau coba". Disabled entirely under reduced motion
+   (the JS never renders it then; the toast + tab badge are the confirmation). */
+.confetti-piece {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 8px;
+  height: 8px;
+  border-radius: 3px;
+  pointer-events: none;
+  animation: confetti-fly 720ms var(--ease-soft) forwards;
+}
+@keyframes confetti-fly {
+  0% { transform: translate(-50%, -50%) scale(0.4) rotate(0deg); opacity: 1; }
+  100% {
+    transform: translate(calc(-50% + var(--dx)), calc(-50% + var(--dy))) scale(1) rotate(var(--rot));
+    opacity: 0;
+  }
+}
+
+@keyframes heart-pop {
+  0% { transform: scale(1); }
+  30% { transform: scale(1.35); }
+  60% { transform: scale(0.9); }
+  100% { transform: scale(1); }
+}
+.heart-pop {
+  animation: heart-pop 480ms var(--ease-spring);
+}
+
+@keyframes shuffle-flick {
+  from { transform: translateY(40%); opacity: 0.2; }
+  to { transform: translateY(0); opacity: 1; }
+}
+.shuffle-flick {
+  animation: shuffle-flick 90ms linear;
+}
+
+@keyframes land-bounce {
+  0% { transform: scale(0.92) translateY(8px); }
+  55% { transform: scale(1.03) translateY(-3px); }
+  100% { transform: scale(1) translateY(0); }
+}
+.land-bounce {
+  animation: land-bounce 520ms var(--ease-spring);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "$comment": "OSM elements tagged as a place to eat that clearly are not one (e.g. an office room tagged food_court). Every entry needs a reason. Keep this short and reviewable; fixing the tag upstream in OSM is better.",
+  "exclusions": [
+    {
+      "osmId": "way/179267833",
+      "nama": "Ruang Kelas Tenggara",
+      "alasan": "Gedung sekolah (building=school, ruang kelas) yang salah ditandai amenity=food_court."
+    },
+    {
+      "osmId": "way/179269706",
+      "nama": "Ruang Guru, TU, dan Aula",
+      "alasan": "Gedung sekolah (building=school, ruang guru/TU/aula) yang salah ditandai amenity=food_court."
+    },
+    {
+      "osmId": "way/179269713",
+      "nama": "Laboratorium Fisika & Biologi",
+      "alasan": "Gedung sekolah (building=school, laboratorium) yang salah ditandai amenity=food_court."
+    },
+    {
+      "osmId": "way/179269720",
+      "nama": "Ruang Kelas Barat",
+      "alasan": "Gedung sekolah (building=school, ruang kelas) yang salah ditandai amenity=food_court."
+    },
+    {
+      "osmId": "way/179269722",
+      "nama": "Laboratorium Fisika & Biologi",
+      "alasan": "Gedung sekolah (building=school, laboratorium) yang salah ditandai amenity=food_court."
+    },
+    {
+      "osmId": "way/179269725",
+      "nama": "Ruang Kelas Barat Daya",
+      "alasan": "Gedung sekolah (building=school, ruang kelas) yang salah ditandai amenity=food_court."
+    },
+    {
+      "osmId": "way/179270009",
+      "nama": "Perpustakaan & Laboratorium Kimia",
+      "alasan": "Gedung sekolah (building=school, perpustakaan/laboratorium) yang salah ditandai amenity=food_court."
+    },
+    {
+      "osmId": "node/11989082926",
+      "nama": "Ojju",
+      "alasan": "Semua listing Ojju di Trans Studio Mall Bandung berstatus 'Tutup permanen' di Google Maps (dicek 29 Oktober 2026)."
+    }
+  ]
+}

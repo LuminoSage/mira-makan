@@ -1,0 +1,241 @@
+{
+  "kurasi-499-restoran": {
+    "deskripsi": "Réstoran Chinese halal di Jalan A. Yani. Menu andalanana nasi goréng 499, kwetiau, jeung fu yung hai.",
+    "signature": "Nasi goréng 499",
+    "hargaTeks": "Rp 50–100k/jalma (Google Maps)"
+  },
+  "kurasi-al-jazeerah-signature": {
+    "deskripsi": "Réstoran Timur Tengah di Jalan Ternate. Menuna di antarana nasi mandhi, kabsah, nasi kebuli, jeung jajanan has Timur Tengah.",
+    "signature": "Nasi mandhi, kabsah, jeung nasi kebuli",
+    "hargaTeks": "Maqlubah Rp 150–200k/porsi (poto menu Méi 2026)"
+  },
+  "kurasi-ali-baba-restoran": {
+    "deskripsi": "Réstoran Pakistan di Jalan Karapitan, deukeut Jalan Buah Batu.",
+    "hargaTeks": "Rp 100–125k/jalma (Google Maps)"
+  },
+  "kurasi-angkringan-teteh": {
+    "deskripsi": "Angkringan gaya modérn di Jalan Braga, buka ti sore nepi ka peuting. Salian ti menu angkringan, aya masakan imah has Sunda. Mindeng aya pintonan musik.",
+    "signature": "Masakan imah Sunda: sayur lodeh, asin sepat, hayam goréng",
+    "hargaTeks": "Rp 25–50k/jalma (Google Maps)"
+  },
+  "kurasi-ayam-gepuk-nuklir-telkom": {
+    "deskripsi": "Di Pujasera deukeut Gate 2, peuntaseun kampus Telkom University. Pakét hayam gepuk jeung sangu, tahu, jeung tempé, ditambah sambel lada.",
+    "signature": "Pakét hayam gepuk jeung sambel lada",
+    "hargaTeks": "Nepi ka Rp 25k/jalma (Google Maps)"
+  },
+  "kurasi-ayam-kremes-sambal-mangga-telkom": {
+    "deskripsi": "Di Pujasera peuntaseun kampus Telkom University. Hayam kremes jeung sambel mangga nu haseum, amis, jeung lada; aya ogé saté kulit, ati ampela, jeung peujit.",
+    "signature": "Hayam kremes jeung sambel mangga",
+    "hargaTeks": "Nepi ka Rp 25k/jalma (Google Maps)"
+  },
+  "kurasi-bakeslane": {
+    "deskripsi": "Toko roti di Jl. Imam Bonjol nu asup kana daptar bakery kekinian Bandung vérsi What's New Indonesia.",
+    "hargaTeks": "Rp 50–75k/jalma (Google Maps)"
+  },
+  "kurasi-bento-kopi-telkom": {
+    "deskripsi": "Cabang Bento Kopi di Jl. Mengger, Sukapura, deukeut kampus Telkom. Buka nepi ka jam 1 peuting.",
+    "hargaTeks": "Rp 25–50k/jalma (Google Maps)"
+  },
+  "kurasi-bornga-bandung": {
+    "deskripsi": "Réstoran BBQ Koréa di Jalan Dr. Rajiman, aya rohangan VIP nu bisa dipesen keur acara husus.",
+    "signature": "BBQ Koréa",
+    "hargaTeks": "Menu utama Rp 108–120k (poto menu Méi 2025)"
+  },
+  "kurasi-braci-bandung": {
+    "deskripsi": "Casual fine dining di Jalan Sulanjana kalayan pangaruh Italia, Asia, jeung Barat; pas keur acara husus.",
+    "hargaTeks": "Menu utama Rp 59–220k++ (poto menu Jun 2026)"
+  },
+  "kurasi-braga-permai": {
+    "deskripsi": "Réstoran legendaris nu nuansana jaman baheula di Jalan Braga. Menuna klasik Éropa saperti poffertjes, bitterballen, jeung stéak, tapi aya ogé nasi goréng jeung saté. Aya téras, sarta unggal ahir minggu mindeng aya pintonan musik.",
+    "signature": "Poffertjes",
+    "hargaTeks": "Menu utama Rp 80–270k (poto menu Okt 2026)"
+  },
+  "kurasi-cafe-dpakar": {
+    "deskripsi": "Kafé di Dago Pakar nu kawéntar ku suasana alamna. Ahir minggu bukana leuwih isuk.",
+    "hargaTeks": "Rp 25–50k/jalma (Google Maps)"
+  },
+  "kurasi-chicken-katsuna-telkom": {
+    "deskripsi": "Kios di Pujasera, peuntaseun kampus Telkom University. Spésialis katsu jeung donburi: sangu katsu jeung rupa-rupa saos, set katsu, nepi ka burger.",
+    "signature": "Chicken katsu jeung donburi",
+    "hargaTeks": "Nepi ka Rp 25k/jalma (Google Maps)"
+  },
+  "kurasi-dago-panyawangan": {
+    "deskripsi": "Réstoran Sunda nu lega di Jalan Ir. H. Juanda (Dago), raos keur dahar babarengan. Menuna has Sunda: gurame, hayam serundeng, nasi tutug oncom, soto Bandung, tumis kangkung.",
+    "signature": "Gurame jeung hayam serundeng",
+    "hargaTeks": "Rp 75–100k/jalma (Google Maps)"
+  },
+  "kurasi-diagram-coffee-space": {
+    "deskripsi": "Kedai kopi di Jl. Telekomunikasi, salengkah ti kampus Telkom. Bisa datang langsung atawa mesen online.",
+    "hargaTeks": "Rp 25–50k/jalma (Google Maps)"
+  },
+  "kurasi-doroti": {
+    "deskripsi": "Bakery di Jl. Gempol Wetan nu kawéntar ku salt bread rupa-rupa rasa. Aya ogé polo bun, kare pan, shokupan, jeung kuéh.",
+    "signature": "Salt bread rupa-rupa rasa",
+    "hargaTeks": "Rp 25–50k/jalma (Google Maps)"
+  },
+  "kurasi-fong-sheng-paskal": {
+    "deskripsi": "Kedai bakmi jeung dimsum gaya Hong Kong di Paskal Hyper Square. Buka ti isuk nepi ka jam 3 subuh.",
+    "signature": "Bakmi gaya Hong Kong",
+    "hargaTeks": "Mi & sangu Rp 32–35k (poto menu Jul 2025)"
+  },
+  "kurasi-golden-bay-seafood": {
+    "deskripsi": "Réstoran seafood hirup di Jalan Riau. Aya kapiting saos cabé Singapura, tiram kukus bawang bodas, jeung sapo tahu seafood.",
+    "signature": "Kapiting saos cabé Singapura"
+  },
+  "kurasi-hdl-293-seafood": {
+    "deskripsi": "Réstoran seafood heubeul di Jalan Cilaki kalayan menu seafood lengkep; pas keur dahar babarengan jeung kulawarga."
+  },
+  "kurasi-jalaseafood-lengkong": {
+    "deskripsi": "Seafood tumpah (kapiting, hurang, kerang) jeung pilihan saos Padang nu lada, endog asin, atawa lada hitam.",
+    "signature": "Seafood tumpah",
+    "hargaTeks": "Rp 50–200k/jalma (Google Maps)"
+  },
+  "kurasi-joseon-korean-chicken-telkom": {
+    "deskripsi": "Di Pujasera peuntaseun kampus Telkom University. Sangu hayam jeung pilihan saos Koréa: original, kéju, mayo yuzu, atawa BBQ.",
+    "signature": "Sangu hayam jeung saos Koréa"
+  },
+  "kurasi-jung-chan-dining": {
+    "deskripsi": "Disebut réstoran fine dining Koréa munggaran di Indonésia, museur kana bahan fermentasi. Ngan genep korsi, jadi leuwih hadé réservasi.",
+    "signature": "Hidangan Koréa tina bahan fermentasi",
+    "hargaTeks": "Rp 250k+/jalma (Google Maps)"
+  },
+  "kurasi-karbon-dago-pakar": {
+    "deskripsi": "Pangalaman fine dining kalayan masakan seuneu kabuka, kaasup daging bakar areng, di Resort Dago Pakar.",
+    "signature": "Daging dibakar dina seuneu kabuka",
+    "hargaTeks": "Rp 250k+/jalma (Google Maps)"
+  },
+  "kurasi-kedai-sinai-adventure": {
+    "deskripsi": "Kafé di tukangeun bundaran Telkom University. Museur kana kopi jeung entéh, lain kadaharan beurat. Interiorna nuansa jaman baheula; euweuh AC tapi tetep tiis."
+  },
+  "kurasi-kepiting-chef-epi-pasteur": {
+    "deskripsi": "Réstoran seafood di Jalan Pasteur nu kawéntar ku kapitingna; hurang gulungna ogé dianjurkeun.",
+    "signature": "Kapiting jeung hurang gulung",
+    "hargaTeks": "Rp 100–250k/jalma (Google Maps)"
+  },
+  "kurasi-kitchen-korea": {
+    "deskripsi": "Réstoran Koréa di Jalan Surya Sumantri. Numutkeun Kumparan, hargana kajangkau, utamana keur mahasiswa.",
+    "signature": "Kimchi jeung mujigae daebak",
+    "hargaTeks": "Nepi ka Rp 25k/jalma (Google Maps)"
+  },
+  "kurasi-kopi-laka-laka-telkom": {
+    "deskripsi": "Kedai kopi di Jl. Telekomunikasi Raya, persis gigireun BNI, deukeut kampus Telkom."
+  },
+  "kurasi-kopi-selasar-sunaryo": {
+    "deskripsi": "Kedai kopi di komplék Selasar Sunaryo Art Space, Bukit Pakar Timur. Ngopi bari ngadon ka galeri senina.",
+    "hargaTeks": "Rp 25–50k/jalma (Google Maps)"
+  },
+  "kurasi-kopi-toko-djawa-braga": {
+    "deskripsi": "Kedai kopi di wangunan bersejarah Jalan Braga. Suasanana tenang, raos keur digawé ti kafé atawa sasarap santai.",
+    "signature": "Kopi single origin Nusantara",
+    "hargaTeks": "Rp 25–55k"
+  },
+  "kurasi-korean-house-bandung": {
+    "deskripsi": "Réstoran Koréa di Jalan Sukajadi kalayan area jero rohangan jeung taman kabuka. Aya pakét BBQ Koréa.",
+    "signature": "Pakét BBQ Koréa"
+  },
+  "kurasi-latteria-gelato-paskal": {
+    "deskripsi": "Kedai gelato di Paskal Hyper Square kalayan pilihan rasa nu teu ngan klasik. Santai keur ngadon sanggeus jalan-jalan."
+  },
+  "kurasi-luxury-fusion-bandung": {
+    "deskripsi": "Réstoran, dapur kabuka, bar, jeung lounge dina hiji rohangan di Jalan Asia Afrika. Masakanana fusion: téknik modérn jeung rasa lintas budaya.",
+    "signature": "Lobster laksa jeung nasi goréng cumi",
+    "hargaTeks": "Rp 200–225k/jalma (Google Maps)"
+  },
+  "kurasi-ma-uneh-setiabudi": {
+    "deskripsi": "Rumah makan Sunda di Jl. Dr. Setiabudi, buka ti isuk nepi ka peuting."
+  },
+  "kurasi-matbakhi-arabian-food": {
+    "deskripsi": "Réstoran Arab di Jalan Talaga Bodas. Aya nasi kebuli, nasi mandhi embé, jeung kunafa; suasanana merenah keur kulawarga gedé.",
+    "signature": "Nasi kebuli jeung nasi mandhi embé",
+    "hargaTeks": "Menu utama Rp 65–90k (menu resmi)"
+  },
+  "kurasi-matsuri-jiro": {
+    "deskripsi": "Réstoran Jepang di Jalan Setiabudi kalayan rohangan privat bertatami. Aya otsumami, okonomiyaki, osashimi, jeung pakét kulawarga.",
+    "signature": "Okonomiyaki jeung osashimi",
+    "hargaTeks": "Rp 100–250k/jalma (Google Maps)"
+  },
+  "kurasi-midori-bandung": {
+    "deskripsi": "Réstoran Jepang nu tenang kalayan interior gaya Jepang. Menuna ti sushi, shabu-shabu, lauk bakar, kari Jepang, nepi ka ramen.",
+    "signature": "Sushi, shabu-shabu, jeung ramen",
+    "hargaTeks": "Rp 75–200k/jalma (Google Maps)"
+  },
+  "kurasi-mmbs-restaurant": {
+    "deskripsi": "Fine dining Sunda modérn di Jalan Pelesiran, ngan 16 korsi, kalayan sistem mayar saikhlasna.",
+    "hargaTeks": "Mayar saikhlasna; numutkeun nu kungsi datang Rp 175–200k/jalma (Google Maps)"
+  },
+  "kurasi-nasi-bancakan": {
+    "deskripsi": "Rumah makan Sunda prasmanan: nyokot sorangan deungeunna, ti lauk asin, hayam goréng, nepi ka sayur asem, lengkep jeung sambel dadak. Biasana ramé pas waktu dahar beurang.",
+    "signature": "Prasmanan Sunda jeung sambel dadak",
+    "hargaTeks": "Rp 25–50k/jalma"
+  },
+  "kurasi-nichi-izakaya": {
+    "deskripsi": "Izakaya di Jalan Sumbawa kalayan suasana haneut jeung interior nu narik ati. Numutkeun nu kungsi datang, buburna nu panghadéna.",
+    "signature": "Bubur andalan",
+    "hargaTeks": "Rp 75–200k/jalma (Google Maps)"
+  },
+  "kurasi-pancong-balap": {
+    "deskripsi": "Kedai pancong (panekuk) di Jl. Sukapura, deukeut kampus. Buka ti beurang nepi ka jam 3 subuh, panyalamet lapar tengah peuting.",
+    "hargaTeks": "Nepi ka Rp 25k/jalma (Google Maps)"
+  },
+  "kurasi-parit-9-seafood": {
+    "deskripsi": "Réstoran seafood di Jalan Anggrek kalayan harga kajangkau. Menu andalanana kapiting saos Singapura.",
+    "signature": "Kapiting saos Singapura",
+    "hargaTeks": "Rp 50–200k/jalma (Google Maps)"
+  },
+  "kurasi-peach-of-cake": {
+    "deskripsi": "Kafé amis-amis di Jl. Karangsari kalayan hiasan nuansa Koréa. Pilihanana kuéh potong, tiramisu, pai, croissant, nepi ka kuéh garing.",
+    "signature": "Kuéh potong jeung tiramisu",
+    "hargaTeks": "Rp 50–75k/jalma"
+  },
+  "kurasi-plataran-bandung": {
+    "deskripsi": "Réstoran fine dining di Jalan Diponegoro kalayan sajian kuliner warisan ti rupa-rupa nagara.",
+    "hargaTeks": "Rp 250k+/jalma (Google Maps)"
+  },
+  "kurasi-rui-bandung": {
+    "deskripsi": "Réstoran Jepang di Jalan Bahureksa nu élégan tapi ramah kulawarga; pas keur dahar santai atawa acara husus.",
+    "hargaTeks": "Rp 100–250k/jalma (Google Maps)"
+  },
+  "kurasi-saisan-teppan-izakaya": {
+    "deskripsi": "Teppanyaki jeung izakaya di Jalan Dago kalayan suasana nu karasa méwah.",
+    "signature": "Teppan jeung sumibiyaki"
+  },
+  "kurasi-santung-restaurant": {
+    "deskripsi": "Réstoran Chinese halal di Jalan Cibadak, ngadeg ti taun 1972. Kawéntar ku pangsit jeung yamien.",
+    "signature": "Pangsit jeung yamien",
+    "hargaTeks": "Rp 25–75k/jalma (Google Maps)"
+  },
+  "kurasi-sincere-paskal": {
+    "deskripsi": "Toko kuéh nu loba pilihanana, ti potongan leutik nepi ka kuéh ulang taun. Nu mindeng jadi andalan: Korean strawberry shortcake. Tempatna merenah keur kumpul.",
+    "signature": "Korean strawberry shortcake",
+    "hargaTeks": "Rp 25–50k/jalma (Google Maps)"
+  },
+  "kurasi-smulbits": {
+    "deskripsi": "Toko amis-amis sakaligus studio kuéh di Surapati Core. Aya kuéh, kuéh garing, scone, quiche, jeung kopi; sakapeung aya kelas ngahias kuéh. Mindeng pinuh, jadi leuwih hadé réservasi heula.",
+    "signature": "Miso burnt cheesecake",
+    "hargaTeks": "Kuéh Rp 35–45k/potong"
+  },
+  "kurasi-spice-affair": {
+    "deskripsi": "Réstoran India di Jalan Sukajadi, buka ti taun 2018. Kawéntar ku hidangan India Kidul saperti masala dosa.",
+    "signature": "Masala dosa, idli sambar, pani puri",
+    "hargaTeks": "Rp 100–250k/jalma (Google Maps)"
+  },
+  "kurasi-the-deli-bakes-pudak": {
+    "deskripsi": "Kafé amis-amis kalayan area jero jeung luar rohangan nu haneut tur lega. Andalanana burnt cheesecake, canelé, jeung mochi cheesecake. Mindeng ramé, sakapeung nepi ka maké daptar antrian.",
+    "signature": "Burnt cheesecake",
+    "hargaTeks": "Rp 50–100k/jalma"
+  },
+  "kurasi-the-stone-cafe": {
+    "deskripsi": "Réstoran kasual kabuka di kawasan Dago luhur, di wangunan tilu lanté kalayan pamandangan nu éndah. Menuna masakan internasional.",
+    "hargaTeks": "Menu utama Rp 60–240k (poto menu Jan 2026)"
+  },
+  "kurasi-winglok-braga": {
+    "deskripsi": "Dimsum gaya Hong Kong di Jalan Braga, buka 24 jam.",
+    "signature": "Dimsum gaya Hong Kong",
+    "hargaTeks": "Rp 50–75k/jalma (Google Maps)"
+  },
+  "kurasi-winglok-sukajadi": {
+    "deskripsi": "Cabang Winglok di Jalan Sukajadi: dimsum gaya Hong Kong, buka 24 jam.",
+    "signature": "Dimsum gaya Hong Kong",
+    "hargaTeks": "Menu utama Rp 35–55k (poto menu Agu 2026)"
+  }
+}

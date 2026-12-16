@@ -1,0 +1,392 @@
+[
+  {
+    "osmId": "node/11991184982",
+    "name": "Wing Lok",
+    "reason": "diganti-kurasi",
+    "detail": "kurasi-winglok-braga"
+  },
+  {
+    "osmId": "node/12069149739",
+    "name": "Kopi Selasar",
+    "reason": "diganti-kurasi",
+    "detail": "kurasi-kopi-selasar-sunaryo"
+  },
+  {
+    "osmId": "node/12843721485",
+    "name": "Kopi Toko Djawa",
+    "reason": "diganti-kurasi",
+    "detail": "kurasi-kopi-toko-djawa-braga"
+  },
+  {
+    "osmId": "node/13034037539",
+    "name": "Golden Bay",
+    "reason": "diganti-kurasi",
+    "detail": "kurasi-golden-bay-seafood"
+  },
+  {
+    "osmId": "node/1341941792",
+    "name": "dago panyawangan",
+    "reason": "diganti-kurasi",
+    "detail": "kurasi-dago-panyawangan"
+  },
+  {
+    "osmId": "node/32519052",
+    "name": "Dago Panyawangan",
+    "reason": "diganti-kurasi",
+    "detail": "kurasi-dago-panyawangan"
+  },
+  {
+    "osmId": "node/4256147603",
+    "name": "The Stone Cafe",
+    "reason": "diganti-kurasi",
+    "detail": "kurasi-the-stone-cafe"
+  },
+  {
+    "osmId": "node/4320870346",
+    "name": "Parit 9 Seafood",
+    "reason": "diganti-kurasi",
+    "detail": "kurasi-parit-9-seafood"
+  },
+  {
+    "osmId": "node/4321020958",
+    "name": "Bornga",
+    "reason": "diganti-kurasi",
+    "detail": "kurasi-bornga-bandung"
+  },
+  {
+    "osmId": "node/4326877386",
+    "name": "Cafe D'Pakar",
+    "reason": "diganti-kurasi",
+    "detail": "kurasi-cafe-dpakar"
+  },
+  {
+    "osmId": "node/4329516993",
+    "name": "Saisan",
+    "reason": "diganti-kurasi",
+    "detail": "kurasi-saisan-teppan-izakaya"
+  },
+  {
+    "osmId": "node/4329633659",
+    "name": "Ma' Uneh",
+    "reason": "diganti-kurasi",
+    "detail": "kurasi-ma-uneh-setiabudi"
+  },
+  {
+    "osmId": "node/5803815453",
+    "name": "Kopi Toko Djawa",
+    "reason": "diganti-kurasi",
+    "detail": "kurasi-kopi-toko-djawa-braga"
+  },
+  {
+    "osmId": "node/9842973417",
+    "name": "Spice Affair",
+    "reason": "diganti-kurasi",
+    "detail": "kurasi-spice-affair"
+  },
+  {
+    "osmId": "way/376352109",
+    "name": "Midori",
+    "reason": "diganti-kurasi",
+    "detail": "kurasi-midori-bandung"
+  },
+  {
+    "osmId": "way/512884399",
+    "name": "Nichi Izakaya Bar & Yakiniku",
+    "reason": "diganti-kurasi",
+    "detail": "kurasi-nichi-izakaya"
+  },
+  {
+    "osmId": "way/519672860",
+    "name": "Braga Permai",
+    "reason": "diganti-kurasi",
+    "detail": "kurasi-braga-permai"
+  },
+  {
+    "osmId": "node/11989082926",
+    "name": "Ojju",
+    "reason": "dikecualikan-manual",
+    "detail": "Semua listing Ojju di Trans Studio Mall Bandung berstatus 'Tutup permanen' di Google Maps (dicek 29 Oktober 2026)."
+  },
+  {
+    "osmId": "way/179267833",
+    "name": "Ruang Kelas Tenggara",
+    "reason": "dikecualikan-manual",
+    "detail": "Gedung sekolah (building=school, ruang kelas) yang salah ditandai amenity=food_court."
+  },
+  {
+    "osmId": "way/179269706",
+    "name": "Ruang Guru, TU, dan Aula",
+    "reason": "dikecualikan-manual",
+    "detail": "Gedung sekolah (building=school, ruang guru/TU/aula) yang salah ditandai amenity=food_court."
+  },
+  {
+    "osmId": "way/179269713",
+    "name": "Laboratorium Fisika & Biologi",
+    "reason": "dikecualikan-manual",
+    "detail": "Gedung sekolah (building=school, laboratorium) yang salah ditandai amenity=food_court."
+  },
+  {
+    "osmId": "way/179269720",
+    "name": "Ruang Kelas Barat",
+    "reason": "dikecualikan-manual",
+    "detail": "Gedung sekolah (building=school, ruang kelas) yang salah ditandai amenity=food_court."
+  },
+  {
+    "osmId": "way/179269722",
+    "name": "Laboratorium Fisika & Biologi",
+    "reason": "dikecualikan-manual",
+    "detail": "Gedung sekolah (building=school, laboratorium) yang salah ditandai amenity=food_court."
+  },
+  {
+    "osmId": "way/179269725",
+    "name": "Ruang Kelas Barat Daya",
+    "reason": "dikecualikan-manual",
+    "detail": "Gedung sekolah (building=school, ruang kelas) yang salah ditandai amenity=food_court."
+  },
+  {
+    "osmId": "way/179270009",
+    "name": "Perpustakaan & Laboratorium Kimia",
+    "reason": "dikecualikan-manual",
+    "detail": "Gedung sekolah (building=school, perpustakaan/laboratorium) yang salah ditandai amenity=food_court."
+  },
+  {
+    "osmId": "node/11732804363",
+    "name": null,
+    "reason": "tanpa-nama"
+  },
+  {
+    "osmId": "node/11917840665",
+    "name": null,
+    "reason": "tanpa-nama"
+  },
+  {
+    "osmId": "node/11992825895",
+    "name": null,
+    "reason": "tanpa-nama"
+  },
+  {
+    "osmId": "node/11992825896",
+    "name": null,
+    "reason": "tanpa-nama"
+  },
+  {
+    "osmId": "node/12625091280",
+    "name": null,
+    "reason": "tanpa-nama"
+  },
+  {
+    "osmId": "node/12866014133",
+    "name": null,
+    "reason": "tanpa-nama"
+  },
+  {
+    "osmId": "node/12999134198",
+    "name": null,
+    "reason": "tanpa-nama"
+  },
+  {
+    "osmId": "node/13049522713",
+    "name": null,
+    "reason": "tanpa-nama"
+  },
+  {
+    "osmId": "node/13621729032",
+    "name": null,
+    "reason": "tanpa-nama"
+  },
+  {
+    "osmId": "node/13795223528",
+    "name": null,
+    "reason": "tanpa-nama"
+  },
+  {
+    "osmId": "node/13955736701",
+    "name": null,
+    "reason": "tanpa-nama"
+  },
+  {
+    "osmId": "node/14070635606",
+    "name": null,
+    "reason": "tanpa-nama"
+  },
+  {
+    "osmId": "node/1919646272",
+    "name": null,
+    "reason": "tanpa-nama"
+  },
+  {
+    "osmId": "node/3029767274",
+    "name": null,
+    "reason": "tanpa-nama"
+  },
+  {
+    "osmId": "node/3064180843",
+    "name": null,
+    "reason": "tanpa-nama"
+  },
+  {
+    "osmId": "node/3064183062",
+    "name": null,
+    "reason": "tanpa-nama"
+  },
+  {
+    "osmId": "node/5119336925",
+    "name": null,
+    "reason": "tanpa-nama"
+  },
+  {
+    "osmId": "node/7540183256",
+    "name": null,
+    "reason": "tanpa-nama"
+  },
+  {
+    "osmId": "node/9676827227",
+    "name": null,
+    "reason": "tanpa-nama"
+  },
+  {
+    "osmId": "node/9933913641",
+    "name": null,
+    "reason": "tanpa-nama"
+  },
+  {
+    "osmId": "way/1144695064",
+    "name": null,
+    "reason": "tanpa-nama"
+  },
+  {
+    "osmId": "way/1144695068",
+    "name": null,
+    "reason": "tanpa-nama"
+  },
+  {
+    "osmId": "way/1144695080",
+    "name": null,
+    "reason": "tanpa-nama"
+  },
+  {
+    "osmId": "way/1193303202",
+    "name": null,
+    "reason": "tanpa-nama"
+  },
+  {
+    "osmId": "way/1193308432",
+    "name": null,
+    "reason": "tanpa-nama"
+  },
+  {
+    "osmId": "way/1197094103",
+    "name": null,
+    "reason": "tanpa-nama"
+  },
+  {
+    "osmId": "way/124469759",
+    "name": null,
+    "reason": "tanpa-nama"
+  },
+  {
+    "osmId": "way/1358671259",
+    "name": null,
+    "reason": "tanpa-nama"
+  },
+  {
+    "osmId": "way/1443168832",
+    "name": null,
+    "reason": "tanpa-nama"
+  },
+  {
+    "osmId": "way/377299607",
+    "name": null,
+    "reason": "tanpa-nama"
+  },
+  {
+    "osmId": "way/520143218",
+    "name": null,
+    "reason": "tanpa-nama"
+  },
+  {
+    "osmId": "way/638394110",
+    "name": null,
+    "reason": "tanpa-nama"
+  },
+  {
+    "osmId": "way/730919713",
+    "name": null,
+    "reason": "tanpa-nama"
+  },
+  {
+    "osmId": "way/733084312",
+    "name": null,
+    "reason": "tanpa-nama"
+  },
+  {
+    "osmId": "way/733084313",
+    "name": null,
+    "reason": "tanpa-nama"
+  },
+  {
+    "osmId": "way/856181235",
+    "name": null,
+    "reason": "tanpa-nama"
+  },
+  {
+    "osmId": "way/867166021",
+    "name": null,
+    "reason": "tanpa-nama"
+  },
+  {
+    "osmId": "way/867209817",
+    "name": null,
+    "reason": "tanpa-nama"
+  },
+  {
+    "osmId": "way/871816999",
+    "name": null,
+    "reason": "tanpa-nama"
+  },
+  {
+    "osmId": "way/871821146",
+    "name": null,
+    "reason": "tanpa-nama"
+  },
+  {
+    "osmId": "way/902274549",
+    "name": null,
+    "reason": "tanpa-nama"
+  },
+  {
+    "osmId": "way/969447127",
+    "name": null,
+    "reason": "tanpa-nama"
+  },
+  {
+    "osmId": "node/14051262735",
+    "name": "Queen Legend",
+    "reason": "tutup",
+    "detail": "24/7 closed \"Konstruksi\""
+  },
+  {
+    "osmId": "way/1198173583",
+    "name": "Jaad",
+    "reason": "tutup",
+    "detail": "24/7 closed \"Opening Soon (Construction Finished) \""
+  },
+  {
+    "osmId": "way/1198173720",
+    "name": "Kulo",
+    "reason": "tutup",
+    "detail": "24/7 closed \"No Service \""
+  },
+  {
+    "osmId": "way/1443168824",
+    "name": "One Two B",
+    "reason": "tutup",
+    "detail": "24/7 closed \"Libur\""
+  },
+  {
+    "osmId": "way/1527143001",
+    "name": "KFC",
+    "reason": "tutup",
+    "detail": "24/7 closed \"Konstruksi\""
+  }
+]

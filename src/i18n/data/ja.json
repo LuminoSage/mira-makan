@@ -1,0 +1,241 @@
+{
+  "kurasi-499-restoran": {
+    "deskripsi": "Jalan A. Yani にあるハラールの中華料理店。看板メニューは 499 ナシゴレン、クイティアオ（平たい米麺）、フーヨーハイ（中華風オムレツ）。",
+    "signature": "499 ナシゴレン（Nasi goreng 499）",
+    "hargaTeks": "1人 Rp 50–100k（Google マップ）"
+  },
+  "kurasi-al-jazeerah-signature": {
+    "deskripsi": "Jalan Ternate にある中東料理店。ナシ・マンディ、カブサ、ナシ・クブリ、中東の軽食などがあります。",
+    "signature": "ナシ・マンディ、カブサ、ナシ・クブリ（スパイスご飯）",
+    "hargaTeks": "マクルーバ 1皿 Rp 150–200k（2026年5月のメニュー写真）"
+  },
+  "kurasi-ali-baba-restoran": {
+    "deskripsi": "Jalan Buah Batu の近く、Jalan Karapitan にあるパキスタン料理店。",
+    "hargaTeks": "1人 Rp 100–125k（Google マップ）"
+  },
+  "kurasi-angkringan-teteh": {
+    "deskripsi": "Jalan Braga にあるモダンなアンクリンガン（ジャワ式の屋台）。夕方から夜まで営業。アンクリンガンのメニューのほか、スンダの家庭料理もあり、よく音楽ライブがあります。",
+    "signature": "スンダの家庭料理：サユール・ロデ（野菜のココナッツ煮）、塩漬けのスパット魚、フライドチキン",
+    "hargaTeks": "1人 Rp 25–50k（Google マップ）"
+  },
+  "kurasi-ayam-gepuk-nuklir-telkom": {
+    "deskripsi": "Telkom 大学の向かい、2番ゲート近くのフードコート Pujasera 内。アヤム・ゲプック（叩いたフライドチキン）にご飯、豆腐、テンペと辛いサンバルが付くセット。",
+    "signature": "アヤム・ゲプックのセットと辛いサンバル",
+    "hargaTeks": "1人 Rp 25k まで（Google マップ）"
+  },
+  "kurasi-ayam-kremes-sambal-mangga-telkom": {
+    "deskripsi": "Telkom 大学の向かいのフードコート Pujasera 内。アヤム・クレメス（カリカリの衣をのせたフライドチキン）に、甘酸っぱくて辛いマンゴーのサンバルを添えて。鶏皮のサテ、レバーと砂肝、腸もあります。",
+    "signature": "アヤム・クレメスとマンゴーのサンバル",
+    "hargaTeks": "1人 Rp 25k まで（Google マップ）"
+  },
+  "kurasi-bakeslane": {
+    "deskripsi": "Jl. Imam Bonjol にあるパン屋。What's New Indonesia が選んだバンドンの話題のベーカリーリストに入っています。",
+    "hargaTeks": "1人 Rp 50–75k（Google マップ）"
+  },
+  "kurasi-bento-kopi-telkom": {
+    "deskripsi": "Telkom キャンパス近く、Sukapura の Jl. Mengger にある Bento Kopi の支店。深夜1時まで営業。",
+    "hargaTeks": "1人 Rp 25–50k（Google マップ）"
+  },
+  "kurasi-bornga-bandung": {
+    "deskripsi": "Jalan Dr. Rajiman にある韓国焼肉店。特別な日に予約できる VIP ルームがあります。",
+    "signature": "韓国焼肉",
+    "hargaTeks": "メイン料理 Rp 108–120k（2025年5月のメニュー写真）"
+  },
+  "kurasi-braci-bandung": {
+    "deskripsi": "Jalan Sulanjana にあるカジュアルなファインダイニング。イタリア、アジア、西洋の要素を取り入れた料理で、特別な日にぴったり。",
+    "hargaTeks": "メイン料理 Rp 59–220k++（2026年6月のメニュー写真）"
+  },
+  "kurasi-braga-permai": {
+    "deskripsi": "Jalan Braga にある、古き良き時代の雰囲気を残す老舗レストラン。ポッフェルチェ、ビターバレン、ステーキなどのヨーロッパの定番に加え、ナシゴレンやサテもあります。テラス席があり、週末はよく音楽ライブがあります。",
+    "signature": "ポッフェルチェ（オランダのミニパンケーキ）",
+    "hargaTeks": "メイン料理 Rp 80–270k（2026年10月のメニュー写真）"
+  },
+  "kurasi-cafe-dpakar": {
+    "deskripsi": "自然に囲まれた雰囲気で知られる Dago Pakar のカフェ。週末は早めに開店します。",
+    "hargaTeks": "1人 Rp 25–50k（Google マップ）"
+  },
+  "kurasi-chicken-katsuna-telkom": {
+    "deskripsi": "Telkom 大学の向かいのフードコート Pujasera 内の店。カツと丼の専門店：いろいろなソースのカツご飯、カツセット、バーガーまで。",
+    "signature": "チキンカツと丼",
+    "hargaTeks": "1人 Rp 25k まで（Google マップ）"
+  },
+  "kurasi-dago-panyawangan": {
+    "deskripsi": "Jalan Ir. H. Juanda（Dago）にある広々としたスンダ料理店で、大人数での食事にぴったり。グラミー（淡水魚）、アヤム・スルンデン、ナシ・トゥトゥッ・オンチョム、ソト・バンドン、空芯菜炒めなどスンダの定番が揃います。",
+    "signature": "グラミーとアヤム・スルンデン（スパイスココナッツをまぶした鶏肉）",
+    "hargaTeks": "1人 Rp 75–100k（Google マップ）"
+  },
+  "kurasi-diagram-coffee-space": {
+    "deskripsi": "Telkom キャンパスのすぐそば、Jl. Telekomunikasi にあるコーヒーショップ。店頭でもオンライン注文でも。",
+    "hargaTeks": "1人 Rp 25–50k（Google マップ）"
+  },
+  "kurasi-doroti": {
+    "deskripsi": "Jl. Gempol Wetan にあるベーカリーで、いろいろな味の塩パンが有名。パイナップルパン、カレーパン、食パン、ケーキもあります。",
+    "signature": "いろいろな味の塩パン",
+    "hargaTeks": "1人 Rp 25–50k（Google マップ）"
+  },
+  "kurasi-fong-sheng-paskal": {
+    "deskripsi": "Paskal Hyper Square にある香港式の麺と点心の店。朝から深夜3時まで営業。",
+    "signature": "香港式の麺",
+    "hargaTeks": "麺・ご飯もの Rp 32–35k（2025年7月のメニュー写真）"
+  },
+  "kurasi-golden-bay-seafood": {
+    "deskripsi": "Jalan Riau にある活きた魚介を使うシーフード料理店。シンガポール風チリクラブ、牡蠣のガーリック蒸し、海鮮豆腐の土鍋煮があります。",
+    "signature": "シンガポール風チリクラブ"
+  },
+  "kurasi-hdl-293-seafood": {
+    "deskripsi": "Jalan Cilaki にある昔からのシーフード料理店。魚介メニューが豊富で、家族での食事にぴったり。"
+  },
+  "kurasi-jalaseafood-lengkong": {
+    "deskripsi": "カニ、エビ、貝をテーブルにどさっと広げて食べるシーフード・トゥンパ。辛いパダンソース、塩卵、黒胡椒から選べます。",
+    "signature": "シーフード・トゥンパ（テーブルに広げて食べる魚介）",
+    "hargaTeks": "1人 Rp 50–200k（Google マップ）"
+  },
+  "kurasi-joseon-korean-chicken-telkom": {
+    "deskripsi": "Telkom 大学の向かいのフードコート Pujasera 内。チキンライスに、オリジナル、チーズ、ゆずマヨ、BBQ から選べる韓国風ソースをかけて。",
+    "signature": "韓国風ソースのチキンライス"
+  },
+  "kurasi-jung-chan-dining": {
+    "deskripsi": "インドネシア初の韓国料理ファインダイニングとされ、発酵食材を中心に据えています。席は6席だけなので予約がおすすめ。",
+    "signature": "発酵食材を使った韓国料理",
+    "hargaTeks": "1人 Rp 250k 以上（Google マップ）"
+  },
+  "kurasi-karbon-dago-pakar": {
+    "deskripsi": "Resort Dago Pakar で楽しむ、直火料理を中心にしたファインダイニング。炭火焼きの肉料理もあります。",
+    "signature": "直火で焼いた肉",
+    "hargaTeks": "1人 Rp 250k 以上（Google マップ）"
+  },
+  "kurasi-kedai-sinai-adventure": {
+    "deskripsi": "Telkom 大学のロータリーの裏にあるカフェ。食事ではなくコーヒーとお茶が中心。レトロな内装で、エアコンはないけれど涼しいです。"
+  },
+  "kurasi-kepiting-chef-epi-pasteur": {
+    "deskripsi": "カニで有名な Jalan Pasteur のシーフード料理店。エビ巻きもおすすめ。",
+    "signature": "カニとエビ巻き",
+    "hargaTeks": "1人 Rp 100–250k（Google マップ）"
+  },
+  "kurasi-kitchen-korea": {
+    "deskripsi": "Jalan Surya Sumantri にある韓国料理店。Kumparan によると、特に学生にとって手頃な価格です。",
+    "signature": "キムチとムジゲ・テバク",
+    "hargaTeks": "1人 Rp 25k まで（Google マップ）"
+  },
+  "kurasi-kopi-laka-laka-telkom": {
+    "deskripsi": "Telkom キャンパス近く、Jl. Telekomunikasi Raya の BNI 銀行のすぐ隣にあるコーヒーショップ。"
+  },
+  "kurasi-kopi-selasar-sunaryo": {
+    "deskripsi": "Bukit Pakar Timur のアートスペース Selasar Sunaryo 内にあるコーヒーショップ。コーヒーを飲みながらギャラリーにも立ち寄れます。",
+    "hargaTeks": "1人 Rp 25–50k（Google マップ）"
+  },
+  "kurasi-kopi-toko-djawa-braga": {
+    "deskripsi": "Jalan Braga の歴史的建造物にあるコーヒーショップ。落ち着いた雰囲気で、カフェで仕事をしたりゆっくり朝食をとったりするのにぴったり。",
+    "signature": "インドネシア各地のシングルオリジンコーヒー",
+    "hargaTeks": "Rp 25–55k"
+  },
+  "kurasi-korean-house-bandung": {
+    "deskripsi": "Jalan Sukajadi にある韓国料理店。屋内席と屋外の庭があります。韓国焼肉のセットあり。",
+    "signature": "韓国焼肉のセット"
+  },
+  "kurasi-latteria-gelato-paskal": {
+    "deskripsi": "Paskal Hyper Square にあるジェラート店。定番以外のフレーバーも揃っています。散歩のあとに気軽に立ち寄れます。"
+  },
+  "kurasi-luxury-fusion-bandung": {
+    "deskripsi": "Jalan Asia Afrika にある、レストラン、オープンキッチン、バー、ラウンジが一つになった空間。現代的な技法に多文化の味を合わせたフュージョン料理です。",
+    "signature": "ロブスターのラクサとイカのナシゴレン",
+    "hargaTeks": "1人 Rp 200–225k（Google マップ）"
+  },
+  "kurasi-ma-uneh-setiabudi": {
+    "deskripsi": "Jl. Dr. Setiabudi にあるスンダ料理の食堂。朝から夜まで営業。"
+  },
+  "kurasi-matbakhi-arabian-food": {
+    "deskripsi": "Jalan Talaga Bodas にあるアラブ料理店。ナシ・クブリ、ヤギ肉のナシ・マンディ、クナーファがあり、大家族でもくつろげる雰囲気です。",
+    "signature": "ナシ・クブリとヤギ肉のナシ・マンディ",
+    "hargaTeks": "メイン料理 Rp 65–90k（公式メニュー）"
+  },
+  "kurasi-matsuri-jiro": {
+    "deskripsi": "Jalan Setiabudi にある日本料理店。畳の個室があります。おつまみ、お好み焼き、お刺身、ファミリーセットなど。",
+    "signature": "お好み焼きとお刺身",
+    "hargaTeks": "1人 Rp 100–250k（Google マップ）"
+  },
+  "kurasi-midori-bandung": {
+    "deskripsi": "和風の内装の落ち着いた日本料理店。寿司、しゃぶしゃぶ、焼き魚、カレー、ラーメンまで揃っています。",
+    "signature": "寿司、しゃぶしゃぶ、ラーメン",
+    "hargaTeks": "1人 Rp 75–200k（Google マップ）"
+  },
+  "kurasi-mmbs-restaurant": {
+    "deskripsi": "Jalan Pelesiran にあるモダンなスンダ料理のファインダイニング。席は16席のみで、支払いは気持ち次第のシステムです。",
+    "hargaTeks": "支払いは気持ちで；来店者の報告では1人 Rp 175–200k（Google マップ）"
+  },
+  "kurasi-nasi-bancakan": {
+    "deskripsi": "セルフ式のスンダ料理食堂。塩干し魚、フライドチキン、サユール・アスム（タマリンドの野菜スープ）などを自分で取り、作りたてのサンバル・ダダックを添えて。お昼どきはたいてい混んでいます。",
+    "signature": "作りたてサンバル・ダダック付きのスンダ式ビュッフェ",
+    "hargaTeks": "1人 Rp 25–50k"
+  },
+  "kurasi-nichi-izakaya": {
+    "deskripsi": "Jalan Sumbawa にある居酒屋。温かい雰囲気と印象的な内装。来店者によると、お粥が一番おいしいそうです。",
+    "signature": "看板のお粥",
+    "hargaTeks": "1人 Rp 75–200k（Google マップ）"
+  },
+  "kurasi-pancong-balap": {
+    "deskripsi": "キャンパス近く、Jl. Sukapura にあるパンチョン（インドネシアのココナッツパンケーキ）の店。昼から深夜3時まで営業していて、夜中の空腹の救世主。",
+    "hargaTeks": "1人 Rp 25k まで（Google マップ）"
+  },
+  "kurasi-parit-9-seafood": {
+    "deskripsi": "Jalan Anggrek にある手頃な価格のシーフード料理店。看板メニューはシンガポールソースのカニ。",
+    "signature": "シンガポールソースのカニ",
+    "hargaTeks": "1人 Rp 50–200k（Google マップ）"
+  },
+  "kurasi-peach-of-cake": {
+    "deskripsi": "Jl. Karangsari にある韓国風のインテリアのデザートカフェ。カットケーキ、ティラミス、パイ、クロワッサン、クッキーまで。",
+    "signature": "カットケーキとティラミス",
+    "hargaTeks": "1人 Rp 50–75k"
+  },
+  "kurasi-plataran-bandung": {
+    "deskripsi": "Jalan Diponegoro にあるファインダイニング。さまざまな国の伝統料理を提供しています。",
+    "hargaTeks": "1人 Rp 250k 以上（Google マップ）"
+  },
+  "kurasi-rui-bandung": {
+    "deskripsi": "Jalan Bahureksa にある上品でありながら家族連れにもやさしい日本料理店。気軽な食事にも特別な日にも。",
+    "hargaTeks": "1人 Rp 100–250k（Google マップ）"
+  },
+  "kurasi-saisan-teppan-izakaya": {
+    "deskripsi": "Jalan Dago にある鉄板焼きと居酒屋。高級感のある雰囲気です。",
+    "signature": "鉄板焼きと炭火焼き"
+  },
+  "kurasi-santung-restaurant": {
+    "deskripsi": "1972年創業、Jalan Cibadak にあるハラールの中華料理店。ワンタンとヤミエン（甘い醤油の和え麺）で知られています。",
+    "signature": "ワンタンとヤミエン",
+    "hargaTeks": "1人 Rp 25–75k（Google マップ）"
+  },
+  "kurasi-sincere-paskal": {
+    "deskripsi": "小さなカットから誕生日ケーキまで種類豊富なケーキ店。人気は韓国風いちごショートケーキ。集まるのにちょうどいい居心地のいい店です。",
+    "signature": "韓国風いちごショートケーキ",
+    "hargaTeks": "1人 Rp 25–50k（Google マップ）"
+  },
+  "kurasi-smulbits": {
+    "deskripsi": "Surapati Core にあるデザート店兼お菓子づくりのスタジオ。ケーキ、クッキー、スコーン、キッシュ、コーヒーがあり、ときどきケーキのデコレーション教室も。よく満席になるので予約がおすすめ。",
+    "signature": "味噌バスクチーズケーキ",
+    "hargaTeks": "ケーキ1切れ Rp 35–45k"
+  },
+  "kurasi-spice-affair": {
+    "deskripsi": "2018年開業、Jalan Sukajadi にあるインド料理店。マサラドーサなどの南インド料理で知られています。",
+    "signature": "マサラドーサ、イドゥリ・サンバル、パニプリ",
+    "hargaTeks": "1人 Rp 100–250k（Google マップ）"
+  },
+  "kurasi-the-deli-bakes-pudak": {
+    "deskripsi": "温かみのある広々とした屋内外の席があるデザートカフェ。人気はバスクチーズケーキ、カヌレ、もちチーズケーキ。よく混んでいて、ときには順番待ちリストも。",
+    "signature": "バスクチーズケーキ",
+    "hargaTeks": "1人 Rp 50–100k"
+  },
+  "kurasi-the-stone-cafe": {
+    "deskripsi": "Dago の高台にあるカジュアルなオープンエアのレストラン。3階建ての建物から美しい景色が見えます。メニューは各国料理。",
+    "hargaTeks": "メイン料理 Rp 60–240k（2026年1月のメニュー写真）"
+  },
+  "kurasi-winglok-braga": {
+    "deskripsi": "Jalan Braga にある香港式点心の店。24時間営業。",
+    "signature": "香港式点心",
+    "hargaTeks": "1人 Rp 50–75k（Google マップ）"
+  },
+  "kurasi-winglok-sukajadi": {
+    "deskripsi": "Winglok の Jalan Sukajadi 店：香港式点心、24時間営業。",
+    "signature": "香港式点心",
+    "hargaTeks": "メイン料理 Rp 35–55k（2026年8月のメニュー写真）"
+  }
+}

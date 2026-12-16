@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "snapshotDate": "2026-10-29",
+  "osmTimestamp": "2026-10-28T17:59:25Z",
+  "generatedAt": "2026-10-28T18:03:37.956Z",
+  "total": 2098,
+  "byTier": {
+    "1": 53,
+    "2": 2045
+  },
+  "bySource": {
+    "kurasi": 53,
+    "osm": 2045
+  },
+  "byJenis": {
+    "kafe": 486,
+    "restoran": 1240,
+    "fine-dining": 5,
+    "warung": 90,
+    "jajanan": 38,
+    "kedai-hidangan-penutup": 74,
+    "bakery": 131,
+    "food-court": 34,
+    "belum-diketahui": 0
+  },
+  "byMasakan": {
+    "indonesia": 285,
+    "sunda": 21,
+    "padang": 43,
+    "barat": 122,
+    "india": 2,
+    "korea": 18,
+    "jepang": 99,
+    "china": 24,
+    "timur-tengah": 18,
+    "seafood": 17,
+    "belum-diketahui": 1479
+  },
+  "byArea": {
+    "sukabirus": 16,
+    "buah-batu": 92,
+    "dayeuhkolot": 9,
+    "bojongsoang": 9,
+    "braga": 89,
+    "dago": 258,
+    "riau": 212,
+    "cihampelas": 121,
+    "setiabudhi": 72,
+    "pasteur": 38,
+    "kota-lain": 21,
+    "tanpa-area": 1161
+  },
+  "coverage": {
+    "definition": "Kota Bandung + Kecamatan Dayeuhkolot dan Bojongsoang (Kabupaten Bandung), sebagai satu kotak batas (bounding box).",
+    "bbox": {
+      "south": -7.01416,
+      "west": 107.54536,
+      "north": -6.83685,
+      "east": 107.73953
+    },
+    "boundaries": [
+      {
+        "name": "Kota Bandung",
+        "osmId": "relation/13290062"
+      },
+      {
+        "name": "Dayeuhkolot",
+        "osmId": "relation/19172317"
+      },
+      {
+        "name": "Bojongsoang",
+        "osmId": "relation/19172316"
+      }
+    ]
+  },
+  "campus": {
+    "name": "Telkom University",
+    "osmId": "way/557649490",
+    "lat": -6.973233,
+    "lng": 107.630299
+  },
+  "sources": {
+    "osm": {
+      "endpoint": "https://overpass-api.de/api/interpreter",
+      "attribution": "© OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "licenseUrl": "https://www.openstreetmap.org/copyright",
+      "query": "[out:json][timeout:300][bbox:-7.01416,107.54536,-6.83685,107.73953];\n(\n  nwr[\"amenity\"~\"^(restaurant|cafe|fast_food|food_court|ice_cream|bakery)$\"];\n  nwr[\"shop\"~\"^(bakery|pastry)$\"];\n  nwr[\"shop\"=\"kiosk\"][\"cuisine\"];\n);\nout geom;"
+    },
+    "kurasi": {
+      "count": 53,
+      "checkedAt": [
+        "2026-10-29",
+        "2026-10-30"
+      ]
+    }
+  },
+  "excluded": {
+    "diganti-kurasi": 17,
+    "dikecualikan-manual": 8,
+    "tanpa-nama": 42,
+    "tutup": 5
+  },
+  "review": {
+    "duplicateFlags": 27,
+    "tier1Overrides": 17
+  }
+}

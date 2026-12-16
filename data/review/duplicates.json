@@ -1,0 +1,380 @@
+[
+  {
+    "name": "Broy.co",
+    "distanceM": 3,
+    "a": {
+      "id": "osm-node-11459991304",
+      "name": "Broy.co",
+      "source": "osm"
+    },
+    "b": {
+      "id": "osm-way-630357609",
+      "name": "Broy.co",
+      "source": "osm"
+    }
+  },
+  {
+    "name": "Mako",
+    "distanceM": 21,
+    "a": {
+      "id": "osm-node-11538747834",
+      "name": "Mako",
+      "source": "osm"
+    },
+    "b": {
+      "id": "osm-node-11538747836",
+      "name": "Mako",
+      "source": "osm"
+    }
+  },
+  {
+    "name": "Kenangan Signature",
+    "distanceM": 0,
+    "a": {
+      "id": "osm-node-11538797859",
+      "name": "Kenangan Signature",
+      "source": "osm"
+    },
+    "b": {
+      "id": "osm-node-11539026816",
+      "name": "Kenangan Signature",
+      "source": "osm"
+    }
+  },
+  {
+    "name": "Dear Clio",
+    "distanceM": 0,
+    "a": {
+      "id": "osm-node-11538797861",
+      "name": "Dear Clio",
+      "source": "osm"
+    },
+    "b": {
+      "id": "osm-node-11539026818",
+      "name": "Dear Clio",
+      "source": "osm"
+    }
+  },
+  {
+    "name": "Flash Coffee",
+    "distanceM": 1,
+    "a": {
+      "id": "osm-node-11991134877",
+      "name": "Flash Coffee",
+      "source": "osm"
+    },
+    "b": {
+      "id": "osm-node-12843711959",
+      "name": "flash coffee",
+      "source": "osm"
+    }
+  },
+  {
+    "name": "Cafe de Musee",
+    "distanceM": 1,
+    "a": {
+      "id": "osm-node-12014712322",
+      "name": "Cafe de Musee",
+      "source": "osm"
+    },
+    "b": {
+      "id": "osm-way-1293670818",
+      "name": "Cafe De Musee",
+      "source": "osm"
+    }
+  },
+  {
+    "name": "Baso Padasuka",
+    "distanceM": 1,
+    "a": {
+      "id": "osm-node-12624634819",
+      "name": "Baso Padasuka",
+      "source": "osm"
+    },
+    "b": {
+      "id": "osm-node-12624664319",
+      "name": "Baso Padasuka",
+      "source": "osm"
+    }
+  },
+  {
+    "name": "Wizzmie",
+    "distanceM": 2,
+    "a": {
+      "id": "osm-node-12625095868",
+      "name": "Wizzmie",
+      "source": "osm"
+    },
+    "b": {
+      "id": "osm-node-12625099349",
+      "name": "wizzmie",
+      "source": "osm"
+    }
+  },
+  {
+    "name": "Temu Roti",
+    "distanceM": 0,
+    "a": {
+      "id": "osm-node-12965822167",
+      "name": "Temu Roti",
+      "source": "osm"
+    },
+    "b": {
+      "id": "osm-node-12965835150",
+      "name": "Temu Roti",
+      "source": "osm"
+    }
+  },
+  {
+    "name": "Warung Nasi Toeang By Tjahja",
+    "distanceM": 3,
+    "a": {
+      "id": "osm-node-13058936812",
+      "name": "Warung Nasi Toeang By Tjahja",
+      "source": "osm"
+    },
+    "b": {
+      "id": "osm-node-13058949623",
+      "name": "Warung Nasi TOEANG By Tjahja",
+      "source": "osm"
+    }
+  },
+  {
+    "name": "kalatemu",
+    "distanceM": 5,
+    "a": {
+      "id": "osm-node-14254391404",
+      "name": "kalatemu",
+      "source": "osm"
+    },
+    "b": {
+      "id": "osm-way-1565417633",
+      "name": "kalatemu",
+      "source": "osm"
+    }
+  },
+  {
+    "name": "Noah's Barn",
+    "distanceM": 26,
+    "a": {
+      "id": "osm-node-4256140907",
+      "name": "Noah's Barn",
+      "source": "osm"
+    },
+    "b": {
+      "id": "osm-way-376352095",
+      "name": "Noah's Barn",
+      "source": "osm"
+    }
+  },
+  {
+    "name": "Thai Palace",
+    "distanceM": 28,
+    "a": {
+      "id": "osm-node-4320934811",
+      "name": "Thai Palace",
+      "source": "osm"
+    },
+    "b": {
+      "id": "osm-way-377299687",
+      "name": "Thai Palace",
+      "source": "osm"
+    }
+  },
+  {
+    "name": "Simpang Raya Bandung",
+    "distanceM": 2,
+    "a": {
+      "id": "osm-node-5558799026",
+      "name": "Simpang Raya Bandung",
+      "source": "osm"
+    },
+    "b": {
+      "id": "osm-way-1358671241",
+      "name": "Simpang Raya Bandung",
+      "source": "osm"
+    }
+  },
+  {
+    "name": "Masagi Coffee",
+    "distanceM": 2,
+    "a": {
+      "id": "osm-node-9213347718",
+      "name": "Masagi Coffee",
+      "source": "osm"
+    },
+    "b": {
+      "id": "osm-way-522949351",
+      "name": "Masagi Coffee",
+      "source": "osm"
+    }
+  },
+  {
+    "name": "Mr. Roastman Experience",
+    "distanceM": 9,
+    "a": {
+      "id": "osm-node-9213367317",
+      "name": "Mr. Roastman Experience",
+      "source": "osm"
+    },
+    "b": {
+      "id": "osm-way-550634184",
+      "name": "Mr Roastman Experience",
+      "source": "osm"
+    }
+  },
+  {
+    "name": "Coffee Lab 5758",
+    "distanceM": 6,
+    "a": {
+      "id": "osm-way-521696656",
+      "name": "Coffee Lab 5758",
+      "source": "osm"
+    },
+    "b": {
+      "id": "osm-way-521696657",
+      "name": "Coffee Lab 5758",
+      "source": "osm"
+    }
+  },
+  {
+    "name": "terasararea Coffee",
+    "distanceM": 13,
+    "a": {
+      "id": "osm-way-854403063",
+      "name": "terasararea Coffee",
+      "source": "osm"
+    },
+    "b": {
+      "id": "osm-way-854403064",
+      "name": "terasararea coffee",
+      "source": "osm"
+    }
+  },
+  {
+    "name": "Parc C Coffe & Eatery",
+    "distanceM": 13,
+    "a": {
+      "id": "osm-way-866946501",
+      "name": "Parc C Coffe & Eatery",
+      "source": "osm"
+    },
+    "b": {
+      "id": "osm-way-866946502",
+      "name": "Parc C Coffe & Eatery",
+      "source": "osm"
+    }
+  },
+  {
+    "name": "Parc C Coffe & Eatery",
+    "distanceM": 21,
+    "a": {
+      "id": "osm-way-866946501",
+      "name": "Parc C Coffe & Eatery",
+      "source": "osm"
+    },
+    "b": {
+      "id": "osm-way-866946503",
+      "name": "Parc C Coffe & Eatery",
+      "source": "osm"
+    }
+  },
+  {
+    "name": "Parc C Coffe & Eatery",
+    "distanceM": 20,
+    "a": {
+      "id": "osm-way-866946501",
+      "name": "Parc C Coffe & Eatery",
+      "source": "osm"
+    },
+    "b": {
+      "id": "osm-way-866946504",
+      "name": "Parc C Coffe & Eatery",
+      "source": "osm"
+    }
+  },
+  {
+    "name": "Parc C Coffe & Eatery",
+    "distanceM": 8,
+    "a": {
+      "id": "osm-way-866946502",
+      "name": "Parc C Coffe & Eatery",
+      "source": "osm"
+    },
+    "b": {
+      "id": "osm-way-866946503",
+      "name": "Parc C Coffe & Eatery",
+      "source": "osm"
+    }
+  },
+  {
+    "name": "Parc C Coffe & Eatery",
+    "distanceM": 12,
+    "a": {
+      "id": "osm-way-866946502",
+      "name": "Parc C Coffe & Eatery",
+      "source": "osm"
+    },
+    "b": {
+      "id": "osm-way-866946504",
+      "name": "Parc C Coffe & Eatery",
+      "source": "osm"
+    }
+  },
+  {
+    "name": "Parc C Coffe & Eatery",
+    "distanceM": 14,
+    "a": {
+      "id": "osm-way-866946503",
+      "name": "Parc C Coffe & Eatery",
+      "source": "osm"
+    },
+    "b": {
+      "id": "osm-way-866946504",
+      "name": "Parc C Coffe & Eatery",
+      "source": "osm"
+    }
+  },
+  {
+    "name": "Adiksi Kopi",
+    "distanceM": 5,
+    "a": {
+      "id": "osm-way-885484098",
+      "name": "Adiksi Kopi",
+      "source": "osm"
+    },
+    "b": {
+      "id": "osm-way-885484099",
+      "name": "Adiksi Kopi",
+      "source": "osm"
+    }
+  },
+  {
+    "name": "Adiksi Kopi",
+    "distanceM": 11,
+    "a": {
+      "id": "osm-way-885484098",
+      "name": "Adiksi Kopi",
+      "source": "osm"
+    },
+    "b": {
+      "id": "osm-way-885484103",
+      "name": "Adiksi Kopi",
+      "source": "osm"
+    }
+  },
+  {
+    "name": "Adiksi Kopi",
+    "distanceM": 11,
+    "a": {
+      "id": "osm-way-885484099",
+      "name": "Adiksi Kopi",
+      "source": "osm"
+    },
+    "b": {
+      "id": "osm-way-885484103",
+      "name": "Adiksi Kopi",
+      "source": "osm"
+    }
+  }
+]

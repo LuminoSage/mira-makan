@@ -1,0 +1,32 @@
+{
+  "fetchedAt": "2026-10-28T18:03:37.956Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "bbox": {
+    "south": -7.01416,
+    "west": 107.54536,
+    "north": -6.83685,
+    "east": 107.73953
+  },
+  "files": {
+    "boundaries": {
+      "query": "[out:json][timeout:180];\nrel[\"boundary\"=\"administrative\"][\"admin_level\"=\"5\"][\"name\"=\"Kota Bandung\"](-7.3,107.3,-6.6,108.0)->.kota;\nrel[\"boundary\"=\"administrative\"][\"admin_level\"=\"6\"][\"name\"~\"^(Dayeuhkolot|Bojongsoang|Buahbatu)$\"](-7.3,107.3,-6.6,108.0)->.kec;\n.kota out tags bb;\n.kec out geom;",
+      "osmTimestamp": "2026-10-28T17:59:25Z",
+      "elements": 4
+    },
+    "eateries": {
+      "query": "[out:json][timeout:300][bbox:-7.01416,107.54536,-6.83685,107.73953];\n(\n  nwr[\"amenity\"~\"^(restaurant|cafe|fast_food|food_court|ice_cream|bakery)$\"];\n  nwr[\"shop\"~\"^(bakery|pastry)$\"];\n  nwr[\"shop\"=\"kiosk\"][\"cuisine\"];\n);\nout geom;",
+      "osmTimestamp": "2026-10-28T17:59:25Z",
+      "elements": 2117
+    },
+    "streets": {
+      "query": "[out:json][timeout:180][bbox:-7.01416,107.54536,-6.83685,107.73953];\n(\n  way[\"highway\"][\"name\"=\"Jalan Sukabirus\"];\n  way[\"highway\"][\"name\"=\"Jalan Braga\"];\n  way[\"highway\"][\"name\"=\"Jalan Ir. H. Djuanda\"];\n  way[\"highway\"][\"name\"=\"Jalan L.L. RE. Martadinata\"];\n  way[\"highway\"][\"name\"=\"Jalan Laksamana Laut Raden Eddy Martadinata\"];\n  way[\"highway\"][\"name\"=\"Jalan Cihampelas\"];\n  way[\"highway\"][\"name\"=\"Jalan Dr. Setiabudi\"];\n  way[\"highway\"][\"name\"=\"Jalan Dokter Setiabudi\"];\n  way[\"highway\"][\"name\"=\"Jalan Pasteur\"];\n  way[\"highway\"][\"name\"=\"Jalan Dr. Djunjunan\"];\n  way[\"highway\"][\"name\"=\"Jalan Dokter Djunjunan\"];\n  way[\"highway\"][\"name\"=\"Jalan Buah Batu\"];\n);\nout geom;",
+      "osmTimestamp": "2026-10-28T18:00:27Z",
+      "elements": 260
+    },
+    "campus": {
+      "query": "[out:json][timeout:60][bbox:-7.01416,107.54536,-6.83685,107.73953];\nnwr[\"amenity\"=\"university\"][\"name\"=\"Telkom University\"];\nout geom;",
+      "osmTimestamp": "2026-10-28T18:02:27Z",
+      "elements": 1
+    }
+  }
+}

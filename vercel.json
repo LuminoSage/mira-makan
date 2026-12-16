@@ -1,0 +1,35 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "rewrites": [
+    { "source": "/tempat", "destination": "/tempat.html" },
+    { "source": "/tempat/:slug", "destination": "/tempat/:slug.html" },
+    { "source": "/:lang(en|su|zh|ko|ja)/tempat", "destination": "/:lang/tempat.html" },
+    { "source": "/:lang(en|su|zh|ko|ja)/tempat/:slug", "destination": "/:lang/tempat/:slug.html" },
+    { "source": "/:screen(jelajahi|peta|tersimpan)", "destination": "/:screen.html" },
+    { "source": "/tersimpan/:path+", "destination": "/tersimpan.html" },
+    { "source": "/:lang(en|su|zh|ko|ja)/:screen(jelajahi|peta|tersimpan)", "destination": "/:lang/:screen.html" },
+    { "source": "/:lang(en|su|zh|ko|ja)/tersimpan/:path+", "destination": "/:lang/tersimpan.html" },
+    { "source": "/:lang(en|su|zh|ko|ja)", "destination": "/:lang/index.html" },
+    { "source": "/:lang(en|su|zh|ko|ja)/:path*", "destination": "/:lang/index.html" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ],
+  "headers": [
+    {
+      "source": "/assets/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; img-src 'self' data: https://tile.openstreetmap.org; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'"
+        },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+        { "key": "Permissions-Policy", "value": "geolocation=(self), camera=(), microphone=()" },
+        { "key": "X-Content-Type-Options", "value": "nosniff" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "kurasi-499-restoran": {
+    "deskripsi": "Jalan A. Yani에 있는 할랄 중식당. 대표 메뉴는 499 나시고렝, 꿰띠아우(납작한 쌀국수), 푸융하이(중국식 오믈렛)예요.",
+    "signature": "499 나시고렝 (Nasi goreng 499)",
+    "hargaTeks": "1인 Rp 50–100k (Google 지도)"
+  },
+  "kurasi-al-jazeerah-signature": {
+    "deskripsi": "Jalan Ternate에 있는 중동 음식점. 나시 만디, 캅사, 나시 케불리와 중동식 간식 등이 있어요.",
+    "signature": "나시 만디, 캅사, 나시 케불리 (향신료 밥 요리)",
+    "hargaTeks": "마클루바 1인분 Rp 150–200k (2026년 5월 메뉴 사진)"
+  },
+  "kurasi-ali-baba-restoran": {
+    "deskripsi": "Jalan Buah Batu 근처, Jalan Karapitan에 있는 파키스탄 음식점.",
+    "hargaTeks": "1인 Rp 100–125k (Google 지도)"
+  },
+  "kurasi-angkringan-teteh": {
+    "deskripsi": "Jalan Braga에 있는 모던한 앙크링안(자바식 길거리 음식 노점). 늦은 오후부터 밤까지 열어요. 앙크링안 메뉴 말고도 순다식 가정식이 있고, 음악 공연이 자주 있어요.",
+    "signature": "순다식 가정식: 사유르 로데(코코넛 채소 조림), 소금에 절인 스팟 생선, 프라이드치킨",
+    "hargaTeks": "1인 Rp 25–50k (Google 지도)"
+  },
+  "kurasi-ayam-gepuk-nuklir-telkom": {
+    "deskripsi": "Telkom 대학교 맞은편, 2번 게이트 근처 Pujasera 푸드코트에 있어요. 아얌 게푹(두드려 편 프라이드치킨)에 밥, 두부, 템페를 곁들인 세트와 매운 삼발이 나와요.",
+    "signature": "아얌 게푹 세트와 매운 삼발",
+    "hargaTeks": "1인 Rp 25k 이하 (Google 지도)"
+  },
+  "kurasi-ayam-kremes-sambal-mangga-telkom": {
+    "deskripsi": "Telkom 대학교 맞은편 Pujasera 푸드코트에 있어요. 아얌 크레메스(바삭한 튀김 부스러기를 얹은 프라이드치킨)에 새콤달콤하고 매운 망고 삼발을 곁들여요. 닭껍질 사테, 닭간·모래집, 곱창도 있어요.",
+    "signature": "아얌 크레메스와 망고 삼발",
+    "hargaTeks": "1인 Rp 25k 이하 (Google 지도)"
+  },
+  "kurasi-bakeslane": {
+    "deskripsi": "Jl. Imam Bonjol에 있는 빵집으로, What's New Indonesia가 꼽은 요즘 뜨는 반둥 베이커리 목록에 들었어요.",
+    "hargaTeks": "1인 Rp 50–75k (Google 지도)"
+  },
+  "kurasi-bento-kopi-telkom": {
+    "deskripsi": "Telkom 캠퍼스 근처, Sukapura의 Jl. Mengger에 있는 Bento Kopi 지점. 새벽 1시까지 열어요.",
+    "hargaTeks": "1인 Rp 25–50k (Google 지도)"
+  },
+  "kurasi-bornga-bandung": {
+    "deskripsi": "Jalan Dr. Rajiman에 있는 한국식 바비큐 식당. 특별한 날을 위해 예약할 수 있는 VIP 룸이 있어요.",
+    "signature": "한국식 바비큐",
+    "hargaTeks": "메인 메뉴 Rp 108–120k (2025년 5월 메뉴 사진)"
+  },
+  "kurasi-braci-bandung": {
+    "deskripsi": "Jalan Sulanjana에 있는 캐주얼 파인 다이닝. 이탈리아, 아시아, 서양의 영향을 받은 요리로 특별한 날에 잘 어울려요.",
+    "hargaTeks": "메인 메뉴 Rp 59–220k++ (2026년 6월 메뉴 사진)"
+  },
+  "kurasi-braga-permai": {
+    "deskripsi": "Jalan Braga에 있는 옛 분위기의 전설적인 레스토랑. 포퍼체스, 비터발렌, 스테이크 같은 유럽 클래식 메뉴와 함께 나시고렝과 사테도 있어요. 테라스가 있고 주말에는 음악 공연이 자주 열려요.",
+    "signature": "포퍼체스 (네덜란드식 미니 팬케이크)",
+    "hargaTeks": "메인 메뉴 Rp 80–270k (2026년 10월 메뉴 사진)"
+  },
+  "kurasi-cafe-dpakar": {
+    "deskripsi": "자연 속 분위기로 유명한 Dago Pakar의 카페. 주말에는 더 일찍 문을 열어요.",
+    "hargaTeks": "1인 Rp 25–50k (Google 지도)"
+  },
+  "kurasi-chicken-katsuna-telkom": {
+    "deskripsi": "Telkom 대학교 맞은편 Pujasera 푸드코트의 가게. 카츠와 덮밥 전문이에요: 여러 소스를 곁들인 카츠 덮밥, 카츠 세트, 버거까지 있어요.",
+    "signature": "치킨 카츠와 돈부리",
+    "hargaTeks": "1인 Rp 25k 이하 (Google 지도)"
+  },
+  "kurasi-dago-panyawangan": {
+    "deskripsi": "Jalan Ir. H. Juanda(Dago)에 있는 넓은 순다 음식점으로 여럿이 먹기 좋아요. 구라미 생선, 아얌 스룬뎅, 나시 투툭 온쫌, 소토 반둥, 공심채 볶음 같은 순다 요리가 있어요.",
+    "signature": "구라미 생선과 아얌 스룬뎅 (양념 코코넛 가루를 얹은 닭고기)",
+    "hargaTeks": "1인 Rp 75–100k (Google 지도)"
+  },
+  "kurasi-diagram-coffee-space": {
+    "deskripsi": "Telkom 캠퍼스 바로 앞, Jl. Telekomunikasi에 있는 커피숍. 직접 가도 되고 온라인으로 주문해도 돼요.",
+    "hargaTeks": "1인 Rp 25–50k (Google 지도)"
+  },
+  "kurasi-doroti": {
+    "deskripsi": "Jl. Gempol Wetan에 있는 베이커리로, 여러 맛의 소금빵으로 유명해요. 폴로번, 카레빵, 식빵, 케이크도 있어요.",
+    "signature": "여러 맛의 소금빵",
+    "hargaTeks": "1인 Rp 25–50k (Google 지도)"
+  },
+  "kurasi-fong-sheng-paskal": {
+    "deskripsi": "Paskal Hyper Square에 있는 홍콩식 국수·딤섬 가게. 아침부터 새벽 3시까지 열어요.",
+    "signature": "홍콩식 국수",
+    "hargaTeks": "면·밥 메뉴 Rp 32–35k (2025년 7월 메뉴 사진)"
+  },
+  "kurasi-golden-bay-seafood": {
+    "deskripsi": "Jalan Riau에 있는 활해산물 식당. 싱가포르 칠리크랩, 마늘 찐 굴, 해산물 두부 뚝배기가 있어요.",
+    "signature": "싱가포르 칠리크랩"
+  },
+  "kurasi-hdl-293-seafood": {
+    "deskripsi": "Jalan Cilaki에 있는 오래된 해산물 식당으로, 해산물 메뉴가 다양해서 가족 식사에 좋아요."
+  },
+  "kurasi-jalaseafood-lengkong": {
+    "deskripsi": "게, 새우, 조개를 테이블에 쏟아 놓고 먹는 시푸드 툼파. 매운 파당 소스, 솔티드 에그, 블랙페퍼 중에서 골라요.",
+    "signature": "시푸드 툼파 (테이블에 쏟아 먹는 해산물)",
+    "hargaTeks": "1인 Rp 50–200k (Google 지도)"
+  },
+  "kurasi-joseon-korean-chicken-telkom": {
+    "deskripsi": "Telkom 대학교 맞은편 Pujasera 푸드코트에 있어요. 오리지널, 치즈, 유자 마요, 바비큐 중에서 고르는 한국식 소스 치킨 덮밥이에요.",
+    "signature": "한국식 소스 치킨 덮밥"
+  },
+  "kurasi-jung-chan-dining": {
+    "deskripsi": "인도네시아 최초의 한식 파인 다이닝으로 소개되며, 발효 재료에 집중해요. 자리가 여섯 석뿐이라 예약하는 게 좋아요.",
+    "signature": "발효 재료를 쓴 한식 요리",
+    "hargaTeks": "1인 Rp 250k 이상 (Google 지도)"
+  },
+  "kurasi-karbon-dago-pakar": {
+    "deskripsi": "Resort Dago Pakar에서 즐기는 파인 다이닝으로, 숯불에 구운 고기를 포함한 직화 요리가 중심이에요.",
+    "signature": "직화로 구운 고기",
+    "hargaTeks": "1인 Rp 250k 이상 (Google 지도)"
+  },
+  "kurasi-kedai-sinai-adventure": {
+    "deskripsi": "Telkom 대학교 로터리 뒤편의 카페. 식사보다는 커피와 차가 중심이에요. 인테리어는 옛날 분위기이고, 에어컨은 없지만 시원해요."
+  },
+  "kurasi-kepiting-chef-epi-pasteur": {
+    "deskripsi": "게 요리로 유명한 Jalan Pasteur의 해산물 식당. 새우말이도 추천해요.",
+    "signature": "게와 새우말이",
+    "hargaTeks": "1인 Rp 100–250k (Google 지도)"
+  },
+  "kurasi-kitchen-korea": {
+    "deskripsi": "Jalan Surya Sumantri에 있는 한식당. Kumparan에 따르면 가격이 저렴해서 특히 대학생에게 좋아요.",
+    "signature": "김치와 무지개 대박",
+    "hargaTeks": "1인 Rp 25k 이하 (Google 지도)"
+  },
+  "kurasi-kopi-laka-laka-telkom": {
+    "deskripsi": "Telkom 캠퍼스 근처 Jl. Telekomunikasi Raya, BNI 은행 바로 옆에 있는 커피숍."
+  },
+  "kurasi-kopi-selasar-sunaryo": {
+    "deskripsi": "Bukit Pakar Timur의 Selasar Sunaryo 아트 스페이스 안에 있는 커피숍. 커피를 마시면서 갤러리도 둘러볼 수 있어요.",
+    "hargaTeks": "1인 Rp 25–50k (Google 지도)"
+  },
+  "kurasi-kopi-toko-djawa-braga": {
+    "deskripsi": "Jalan Braga의 역사적인 건물에 있는 커피숍. 분위기가 조용해서 카페에서 일하거나 느긋하게 아침 먹기 좋아요.",
+    "signature": "인도네시아 각지의 싱글 오리진 커피",
+    "hargaTeks": "Rp 25–55k"
+  },
+  "kurasi-korean-house-bandung": {
+    "deskripsi": "Jalan Sukajadi에 있는 한식당으로, 실내석과 야외 정원이 있어요. 한국식 바비큐 세트가 있어요.",
+    "signature": "한국식 바비큐 세트"
+  },
+  "kurasi-latteria-gelato-paskal": {
+    "deskripsi": "Paskal Hyper Square에 있는 젤라토 가게로, 클래식한 맛 말고도 다양한 맛이 있어요. 산책 후 들르기 좋아요."
+  },
+  "kurasi-luxury-fusion-bandung": {
+    "deskripsi": "Jalan Asia Afrika에 레스토랑, 오픈 키친, 바, 라운지가 한 공간에 있어요. 현대적인 기법에 여러 문화의 맛을 더한 퓨전 요리예요.",
+    "signature": "랍스터 락사와 오징어 나시고렝",
+    "hargaTeks": "1인 Rp 200–225k (Google 지도)"
+  },
+  "kurasi-ma-uneh-setiabudi": {
+    "deskripsi": "Jl. Dr. Setiabudi에 있는 순다 음식점으로, 아침부터 밤까지 열어요."
+  },
+  "kurasi-matbakhi-arabian-food": {
+    "deskripsi": "Jalan Talaga Bodas에 있는 아랍 음식점. 나시 케불리, 염소고기 나시 만디, 쿠나파가 있고, 대가족이 오기 편한 분위기예요.",
+    "signature": "나시 케불리와 염소고기 나시 만디",
+    "hargaTeks": "메인 메뉴 Rp 65–90k (공식 메뉴)"
+  },
+  "kurasi-matsuri-jiro": {
+    "deskripsi": "Jalan Setiabudi에 있는 일식당으로, 다다미 개별실이 있어요. 오츠마미(안주), 오코노미야키, 사시미, 가족 세트가 있어요.",
+    "signature": "오코노미야키와 사시미",
+    "hargaTeks": "1인 Rp 100–250k (Google 지도)"
+  },
+  "kurasi-midori-bandung": {
+    "deskripsi": "일본풍 인테리어의 조용한 일식당. 스시, 샤부샤부, 생선구이, 일본식 카레, 라멘까지 있어요.",
+    "signature": "스시, 샤부샤부, 라멘",
+    "hargaTeks": "1인 Rp 75–200k (Google 지도)"
+  },
+  "kurasi-mmbs-restaurant": {
+    "deskripsi": "Jalan Pelesiran에 있는 모던 순다 파인 다이닝. 좌석은 16석뿐이고, 원하는 만큼 내는 방식이에요.",
+    "hargaTeks": "원하는 만큼 결제; 방문자 기준 1인 Rp 175–200k (Google 지도)"
+  },
+  "kurasi-nasi-bancakan": {
+    "deskripsi": "뷔페식 순다 음식점이에요. 짠 생선, 프라이드치킨부터 사유르 아슴(타마린드 채소국)까지 직접 담고, 즉석에서 만든 삼발 다닥을 곁들여요. 점심시간에는 보통 붐벼요.",
+    "signature": "즉석 삼발 다닥을 곁들인 순다식 뷔페",
+    "hargaTeks": "1인 Rp 25–50k"
+  },
+  "kurasi-nichi-izakaya": {
+    "deskripsi": "Jalan Sumbawa에 있는 이자카야로, 분위기가 따뜻하고 인테리어가 눈에 띄어요. 방문자들은 죽이 최고라고 해요.",
+    "signature": "대표 메뉴인 죽",
+    "hargaTeks": "1인 Rp 75–200k (Google 지도)"
+  },
+  "kurasi-pancong-balap": {
+    "deskripsi": "캠퍼스 근처 Jl. Sukapura에 있는 판쫑(인도네시아식 코코넛 팬케이크) 가게. 낮부터 새벽 3시까지 열어서 한밤중 허기를 달래 줘요.",
+    "hargaTeks": "1인 Rp 25k 이하 (Google 지도)"
+  },
+  "kurasi-parit-9-seafood": {
+    "deskripsi": "Jalan Anggrek에 있는 합리적인 가격의 해산물 식당. 대표 메뉴는 싱가포르 소스 게 요리예요.",
+    "signature": "싱가포르 소스 게 요리",
+    "hargaTeks": "1인 Rp 50–200k (Google 지도)"
+  },
+  "kurasi-peach-of-cake": {
+    "deskripsi": "Jl. Karangsari에 있는 디저트 카페로, 한국풍 인테리어예요. 조각 케이크, 티라미수, 파이, 크루아상, 쿠키까지 있어요.",
+    "signature": "조각 케이크와 티라미수",
+    "hargaTeks": "1인 Rp 50–75k"
+  },
+  "kurasi-plataran-bandung": {
+    "deskripsi": "Jalan Diponegoro에 있는 파인 다이닝 레스토랑으로, 여러 나라의 전통 요리를 선보여요.",
+    "hargaTeks": "1인 Rp 250k 이상 (Google 지도)"
+  },
+  "kurasi-rui-bandung": {
+    "deskripsi": "Jalan Bahureksa에 있는 우아하면서도 가족 친화적인 일식당. 편한 식사나 특별한 날 모두 잘 어울려요.",
+    "hargaTeks": "1인 Rp 100–250k (Google 지도)"
+  },
+  "kurasi-saisan-teppan-izakaya": {
+    "deskripsi": "Jalan Dago에 있는 데판야키 겸 이자카야로, 고급스러운 분위기예요.",
+    "signature": "데판구이와 스미비야키 (숯불구이)"
+  },
+  "kurasi-santung-restaurant": {
+    "deskripsi": "1972년부터 영업한 Jalan Cibadak의 할랄 중식당. 완탕과 야미엔(달콤한 간장 비빔면)으로 유명해요.",
+    "signature": "완탕과 야미엔",
+    "hargaTeks": "1인 Rp 25–75k (Google 지도)"
+  },
+  "kurasi-sincere-paskal": {
+    "deskripsi": "작은 조각부터 생일 케이크까지 종류가 많은 케이크 가게. 인기 메뉴는 코리안 딸기 쇼트케이크예요. 모이기 좋은 편안한 공간이에요.",
+    "signature": "코리안 딸기 쇼트케이크",
+    "hargaTeks": "1인 Rp 25–50k (Google 지도)"
+  },
+  "kurasi-smulbits": {
+    "deskripsi": "Surapati Core에 있는 디저트 가게 겸 베이킹 스튜디오. 케이크, 쿠키, 스콘, 키시, 커피가 있고 가끔 케이크 데코 클래스도 열려요. 자주 꽉 차니 미리 예약하는 게 좋아요.",
+    "signature": "미소 바스크 치즈케이크",
+    "hargaTeks": "케이크 조각당 Rp 35–45k"
+  },
+  "kurasi-spice-affair": {
+    "deskripsi": "2018년에 문을 연 Jalan Sukajadi의 인도 음식점. 마살라 도사 같은 남인도 요리로 유명해요.",
+    "signature": "마살라 도사, 이들리 삼바르, 파니 푸리",
+    "hargaTeks": "1인 Rp 100–250k (Google 지도)"
+  },
+  "kurasi-the-deli-bakes-pudak": {
+    "deskripsi": "따뜻하고 넓은 실내·실외 공간이 있는 디저트 카페. 대표 메뉴는 바스크 치즈케이크, 카눌레, 모찌 치즈케이크예요. 자주 붐벼서 대기 명단을 쓸 때도 있어요.",
+    "signature": "바스크 치즈케이크",
+    "hargaTeks": "1인 Rp 50–100k"
+  },
+  "kurasi-the-stone-cafe": {
+    "deskripsi": "Dago 언덕 위쪽에 있는 캐주얼한 야외 레스토랑으로, 3층 건물에서 아름다운 경치를 볼 수 있어요. 메뉴는 세계 요리예요.",
+    "hargaTeks": "메인 메뉴 Rp 60–240k (2026년 1월 메뉴 사진)"
+  },
+  "kurasi-winglok-braga": {
+    "deskripsi": "Jalan Braga에 있는 홍콩식 딤섬집으로, 24시간 영업해요.",
+    "signature": "홍콩식 딤섬",
+    "hargaTeks": "1인 Rp 50–75k (Google 지도)"
+  },
+  "kurasi-winglok-sukajadi": {
+    "deskripsi": "Jalan Sukajadi에 있는 Winglok 지점: 홍콩식 딤섬, 24시간 영업.",
+    "signature": "홍콩식 딤섬",
+    "hargaTeks": "메인 메뉴 Rp 35–55k (2026년 8월 메뉴 사진)"
+  }
+}

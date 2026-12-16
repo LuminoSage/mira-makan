@@ -1,0 +1,1983 @@
+{
+  "$comment": "Tier 1 (kurasi). Hand-written records, each verified on 2026-10-29 or 2026-10-30 (its checkedAt) against its Google Maps listing and, where one could be found and checked, a written source. Keys starting with _ are curation notes and are stripped by the build. Leads from Appendix A that could not be verified are listed in DATA.md. See DATA.md for the rules.",
+  "venues": [
+    {
+      "id": "kurasi-diagram-coffee-space",
+      "name": "Diagram Coffee & Space",
+      "tier": 1,
+      "source": "kurasi",
+      "sourceUrl": "https://openlibrary.telkomuniversity.ac.id/pustaka/files/229587/abstract/perancangan-model-bisnis-menggunakan-metode-business-model-canvas-di-diagram-coffee-dalam-bentuk-buku-karya-ilmiah.pdf",
+      "lat": -6.9728904,
+      "lng": 107.6354741,
+      "locationSource": "user-pin",
+      "locationPrecision": "point",
+      "area": "sukabirus",
+      "address": "Jl. Telekomunikasi No. 237, Sukapura, Dayeuhkolot, Kabupaten Bandung",
+      "jenis": "kafe",
+      "masakan": [],
+      "rasa": [
+        "kopi"
+      ],
+      "harga": 2,
+      "hargaTeks": "Rp 25–50k/orang (Google Maps)",
+      "jamBuka": "Sen–Jum 08.30–22.00 · Sab–Min 08.30–23.00",
+      "cocok": [],
+      "deskripsi": "Kedai kopi di Jl. Telekomunikasi, selangkah dari kampus Telkom. Bisa datang langsung atau pesan online.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Diagram%20Coffee%20%26%20Space%2C%20Jl.%20Telekomunikasi%20No.%20237%2C%20Sukapura%2C%20Dayeuhkolot%2C%20Kabupaten%20Bandung",
+      "checkedAt": "2026-10-29",
+      "_verifikasi": {
+        "dicek": "2026-10-29",
+        "googleMapsListing": "https://www.google.com/maps/place/Diagram+Coffee+%26+Space/@-6.9728904,107.6354741,17z/data=!3m1!4b1!4m6!3m5!1s0x2e68e969bc54be89:0x2cde296cfcd5b037!8m2!3d-6.9728904!4d107.6354741!16s%2Fg%2F11pz39b_xr",
+        "leadAppendixA": "Sukabirus · kafe · nugas · aksarapers.com (tidak bisa diakses saat verifikasi)",
+        "catatan": [
+          "Alamat, jam buka, dan kategori dari listing Google Maps.",
+          "Sumber tertulis: skripsi Telkom University tentang model bisnis Diagram Coffee (alamat Jl. Telekomunikasi No. 237).",
+          "Klaim \"nugas\" dari lead tidak bisa diverifikasi, jadi tidak dicantumkan.",
+          "Area dari aturan jalan: 155 m dari Jalan Sukabirus.",
+          "Google Maps, dibuka 30 Okt 2026 dengan login akun Google: \"harga per orang\" Rp25.000–50.000 (laporan pengunjung). Pita harga 2 dari titik tengah kisaran (Rp 37,5k)."
+        ]
+      }
+    },
+    {
+      "id": "kurasi-bento-kopi-telkom",
+      "name": "Bento Kopi Telkom Bandung",
+      "tier": 1,
+      "source": "kurasi",
+      "sourceUrl": "https://www.google.com/maps/place/Bento+Kopi+Telkom+Bandung/@-6.9681298,107.6291901,17z/data=!3m1!4b1!4m6!3m5!1s0x2e68e9f5a6c5e827:0x6ce23945c9fc99cc!8m2!3d-6.9681298!4d107.6291901!16s%2Fg%2F11kpdcz_t4",
+      "lat": -6.9681298,
+      "lng": 107.6291901,
+      "locationSource": "user-pin",
+      "locationPrecision": "point",
+      "area": "dayeuhkolot",
+      "address": "Jl. Mengger, Sukapura, Dayeuhkolot, Kabupaten Bandung",
+      "jenis": "kafe",
+      "masakan": [],
+      "rasa": [
+        "kopi"
+      ],
+      "harga": 2,
+      "hargaTeks": "Rp 25–50k/orang (Google Maps)",
+      "jamBuka": "Setiap hari 09.00–01.00",
+      "cocok": [],
+      "deskripsi": "Cabang Bento Kopi di Jl. Mengger, Sukapura, dekat kampus Telkom. Buka sampai jam 1 malam.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Bento%20Kopi%20Telkom%20Bandung%2C%20Jl.%20Mengger%2C%20Sukapura%2C%20Dayeuhkolot%2C%20Kabupaten%20Bandung",
+      "checkedAt": "2026-10-29",
+      "_verifikasi": {
+        "dicek": "2026-10-29",
+        "googleMapsListing": "https://www.google.com/maps/place/Bento+Kopi+Telkom+Bandung/@-6.9681298,107.6291901,17z/data=!3m1!4b1!4m6!3m5!1s0x2e68e9f5a6c5e827:0x6ce23945c9fc99cc!8m2!3d-6.9681298!4d107.6291901!16s%2Fg%2F11kpdcz_t4",
+        "leadAppendixA": "Sukabirus · kafe · view sawah · aksarapers.com (tidak bisa diakses saat verifikasi)",
+        "catatan": [
+          "Satu-satunya sumber yang bisa diverifikasi adalah listing Google Maps (kategori Kedai Kopi).",
+          "Klaim \"view sawah\" dari lead tidak bisa diverifikasi, jadi tidak dicantumkan.",
+          "Area dari aturan kecamatan: di dalam batas Kecamatan Dayeuhkolot (bukan dalam 300 m dari Jalan Sukabirus).",
+          "Google Maps, dibuka 30 Okt 2026 dengan login akun Google: \"harga per orang\" Rp25.000–50.000 (laporan pengunjung). Pita harga 2 dari titik tengah kisaran (Rp 37,5k)."
+        ]
+      }
+    },
+    {
+      "id": "kurasi-pancong-balap",
+      "name": "Pancong Balap",
+      "tier": 1,
+      "source": "kurasi",
+      "sourceUrl": "https://www.google.com/maps/place/Pancong+Balap/@-6.9696341,107.6342583,17z/data=!3m1!4b1!4m6!3m5!1s0x2e68e84d6a7fe935:0x83a0c7867da6885b!8m2!3d-6.9696341!4d107.6342583!16s%2Fg%2F11c48nnnzc",
+      "lat": -6.9696341,
+      "lng": 107.6342583,
+      "locationSource": "user-pin",
+      "locationPrecision": "point",
+      "area": "dayeuhkolot",
+      "address": "Jl. Sukapura, Sukapura, Dayeuhkolot, Bandung",
+      "jenis": "jajanan",
+      "masakan": [],
+      "rasa": [],
+      "harga": 1,
+      "hargaTeks": "Sampai Rp 25k/orang (Google Maps)",
+      "jamBuka": "Setiap hari 13.00–03.00",
+      "cocok": [],
+      "deskripsi": "Kedai pancong (panekuk) di Jl. Sukapura, dekat kampus. Buka dari siang sampai jam 3 pagi, penyelamat lapar tengah malam.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Pancong%20Balap%2C%20Jl.%20Sukapura%2C%20Sukapura%2C%20Dayeuhkolot%2C%20Bandung",
+      "checkedAt": "2026-10-29",
+      "_verifikasi": {
+        "dicek": "2026-10-29",
+        "googleMapsListing": "https://www.google.com/maps/place/Pancong+Balap/@-6.9696341,107.6342583,17z/data=!3m1!4b1!4m6!3m5!1s0x2e68e84d6a7fe935:0x83a0c7867da6885b!8m2!3d-6.9696341!4d107.6342583!16s%2Fg%2F11c48nnnzc",
+        "leadAppendixA": "Sukabirus · jajanan · malam · aksarapers.com (tidak bisa diakses saat verifikasi)",
+        "catatan": [
+          "Sumber: listing Google Maps (kategori Restoran Panekuk, buka sampai 03.00).",
+          "Area dari aturan kecamatan: Dayeuhkolot.",
+          "Google Maps, dibuka 30 Okt 2026 dengan login akun Google: \"harga per orang\" Rp1–25.000 (laporan pengunjung). Pita harga 1 dari titik tengah kisaran (Rp 13k)."
+        ]
+      }
+    },
+    {
+      "id": "kurasi-kedai-sinai-adventure",
+      "name": "Kedai Sinai Adventure",
+      "tier": 1,
+      "source": "kurasi",
+      "sourceUrl": "https://canteen.telkomuniversity.ac.id/kedai-sinai-adventure/",
+      "lat": -6.9727736,
+      "lng": 107.63354,
+      "locationSource": "user-pin",
+      "locationPrecision": "point",
+      "area": "sukabirus",
+      "address": "Jl. Telekomunikasi (belakang bundaran Telkom University), Sukapura, Dayeuhkolot, Kabupaten Bandung",
+      "jenis": "kafe",
+      "masakan": [],
+      "rasa": [
+        "kopi"
+      ],
+      "harga": null,
+      "hargaTeks": null,
+      "jamBuka": "Setiap hari 09.00–23.00",
+      "cocok": [
+        "nugas",
+        "nongkrong"
+      ],
+      "deskripsi": "Kafe di belakang bundaran Telkom University. Fokusnya kopi dan teh, bukan makanan berat. Interiornya bernuansa tempo dulu; tanpa AC tapi tetap adem.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kedai%20Sinai%20Adventure%2C%20Jl.%20Telekomunikasi%20(belakang%20bundaran%20Telkom%20University)%2C%20Sukapura%2C%20Dayeuhkolot%2C%20Kabupaten%20Bandung",
+      "checkedAt": "2026-10-29",
+      "_verifikasi": {
+        "dicek": "2026-10-29",
+        "googleMapsListing": "https://www.google.com/maps/place/Kedai+Sinai+Adventure/@-6.9727736,107.63354,17z/data=!3m1!4b1!4m6!3m5!1s0x2e68e93dcb9f984b:0xad86c2cc3fe55185!8m2!3d-6.9727736!4d107.63354!16s%2Fg%2F11ltzxmv6z",
+        "leadAppendixA": "Sukabirus · kafe · canteen.telkomuniversity.ac.id",
+        "catatan": [
+          "Halaman resmi kantin Telkom University: kafe di belakang bundaran, menu kopi dan teh tanpa makanan berat, cocok untuk bersantai atau mengerjakan tugas, tempat mahasiswa berkumpul.",
+          "Jam buka dari listing Google Maps.",
+          "Ulasan Google menyebut sambal, tapi sumber resmi tidak menyebut menu pedas, jadi \"pedas\" tidak dicantumkan."
+        ]
+      }
+    },
+    {
+      "id": "kurasi-kopi-laka-laka-telkom",
+      "name": "Kopi Laka Laka Telkom Bandung",
+      "tier": 1,
+      "source": "kurasi",
+      "sourceUrl": "https://www.google.com/maps/place/Kopi+Laka+Laka+Telkom+Bandung/@-6.9727803,107.6352907,17z/data=!3m1!4b1!4m6!3m5!1s0x2e68e9663dbecff1:0x5530eb1a9a5be34f!8m2!3d-6.9727803!4d107.6352907!16s%2Fg%2F11h7tdwp6m",
+      "lat": -6.9727803,
+      "lng": 107.6352907,
+      "locationSource": "user-pin",
+      "locationPrecision": "point",
+      "area": "sukabirus",
+      "address": "Jl. Telekomunikasi Raya No. 238 (sebelah BNI), Sukapura, Dayeuhkolot, Kabupaten Bandung",
+      "jenis": "kafe",
+      "masakan": [],
+      "rasa": [
+        "kopi"
+      ],
+      "harga": null,
+      "hargaTeks": null,
+      "jamBuka": "Setiap hari 10.00–22.00",
+      "cocok": [],
+      "deskripsi": "Kedai kopi di Jl. Telekomunikasi Raya, persis di sebelah BNI, dekat kampus Telkom.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kopi%20Laka%20Laka%20Telkom%20Bandung%2C%20Jl.%20Telekomunikasi%20Raya%20No.%20238%20(sebelah%20BNI)%2C%20Sukapura%2C%20Dayeuhkolot%2C%20Kabupaten%20Bandung",
+      "checkedAt": "2026-10-29",
+      "_verifikasi": {
+        "dicek": "2026-10-29",
+        "googleMapsListing": "https://www.google.com/maps/place/Kopi+Laka+Laka+Telkom+Bandung/@-6.9727803,107.6352907,17z/data=!3m1!4b1!4m6!3m5!1s0x2e68e9663dbecff1:0x5530eb1a9a5be34f!8m2!3d-6.9727803!4d107.6352907!16s%2Fg%2F11h7tdwp6m",
+        "leadAppendixA": "Sukabirus · kafe · menukulinar.net (domain sudah tidak ada saat verifikasi)",
+        "catatan": [
+          "Sumber: listing Google Maps (kategori Kedai Kopi, masih buka). Cabang Burangrang berstatus tutup permanen, cabang Telkom masih buka."
+        ]
+      }
+    },
+    {
+      "id": "kurasi-kopi-selasar-sunaryo",
+      "osmId": "node/12069149739",
+      "name": "Kopi Selasar Sunaryo",
+      "tier": 1,
+      "source": "kurasi",
+      "sourceUrl": "https://www.google.com/maps/place/Kopi+Selasar+Sunaryo/@-6.8586962,107.6367309,17z/data=!3m1!4b1!4m6!3m5!1s0x2e68e723d5389cf9:0x932e743711e8e798!8m2!3d-6.8586962!4d107.6367309!16s%2Fg%2F11b8jczrf8",
+      "lat": -6.8586576,
+      "lng": 107.6364995,
+      "locationSource": "osm-node",
+      "locationPrecision": "point",
+      "area": "dago",
+      "address": "Jl. Bukit Pakar Timur No. 100, Ciburial, Cimenyan, Kabupaten Bandung",
+      "jenis": "kafe",
+      "masakan": [],
+      "rasa": [
+        "kopi"
+      ],
+      "harga": 2,
+      "hargaTeks": "Rp 25–50k/orang (Google Maps)",
+      "jamBuka": "Setiap hari 10.00–18.00",
+      "cocok": [],
+      "deskripsi": "Kedai kopi di kompleks Selasar Sunaryo Art Space, Bukit Pakar Timur. Ngopi sambil mampir ke galeri seninya.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kopi%20Selasar%20Sunaryo%2C%20Jl.%20Bukit%20Pakar%20Timur%20No.%20100%2C%20Ciburial%2C%20Cimenyan%2C%20Kabupaten%20Bandung",
+      "checkedAt": "2026-10-29",
+      "_verifikasi": {
+        "dicek": "2026-10-29",
+        "googleMapsListing": "https://www.google.com/maps/place/Kopi+Selasar+Sunaryo/@-6.8586962,107.6367309,17z/data=!3m1!4b1!4m6!3m5!1s0x2e68e723d5389cf9:0x932e743711e8e798!8m2!3d-6.8586962!4d107.6367309!16s%2Fg%2F11b8jczrf8",
+        "leadAppendixA": "Dago · kafe · cozy · infowisatabandung.com (tidak dipakai: artikel menyebut \"24 jam, dua cabang\", bertentangan dengan listing)",
+        "catatan": [
+          "Koordinat dari OSM node/12069149739 (\"Kopi Selasar\"), sekitar 25 m dari pin Google Maps.",
+          "Kedai kopi dan Selasar Sunaryo Art Space punya alamat yang sama di Google Maps.",
+          "Area ditulis manual \"dago\": kawasan Dago Pakar, di luar radius 300 m Jalan Ir. H. Djuanda.",
+          "Google Maps, dibuka 30 Okt 2026 dengan login akun Google: \"harga per orang\" Rp25.000–50.000 (laporan pengunjung). Pita harga 2 dari titik tengah kisaran (Rp 37,5k)."
+        ]
+      }
+    },
+    {
+      "id": "kurasi-braga-permai",
+      "osmId": "way/519672860",
+      "name": "Braga Permai",
+      "tier": 1,
+      "source": "kurasi",
+      "sourceUrl": "https://www.liputan6.com/lifestyle/read/6151118/12-rekomendasi-tempat-makan-enak-di-braga-2025-cocok-untuk-kulineran-keluarga",
+      "lat": -6.9173561,
+      "lng": 107.6095199,
+      "locationSource": "osm-way",
+      "locationPrecision": "building",
+      "area": "braga",
+      "address": "Jl. Braga No. 58, Braga, Sumur Bandung, Kota Bandung",
+      "jenis": "restoran",
+      "masakan": [
+        "indonesia",
+        "barat"
+      ],
+      "rasa": [
+        "manis"
+      ],
+      "harga": 3,
+      "hargaTeks": "Menu utama Rp 80–270k (foto menu Okt 2026)",
+      "jamBuka": "Setiap hari 08.00–00.00",
+      "cocok": [
+        "keluarga"
+      ],
+      "signature": "Poffertjes",
+      "deskripsi": "Restoran legendaris bernuansa tempo dulu di Jalan Braga. Menunya klasik Eropa seperti poffertjes, bitterballen, dan steik, tapi ada juga nasi goreng dan sate. Ada teras, dan akhir pekan sering ada penampilan musik.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Braga%20Permai%2C%20Jl.%20Braga%20No.%2058%2C%20Braga%2C%20Sumur%20Bandung%2C%20Kota%20Bandung",
+      "checkedAt": "2026-10-29",
+      "_verifikasi": {
+        "dicek": "2026-10-29",
+        "googleMapsListing": "https://www.google.com/maps/place/Braga+Permai+Bandung/@-6.9173435,107.6095382,17z/data=!3m1!4b1!4m6!3m5!1s0x2e68e63aa8f14e4b:0x6ff769d88c0594cd!8m2!3d-6.9173435!4d107.6095382!16s%2Fg%2F1tjcrsc2",
+        "leadAppendixA": "Braga · restoran · kolonial · poffertjes",
+        "catatan": [
+          "Liputan6 (4 Sep 2025): menu klasik Eropa (poffertjes, bitterballen, ontbijtkoek, speculaas) plus nasi goreng, sate, steik; artikel tentang tempat makan Braga untuk keluarga.",
+          "Ringkasan listing Google Maps: restoran dengan teras dan musik live di akhir pekan; jam buka dari listing.",
+          "Koordinat dari OSM way/519672860 (titik tengah bangunan), sekitar 4 m dari pin Google Maps.",
+          "Foto buku menu di listing Google Maps (Okt 2026), semua harga nett: nasi goreng reguler mulai Rp80.000, mie Rp85.000, Asian Favourite Rp95.000–175.000, pasta Rp85.000–127.000, Western sampai Rp270.000 (Iga Bakar). Menu Happy Hour dan paket kopi tidak dihitung. Google Maps tidak menampilkan \"harga per orang\", jadi pita harga 3 diambil dari titik tengah harga menu utama (Rp 175k)."
+        ]
+      }
+    },
+    {
+      "id": "kurasi-kopi-toko-djawa-braga",
+      "osmId": "node/5803815453",
+      "name": "Kopi Toko Djawa (Braga)",
+      "tier": 1,
+      "source": "kurasi",
+      "sourceUrl": "https://www.grab.com/id/food-blog/panduan-kuliner-bandung-26-tempat-makan-legendaris-kafe-hits-cara-pesan-lewat-grab/",
+      "lat": -6.9174934,
+      "lng": 107.6092599,
+      "locationSource": "osm-node",
+      "locationPrecision": "point",
+      "area": "braga",
+      "address": "Jl. Braga No. 81, Braga, Sumur Bandung, Kota Bandung",
+      "jenis": "kafe",
+      "masakan": [],
+      "rasa": [
+        "kopi"
+      ],
+      "harga": 2,
+      "hargaTeks": "Rp 25–55k",
+      "jamBuka": "Setiap hari 08.00–22.00",
+      "cocok": [
+        "nugas",
+        "nongkrong"
+      ],
+      "signature": "Kopi single origin Nusantara",
+      "deskripsi": "Kedai kopi di bangunan bersejarah Jalan Braga. Suasananya tenang, enak buat kerja dari kafe atau sarapan santai.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kopi%20Toko%20Djawa%20(Braga)%2C%20Jl.%20Braga%20No.%2081%2C%20Braga%2C%20Sumur%20Bandung%2C%20Kota%20Bandung",
+      "checkedAt": "2026-10-29",
+      "_gantikanOsm": [
+        "node/12843721485"
+      ],
+      "_verifikasi": {
+        "dicek": "2026-10-29",
+        "googleMapsListing": "https://www.google.com/maps/place/Kopi+Toko+Djawa+(Braga)/@-6.9174648,107.6091855,17z/data=!3m1!4b1!4m6!3m5!1s0x2e68e73dd7d12d7f:0x55a80015d69222be!8m2!3d-6.9174648!4d107.6091855!16s%2Fg%2F11f3jnbqts",
+        "leadAppendixA": "Braga · kafe · heritage",
+        "catatan": [
+          "Grab (17 Sep 2026): Jl. Braga No. 81, kisaran harga Rp25.000–Rp55.000, menu andalan kopi single origin Nusantara, cocok untuk kerja remote atau brunch santai.",
+          "Jam buka dari listing Google Maps (08.00–22.00); artikel Grab menulis 07.00, dipakai yang di listing.",
+          "Pita harga 2 dari titik tengah kisaran (Rp 40k).",
+          "OSM punya dua node di titik yang sama (node/5803815453 dan node/12843721485); keduanya diganti record ini."
+        ],
+        "sumberLain": [
+          "https://www.liputan6.com/lifestyle/read/6151118/12-rekomendasi-tempat-makan-enak-di-braga-2025-cocok-untuk-kulineran-keluarga"
+        ]
+      }
+    },
+    {
+      "id": "kurasi-angkringan-teteh",
+      "name": "Angkringan Teteh",
+      "tier": 1,
+      "source": "kurasi",
+      "sourceUrl": "https://www.liputan6.com/lifestyle/read/6151118/12-rekomendasi-tempat-makan-enak-di-braga-2025-cocok-untuk-kulineran-keluarga",
+      "lat": -6.9192913,
+      "lng": 107.6099016,
+      "locationSource": "user-pin",
+      "locationPrecision": "point",
+      "area": "braga",
+      "address": "Jl. Braga No. 18A, Braga, Sumur Bandung, Kota Bandung",
+      "jenis": "jajanan",
+      "masakan": [
+        "indonesia",
+        "sunda"
+      ],
+      "rasa": [],
+      "harga": 2,
+      "hargaTeks": "Rp 25–50k/orang (Google Maps)",
+      "jamBuka": "Sen–Sel, Kam–Jum, Min 17.00–22.30 · Rab 15.00–22.00 · Sab 17.00–23.00",
+      "cocok": [
+        "nongkrong",
+        "keluarga"
+      ],
+      "signature": "Masakan rumahan Sunda: sayur lodeh, asin sepat, ayam goreng",
+      "deskripsi": "Angkringan bergaya modern di Jalan Braga, buka sore sampai malam. Selain menu angkringan, ada masakan rumahan Sunda. Sering ada penampilan musik.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Angkringan%20Teteh%2C%20Jl.%20Braga%20No.%2018A%2C%20Braga%2C%20Sumur%20Bandung%2C%20Kota%20Bandung",
+      "checkedAt": "2026-10-29",
+      "_verifikasi": {
+        "dicek": "2026-10-29",
+        "googleMapsListing": "https://www.google.com/maps/place/Angkringan+Teteh+Bandung/@-6.9192913,107.6099016,17z/data=!3m1!4b1!4m6!3m5!1s0x2e68e730d1b712e7:0x113011042b311621!8m2!3d-6.9192913!4d107.6099016!16s%2Fg%2F11sq4tync0",
+        "leadAppendixA": "Braga · jajanan · malam",
+        "catatan": [
+          "Liputan6 (4 Sep 2025): Jl. Braga No. 18A, konsep angkringan modern, masakan rumahan Sunda (sayur lodeh, asin sepat, ayam goreng), cocok untuk anak muda dan keluarga, sering ada live music.",
+          "Jam buka per hari dari listing Google Maps (kategori Restoran Jawa).",
+          "Google Maps, dibuka 30 Okt 2026 dengan login akun Google: \"harga per orang\" Rp25.000–50.000 (laporan pengunjung). Pita harga 2 dari titik tengah kisaran (Rp 37,5k)."
+        ]
+      }
+    },
+    {
+      "id": "kurasi-ma-uneh-setiabudi",
+      "osmId": "node/4329633659",
+      "name": "Ma' Uneh Setiabudi",
+      "tier": 1,
+      "source": "kurasi",
+      "sourceUrl": "https://www.google.com/maps/place/Ma'+Uneh+Setiabudi/@-6.8688589,107.5933697,17z/data=!3m1!4b1!4m6!3m5!1s0x2e68e695b821f449:0xef9d7fa201e6352f!8m2!3d-6.8688589!4d107.5933697!16s%2Fg%2F1tfjbz7p",
+      "lat": -6.8689556,
+      "lng": 107.593519,
+      "locationSource": "osm-node",
+      "locationPrecision": "point",
+      "area": "setiabudhi",
+      "address": "Jl. Dr. Setiabudi No. 159, Gegerkalong, Sukasari, Kota Bandung",
+      "jenis": "restoran",
+      "masakan": [
+        "sunda"
+      ],
+      "rasa": [],
+      "harga": null,
+      "hargaTeks": null,
+      "jamBuka": "Setiap hari 07.00–23.00",
+      "cocok": [],
+      "deskripsi": "Rumah makan Sunda di Jl. Dr. Setiabudi, buka dari pagi sampai malam.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Ma'%20Uneh%20Setiabudi%2C%20Jl.%20Dr.%20Setiabudi%20No.%20159%2C%20Gegerkalong%2C%20Sukasari%2C%20Kota%20Bandung",
+      "checkedAt": "2026-10-29",
+      "_verifikasi": {
+        "dicek": "2026-10-29",
+        "googleMapsListing": "https://www.google.com/maps/place/Ma'+Uneh+Setiabudi/@-6.8688589,107.5933697,17z/data=!3m1!4b1!4m6!3m5!1s0x2e68e695b821f449:0xef9d7fa201e6352f!8m2!3d-6.8688589!4d107.5933697!16s%2Fg%2F1tfjbz7p",
+        "leadAppendixA": "Braga · restoran Sunda · sekitarbandung.com (tidak dipakai: alamat di artikel, Jl. Karapitan No. 25, tidak ditemukan di Google Maps)",
+        "catatan": [
+          "Lead menyebut area Braga, tetapi Google Maps hanya menunjukkan Ma' Uneh Setiabudi (Jl. Dr. Setiabudi No. 159) dan satu cabang kecil di Jl. Pajajaran. Yang dikurasi adalah cabang Setiabudi.",
+          "Koordinat dari OSM node/4329633659 (\"Ma' Uneh\"), sekitar 20 m dari pin Google Maps.",
+          "Sumber: listing Google Maps (kategori Restoran Sunda, jam buka)."
+        ]
+      }
+    },
+    {
+      "id": "kurasi-dago-panyawangan",
+      "osmId": "node/32519052",
+      "name": "Dago Panyawangan",
+      "tier": 1,
+      "source": "kurasi",
+      "sourceUrl": "https://www.liputan6.com/lifestyle/read/6151338/15-rekomendasi-tempat-makan-enak-di-dago-bandung-jadi-destinasi-wisata-kuliner-kota-kembang-lantai-dua-di-2025",
+      "lat": -6.8914029,
+      "lng": 107.61281,
+      "locationSource": "osm-node",
+      "locationPrecision": "point",
+      "area": "dago",
+      "address": "Jl. Ir. H. Juanda No. 127, Lebak Siliwangi, Coblong, Kota Bandung",
+      "jenis": "restoran",
+      "masakan": [
+        "sunda"
+      ],
+      "rasa": [],
+      "harga": 3,
+      "hargaTeks": "Rp 75–100k/orang (Google Maps)",
+      "jamBuka": "Setiap hari 10.00–22.00",
+      "cocok": [
+        "keluarga"
+      ],
+      "signature": "Gurame dan ayam serundeng",
+      "deskripsi": "Restoran Sunda yang luas di Jalan Ir. H. Juanda (Dago), enak buat makan rame-rame. Menunya khas Sunda: gurame, ayam serundeng, nasi tutug oncom, soto Bandung, tumis kangkung.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Dago%20Panyawangan%2C%20Jl.%20Ir.%20H.%20Juanda%20No.%20127%2C%20Lebak%20Siliwangi%2C%20Coblong%2C%20Kota%20Bandung",
+      "checkedAt": "2026-10-29",
+      "_gantikanOsm": [
+        "node/1341941792"
+      ],
+      "_verifikasi": {
+        "dicek": "2026-10-29",
+        "googleMapsListing": "https://www.google.com/maps/place/Dago+Panyawangan/@-6.8913643,107.6129129,17z/data=!3m1!4b1!4m6!3m5!1s0x2e697298a875ddeb:0x7cfb304b1e293041!8m2!3d-6.8913643!4d107.6129129!16s%2Fg%2F1v6gb73g",
+        "leadAppendixA": "Dago · restoran Sunda",
+        "catatan": [
+          "Liputan6 (4 Sep 2025): menu Sunda (gurame, ayam serundeng, nasi tutug oncom, soto Bandung, tumis kangkung), tempat luas untuk makan rombongan, buka 10.00–22.00 (sama dengan listing).",
+          "Koordinat dari OSM node/32519052, sekitar 11 m dari pin Google Maps.",
+          "OSM node/1341941792 (\"dago panyawangan\") berada ~650 m dari lokasi terverifikasi; dianggap duplikat salah letak dan diganti record ini.",
+          "Google Maps, dibuka 30 Okt 2026 dengan login akun Google: \"harga per orang\" Rp75.000–100.000 (laporan pengunjung). Pita harga 3 dari titik tengah kisaran (Rp 87,5k)."
+        ]
+      }
+    },
+    {
+      "id": "kurasi-nasi-bancakan",
+      "name": "Nasi Bancakan",
+      "tier": 1,
+      "source": "kurasi",
+      "sourceUrl": "https://www.grab.com/id/food-blog/panduan-kuliner-bandung-26-tempat-makan-legendaris-kafe-hits-cara-pesan-lewat-grab/",
+      "lat": -6.9009186,
+      "lng": 107.6162236,
+      "locationSource": "user-pin",
+      "locationPrecision": "point",
+      "area": "kota-lain",
+      "address": "Jl. Diponegoro No. 25, Citarum, Bandung Wetan, Kota Bandung",
+      "jenis": "restoran",
+      "masakan": [
+        "sunda"
+      ],
+      "rasa": [
+        "pedas"
+      ],
+      "harga": 2,
+      "hargaTeks": "Rp 25–50k/orang",
+      "jamBuka": "Setiap hari 09.00–21.00",
+      "cocok": [],
+      "signature": "Prasmanan Sunda dengan sambal dadak",
+      "deskripsi": "Rumah makan Sunda prasmanan: ambil sendiri lauknya, dari ikan asin, ayam goreng, sampai sayur asem, lengkap dengan sambal dadak. Biasanya ramai pas jam makan siang.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Nasi%20Bancakan%2C%20Jl.%20Diponegoro%20No.%2025%2C%20Citarum%2C%20Bandung%20Wetan%2C%20Kota%20Bandung",
+      "checkedAt": "2026-10-29",
+      "_verifikasi": {
+        "dicek": "2026-10-29",
+        "googleMapsListing": "https://www.google.com/maps/place/Nasi+Bancakan/@-6.9009186,107.6162236,17z/data=!3m1!4b1!4m6!3m5!1s0x2e68e648d7bde37f:0x33b8757d02a3024a!8m2!3d-6.9009186!4d107.6162236!16s%2Fg%2F1thpz3y6",
+        "leadAppendixA": "Dago · restoran Sunda · prasmanan",
+        "catatan": [
+          "Grab (17 Sep 2026): konsep prasmanan Sunda (ikan asin, ayam goreng, sayur asem, sambal dadak), Rp25.000–Rp50.000 per orang, ramai saat makan siang. \"Pedas\" berdasar sambal dadak yang disebut sumber.",
+          "Alamat di artikel Grab (Jl. Trunojoyo No. 62) berbeda dengan listing Google Maps terbaru (Jl. Diponegoro No. 25); dipakai lokasi listing.",
+          "Pita harga 2 dari titik tengah kisaran (Rp 37,5k). Area dari aturan jalan: di luar semua area bernama, jadi \"kota-lain\"."
+        ]
+      }
+    },
+    {
+      "id": "kurasi-the-stone-cafe",
+      "osmId": "node/4256147603",
+      "name": "The Stone Cafe",
+      "tier": 1,
+      "source": "kurasi",
+      "sourceUrl": "https://www.google.com/maps/place/The+Stone+Cafe+TSC/@-6.8653196,107.6266701,17z/data=!3m1!4b1!4m6!3m5!1s0x2e68e721e5777573:0xc2eb6bf4206292a1!8m2!3d-6.8653196!4d107.6266701!16s%2Fg%2F1v1n_9xs",
+      "lat": -6.8650359,
+      "lng": 107.6265097,
+      "locationSource": "osm-node",
+      "locationPrecision": "point",
+      "area": "dago",
+      "address": "Jl. Rancakendal Luhur No. 5, Ciburial, Cimenyan, Kabupaten Bandung",
+      "jenis": "restoran",
+      "masakan": [],
+      "rasa": [],
+      "harga": 3,
+      "hargaTeks": "Menu utama Rp 60–240k (foto menu Jan 2026)",
+      "jamBuka": "Sen–Jum, Min 11.00–22.00 · Sab 11.00–23.00",
+      "cocok": [],
+      "deskripsi": "Restoran kasual terbuka di kawasan Dago atas, di bangunan tiga lantai dengan pemandangan yang indah. Menunya masakan internasional.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Stone%20Cafe%2C%20Jl.%20Rancakendal%20Luhur%20No.%205%2C%20Ciburial%2C%20Cimenyan%2C%20Kabupaten%20Bandung",
+      "checkedAt": "2026-10-29",
+      "_verifikasi": {
+        "dicek": "2026-10-29",
+        "googleMapsListing": "https://www.google.com/maps/place/The+Stone+Cafe+TSC/@-6.8653196,107.6266701,17z/data=!3m1!4b1!4m6!3m5!1s0x2e68e721e5777573:0xc2eb6bf4206292a1!8m2!3d-6.8653196!4d107.6266701!16s%2Fg%2F1v1n_9xs",
+        "leadAppendixA": "Dago Pakar · restoran · view · romantis · faktualnews.id (tidak dipakai: 2 dari 3 tempat di artikel itu tidak bisa diverifikasi)",
+        "catatan": [
+          "Sumber: listing Google Maps (ringkasan: restoran kasual terbuka, masakan internasional, bangunan tiga lantai berpanorama indah; jam buka).",
+          "Klaim \"romantis\" dari lead tidak dicantumkan karena sumbernya tidak bisa diandalkan.",
+          "Koordinat dari OSM node/4256147603, sekitar 36 m dari pin Google Maps. Area dari aturan jalan: 202 m dari Jalan Ir. H. Djuanda.",
+          "Foto buku menu di listing Google Maps (Jan 2026): nasi goreng Rp60.000–75.000, Mie Tek-Tek Rp60.000, sate Rp65.000–95.000, gurame dan udang saus Padang Rp105.000, Western main course Rp145.000–240.000 (Steak a la The Stone sampai Mix Grilled). Google Maps tidak menampilkan \"harga per orang\", jadi pita harga 3 diambil dari titik tengah harga menu utama (Rp 150k)."
+        ]
+      }
+    },
+    {
+      "id": "kurasi-cafe-dpakar",
+      "osmId": "node/4326877386",
+      "name": "Cafe D'Pakar",
+      "tier": 1,
+      "source": "kurasi",
+      "sourceUrl": "https://www.liputan6.com/lifestyle/read/6151338/15-rekomendasi-tempat-makan-enak-di-dago-bandung-jadi-destinasi-wisata-kuliner-kota-kembang-lantai-dua-di-2025",
+      "lat": -6.8467341,
+      "lng": 107.6498632,
+      "locationSource": "osm-node",
+      "locationPrecision": "point",
+      "area": "dago",
+      "address": "Sekejolang, Jl. Bukit Pakar Utara, Ciburial",
+      "jenis": "kafe",
+      "masakan": [],
+      "rasa": [],
+      "harga": 2,
+      "hargaTeks": "Rp 25–50k/orang (Google Maps)",
+      "jamBuka": "Sen–Jum 10.00–21.00 · Sab–Min 09.00–21.00",
+      "cocok": [
+        "healing"
+      ],
+      "deskripsi": "Kafe di Dago Pakar yang terkenal dengan suasana alamnya. Akhir pekan bukanya lebih pagi.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Cafe%20D'Pakar%2C%20Sekejolang%2C%20Jl.%20Bukit%20Pakar%20Utara%2C%20Ciburial%2C%20Bandung",
+      "checkedAt": "2026-10-29",
+      "_verifikasi": {
+        "dicek": "2026-10-29",
+        "googleMapsListing": "https://www.google.com/maps/place/Cafe+D'Pakar/@-6.8467166,107.6497171,17z/data=!3m1!4b1!4m6!3m5!1s0x2e68e6ffc418408f:0xbb3a0c3fe2cd6c55!8m2!3d-6.8467166!4d107.6497171!16s%2Fg%2F11b7w6_f0d",
+        "leadAppendixA": "Dago Pakar · kafe · view pinus",
+        "catatan": [
+          "Liputan6 (4 Sep 2025): kawasan Dago Pakar Utara (Sekejolang, Ciburial), dikenal dengan suasana kafe yang menarik dan pemandangan alam; buka 10.00–21.00, akhir pekan lebih pagi (sama dengan listing).",
+          "\"Healing\" berdasar suasana alam yang disebut sumber. \"View pinus\" dari lead tidak disebut sumber, jadi tidak dicantumkan.",
+          "Koordinat dari OSM node/4326877386, sekitar 16 m dari pin Google Maps.",
+          "Area ditulis manual \"dago\": kawasan Dago Pakar, di luar radius 300 m Jalan Ir. H. Djuanda.",
+          "Google Maps, dibuka 30 Okt 2026 dengan login akun Google: \"harga per orang\" Rp25.000–50.000 (laporan pengunjung). Pita harga 2 dari titik tengah kisaran (Rp 37,5k)."
+        ]
+      }
+    },
+    {
+      "id": "kurasi-the-deli-bakes-pudak",
+      "name": "The Deli Bakes Cafe (Pudak)",
+      "tier": 1,
+      "source": "kurasi",
+      "sourceUrl": "https://www.jawapos.com/kuliner/016838198/4-dessert-cafe-aesthetic-di-bandung-yang-cozy-instagramable-dan-wajib-masuk-itinerary-liburanmu",
+      "lat": -6.9139289,
+      "lng": 107.6285151,
+      "locationSource": "user-pin",
+      "locationPrecision": "point",
+      "area": "riau",
+      "address": "Jl. Pudak No. 7, Merdeka, Sumur Bandung, Kota Bandung",
+      "jenis": "kedai-hidangan-penutup",
+      "masakan": [],
+      "rasa": [
+        "manis",
+        "kopi"
+      ],
+      "harga": 3,
+      "hargaTeks": "Rp 50–100k/orang",
+      "jamBuka": "Sen, Rab–Min 07.00–21.00 · Sel tutup",
+      "cocok": [
+        "nongkrong"
+      ],
+      "signature": "Burnt cheesecake",
+      "deskripsi": "Kafe hidangan penutup dengan area dalam dan luar ruangan yang hangat dan lega. Andalannya burnt cheesecake, canelé, dan mochi cheesecake. Sering ramai, kadang sampai pakai daftar tunggu.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Deli%20Bakes%20Cafe%20(Pudak)%2C%20Jl.%20Pudak%20No.%207%2C%20Merdeka%2C%20Sumur%20Bandung%2C%20Kota%20Bandung",
+      "checkedAt": "2026-10-29",
+      "_verifikasi": {
+        "dicek": "2026-10-29",
+        "googleMapsListing": "https://www.google.com/maps/place/The+Deli+Bakes+Cafe+(Pudak)/@-6.9139289,107.6285151,17z/data=!3m1!4b1!4m6!3m5!1s0x2e68e70c1ae6bd9d:0xddee763596ebc79c!8m2!3d-6.9139289!4d107.6285151!16s%2Fg%2F11w9rlk14j",
+        "leadAppendixA": "Merdeka · kedai hidangan penutup · cheesecake",
+        "catatan": [
+          "JawaPos (16 Nov 2025): Jl. Pudak No. 7, buka setiap hari kecuali Selasa 07.00–21.00 (sama dengan listing), Rp50.000–Rp100.000 per orang, menu burnt cheesecake, canelé, mochi cheesecake, kopi; tempat lega dan hangat, sering ada waiting list.",
+          "Pita harga 3 dari titik tengah kisaran (Rp 75k). Area dari aturan jalan: 80 m dari Jalan L.L. RE. Martadinata (Riau)."
+        ],
+        "sumberLain": [
+          "https://jabar.idntimes.com/food/dining-guide/daftar-7-dessert-cafe-cantik-di-bandung-00-3m9tm-n8gktb"
+        ]
+      }
+    },
+    {
+      "id": "kurasi-peach-of-cake",
+      "name": "Peach of Cake",
+      "tier": 1,
+      "source": "kurasi",
+      "sourceUrl": "https://www.jawapos.com/kuliner/016838198/4-dessert-cafe-aesthetic-di-bandung-yang-cozy-instagramable-dan-wajib-masuk-itinerary-liburanmu",
+      "lat": -6.8811097,
+      "lng": 107.5977377,
+      "locationSource": "user-pin",
+      "locationPrecision": "point",
+      "area": "setiabudhi",
+      "address": "Jl. Karangsari No. 15A, Pasteur, Sukajadi, Kota Bandung",
+      "jenis": "kedai-hidangan-penutup",
+      "masakan": [],
+      "rasa": [
+        "manis"
+      ],
+      "harga": 2,
+      "hargaTeks": "Rp 50–75k/orang",
+      "jamBuka": "Sen–Jum, Min 08.00–21.00 · Sab 08.00–21.30",
+      "cocok": [],
+      "signature": "Kue potong dan tiramisu",
+      "deskripsi": "Kafe hidangan penutup di Jl. Karangsari dengan dekorasi bernuansa Korea. Pilihannya kue potong, tiramisu, pai, croissant, sampai kue kering.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Peach%20of%20Cake%2C%20Jl.%20Karangsari%20No.%2015A%2C%20Pasteur%2C%20Sukajadi%2C%20Kota%20Bandung",
+      "checkedAt": "2026-10-29",
+      "_verifikasi": {
+        "dicek": "2026-10-29",
+        "googleMapsListing": "https://www.google.com/maps/place/Peach+of+Cake/@-6.8811097,107.5977377,17z/data=!3m1!4b1!4m6!3m5!1s0x2e68e7efc5bf938b:0x5362166a605ac5da!8m2!3d-6.8811097!4d107.5977377!16s%2Fg%2F11q9dgzn0z",
+        "leadAppendixA": "Pasteur · kedai hidangan penutup · Korea-vibe",
+        "catatan": [
+          "JawaPos (16 Nov 2025): Jl. Karangsari No. 15A, jam buka (sama dengan listing), Rp50.000–Rp75.000 per orang.",
+          "IDN Times (14 Jan 2025): menu slice cake, tiramisu, pie, croissant, cookies; dekorasi bernuansa Korea.",
+          "Pita harga 2 dari titik tengah kisaran (Rp 62,5k). Area dari aturan jalan: 142 m dari Jalan Dr. Setiabudi (alamat kelurahannya Pasteur, tapi jauh dari Jalan Pasteur)."
+        ],
+        "sumberLain": [
+          "https://jabar.idntimes.com/food/dining-guide/daftar-7-dessert-cafe-cantik-di-bandung-00-3m9tm-n8gktb"
+        ]
+      }
+    },
+    {
+      "id": "kurasi-sincere-paskal",
+      "name": "Sincere Cafe - Paskal",
+      "tier": 1,
+      "source": "kurasi",
+      "sourceUrl": "https://jabar.idntimes.com/food/dining-guide/daftar-7-dessert-cafe-cantik-di-bandung-00-3m9tm-n8gktb",
+      "lat": -6.9154261,
+      "lng": 107.5967161,
+      "locationSource": "user-pin",
+      "locationPrecision": "point",
+      "area": "kota-lain",
+      "address": "Ruko Paskal Hyper Square A37, Jl. Pasir Kaliki No. 25–27, Ciroyom, Andir, Kota Bandung",
+      "jenis": "kedai-hidangan-penutup",
+      "masakan": [],
+      "rasa": [
+        "manis"
+      ],
+      "harga": 2,
+      "hargaTeks": "Rp 25–50k/orang (Google Maps)",
+      "jamBuka": "Setiap hari 08.00–21.00",
+      "cocok": [
+        "nongkrong"
+      ],
+      "signature": "Korean strawberry shortcake",
+      "deskripsi": "Toko kue dengan banyak pilihan, dari potongan kecil sampai kue ulang tahun. Yang sering jadi andalan: Korean strawberry shortcake. Tempatnya nyaman buat kumpul.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Sincere%20Cafe%20-%20Paskal%2C%20Ruko%20Paskal%20Hyper%20Square%20A37%2C%20Jl.%20Pasir%20Kaliki%20No.%2025%E2%80%9327%2C%20Ciroyom%2C%20Andir%2C%20Kota%20Bandung",
+      "checkedAt": "2026-10-29",
+      "_verifikasi": {
+        "dicek": "2026-10-29",
+        "googleMapsListing": "https://www.google.com/maps/place/Sincere+Cafe+-+Paskal/@-6.9154261,107.5967161,17z/data=!3m1!4b1!4m6!3m5!1s0x2e68e70bbc89cc4d:0x8c987d3d093f6ce!8m2!3d-6.9154261!4d107.5967161!16s%2Fg%2F11tn6nfn18",
+        "leadAppendixA": "Kota · kedai hidangan penutup · Korea",
+        "catatan": [
+          "IDN Times (14 Jan 2025): Sincere Homemade, banyak pilihan kue dari porsi kecil sampai kue ulang tahun, Korean Strawberry Shortcake, nyaman untuk berkumpul, empat cabang.",
+          "Cabang yang dikurasi: Sincere Cafe - Paskal, karena listing-nya menautkan Instagram resmi @sincerehomemade. Cabang lain (mis. OSM node/6593020149) tetap ada sebagai data OSM.",
+          "Area dari aturan jalan: di luar semua area bernama, jadi \"kota-lain\".",
+          "Google Maps, dibuka 30 Okt 2026 dengan login akun Google: \"harga per orang\" Rp25.000–50.000 (laporan pengunjung). Pita harga 2 dari titik tengah kisaran (Rp 37,5k)."
+        ]
+      }
+    },
+    {
+      "id": "kurasi-smulbits",
+      "name": "Smulbits",
+      "tier": 1,
+      "source": "kurasi",
+      "sourceUrl": "https://travel.detik.com/cerita-perjalanan/d-7789233/ini-tempat-nongkrongnya-cewek-cewek-kue-di-bandung",
+      "lat": -6.899885,
+      "lng": 107.6524764,
+      "locationSource": "user-pin",
+      "locationPrecision": "point",
+      "area": "kota-lain",
+      "address": "Jl. Anggrek Boulevard No. 30 (Surapati Core), Pasirlayung, Cibeunying Kidul, Kota Bandung",
+      "jenis": "kedai-hidangan-penutup",
+      "masakan": [],
+      "rasa": [
+        "manis",
+        "kopi"
+      ],
+      "harga": null,
+      "hargaTeks": "Kue Rp 35–45k/potong",
+      "jamBuka": "Setiap hari 10.00–18.00",
+      "cocok": [],
+      "signature": "Miso burnt cheesecake",
+      "deskripsi": "Toko hidangan penutup sekaligus studio kue di Surapati Core. Ada kue, kue kering, scone, quiche, dan kopi; kadang ada kelas menghias kue. Sering penuh, jadi mending reservasi dulu.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Smulbits%2C%20Jl.%20Anggrek%20Boulevard%20No.%2030%20(Surapati%20Core)%2C%20Pasirlayung%2C%20Cibeunying%20Kidul%2C%20Kota%20Bandung",
+      "checkedAt": "2026-10-29",
+      "_verifikasi": {
+        "dicek": "2026-10-29",
+        "googleMapsListing": "https://www.google.com/maps/place/Smulbits/@-6.899885,107.6524764,17z/data=!3m1!4b1!4m6!3m5!1s0x2e68e7a667dcf147:0x2cd117ecbe407836!8m2!3d-6.899885!4d107.6524764!16s%2Fg%2F11vx71nt2w",
+        "leadAppendixA": "Surapati · kedai hidangan penutup · cake studio",
+        "catatan": [
+          "detikTravel (21 Feb 2025): di Surapati Core (Pasirlayung), cake, cookies, scone, quiche, kopi; kelas dan lokakarya; Miso Burnt Cheesecake Rp40.000, Peach Earl Gray Sheet Cake Rp45.000, Matcha Raspberry Pavlova Rp35.000; disarankan reservasi.",
+          "Kisaran harga per orang tidak disebut sumber, jadi pita harga dibiarkan kosong; yang ditampilkan hanya harga per potong."
+        ]
+      }
+    },
+    {
+      "id": "kurasi-doroti",
+      "name": "Doroti",
+      "tier": 1,
+      "source": "kurasi",
+      "sourceUrl": "https://whatsnewindonesia.com/bandung/ultimate-guide/food-and-drink/best-trendy-bakes-and-pastries-bandung",
+      "lat": -6.9031782,
+      "lng": 107.6158313,
+      "locationSource": "user-pin",
+      "locationPrecision": "point",
+      "area": "kota-lain",
+      "address": "Jl. Gempol Wetan No. 6, Citarum, Bandung Wetan, Kota Bandung",
+      "jenis": "bakery",
+      "masakan": [],
+      "rasa": [
+        "manis"
+      ],
+      "harga": 2,
+      "hargaTeks": "Rp 25–50k/orang (Google Maps)",
+      "jamBuka": "Sen–Jum 07.00–18.00 · Sab–Min 07.00–19.00",
+      "cocok": [],
+      "signature": "Salt bread aneka rasa",
+      "deskripsi": "Bakery di Jl. Gempol Wetan yang terkenal dengan salt bread aneka rasa. Ada juga polo bun, kare pan, shokupan, dan kue.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Doroti%2C%20Jl.%20Gempol%20Wetan%20No.%206%2C%20Citarum%2C%20Bandung%20Wetan%2C%20Kota%20Bandung",
+      "checkedAt": "2026-10-29",
+      "_verifikasi": {
+        "dicek": "2026-10-29",
+        "googleMapsListing": "https://www.google.com/maps/place/Doroti/@-6.9031782,107.6158313,17z/data=!3m1!4b1!4m6!3m5!1s0x2e68e7c62d17d569:0x99a80f9fc8391e51!8m2!3d-6.9031782!4d107.6158313!16s%2Fg%2F11mf2dglry",
+        "leadAppendixA": "Kota · bakery · salt bread",
+        "catatan": [
+          "What's New Indonesia (22 Mei 2026): Jl. Gempol Wetan No. 6, salt bread aneka rasa, polo bun, kare pan, shokupan, dan cake; Instagram @rotidoroti.",
+          "Jam buka dari listing Google Maps (kategori Toko Roti). Area dari aturan jalan: \"kota-lain\".",
+          "Google Maps, dibuka 30 Okt 2026 dengan login akun Google: \"harga per orang\" Rp25.000–50.000 (laporan pengunjung). Pita harga 2 dari titik tengah kisaran (Rp 37,5k)."
+        ]
+      }
+    },
+    {
+      "id": "kurasi-latteria-gelato-paskal",
+      "name": "Latteria Gelato",
+      "tier": 1,
+      "source": "kurasi",
+      "sourceUrl": "https://whatsnewindonesia.com/bandung/ultimate-guide/food-and-drink/best-gelato-ice-cream-spots-bandung",
+      "lat": -6.9150992,
+      "lng": 107.5961699,
+      "locationSource": "user-pin",
+      "locationPrecision": "point",
+      "area": "kota-lain",
+      "address": "Paskal Hyper Square B58, Ciroyom, Andir, Kota Bandung",
+      "jenis": "kedai-hidangan-penutup",
+      "masakan": [],
+      "rasa": [
+        "manis"
+      ],
+      "harga": null,
+      "hargaTeks": null,
+      "jamBuka": "Setiap hari 10.00–22.00",
+      "cocok": [
+        "nongkrong"
+      ],
+      "deskripsi": "Kedai gelato di Paskal Hyper Square dengan pilihan rasa yang nggak cuma klasik. Santai buat mampir habis jalan-jalan.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Latteria%20Gelato%2C%20Paskal%20Hyper%20Square%20B58%2C%20Ciroyom%2C%20Andir%2C%20Kota%20Bandung",
+      "checkedAt": "2026-10-29",
+      "_verifikasi": {
+        "dicek": "2026-10-29",
+        "googleMapsListing": "https://www.google.com/maps/place/Latteria+gelato/@-6.9150992,107.5961699,17z/data=!3m1!4b1!4m6!3m5!1s0x2e68e7060089c805:0xbabdd086c2ff87a5!8m2!3d-6.9150992!4d107.5961699!16s%2Fg%2F11mkbm21t7",
+        "leadAppendixA": "Paskal · kedai hidangan penutup · gelato · whatsnewindonesia.com/bandung-new-tables-december-2025 (tidak menyebut Latteria; dipakai panduan gelato What's New Indonesia)",
+        "catatan": [
+          "What's New Indonesia, panduan gelato (28 Okt 2026): Hyper Square B58 di area Paskal, gelato artisanal dengan rasa di luar yang klasik, suasana santai untuk mampir atau kumpul dengan teman.",
+          "Jam buka dari listing Google Maps (kategori Toko Es Krim)."
+        ]
+      }
+    },
+    {
+      "id": "kurasi-bakeslane",
+      "name": "Bakeslane",
+      "tier": 1,
+      "source": "kurasi",
+      "sourceUrl": "https://whatsnewindonesia.com/bandung/ultimate-guide/food-and-drink/best-trendy-bakes-and-pastries-bandung",
+      "lat": -6.8932917,
+      "lng": 107.615422,
+      "locationSource": "user-pin",
+      "locationPrecision": "point",
+      "area": "dago",
+      "address": "Jl. Imam Bonjol No. 16, Sekeloa, Coblong, Kota Bandung",
+      "jenis": "bakery",
+      "masakan": [],
+      "rasa": [],
+      "harga": 2,
+      "hargaTeks": "Rp 50–75k/orang (Google Maps)",
+      "jamBuka": null,
+      "cocok": [],
+      "deskripsi": "Toko roti di Jl. Imam Bonjol yang masuk daftar bakery kekinian Bandung versi What's New Indonesia.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Bakeslane%2C%20Jl.%20Imam%20Bonjol%20No.%2016%2C%20Sekeloa%2C%20Coblong%2C%20Kota%20Bandung",
+      "checkedAt": "2026-10-29",
+      "_verifikasi": {
+        "dicek": "2026-10-29",
+        "googleMapsListing": "https://www.google.com/maps/place/Bakeslane/@-6.8932917,107.615422,17z/data=!3m1!4b1!4m6!3m5!1s0x2e68e70037a4a53b:0x79aace757dac427a!8m2!3d-6.8932917!4d107.615422!16s%2Fg%2F11lcl9xchg",
+        "leadAppendixA": "Kota · kedai hidangan penutup · cheesecake viral · lemon8-app.com (HTTP 429 saat verifikasi)",
+        "catatan": [
+          "What's New Indonesia (22 Mei 2026) mencantumkan Bakeslane di Jl. Imam Bonjol No. 16.",
+          "Listing Google Maps (kategori Toko Roti) tidak mencantumkan jam buka, jadi jam buka dibiarkan kosong.",
+          "Klaim \"cheesecake viral\" dari lead tidak bisa diverifikasi. Area dari aturan jalan: 253 m dari Jalan Ir. H. Djuanda.",
+          "Google Maps, dibuka 30 Okt 2026 dengan login akun Google: \"harga per orang\" Rp50.000–75.000 (laporan pengunjung). Pita harga 2 dari titik tengah kisaran (Rp 62,5k)."
+        ]
+      }
+    },
+    {
+      "id": "kurasi-chicken-katsuna-telkom",
+      "name": "Chicken Katsu'Na Telkom University",
+      "tier": 1,
+      "source": "kurasi",
+      "sourceUrl": "https://canteen.telkomuniversity.ac.id/katsuna/",
+      "lat": -6.9729934,
+      "lng": 107.6338555,
+      "locationSource": "user-pin",
+      "locationPrecision": "point",
+      "area": "sukabirus",
+      "address": "Pujasera Telkom University, Kios No. 27, Sukapura, Dayeuhkolot, Kabupaten Bandung",
+      "jenis": "restoran",
+      "masakan": [
+        "jepang"
+      ],
+      "rasa": [],
+      "harga": 1,
+      "hargaTeks": "Sampai Rp 25k/orang (Google Maps)",
+      "jamBuka": "Setiap hari 09.00–00.00",
+      "cocok": [],
+      "signature": "Chicken katsu dan donburi",
+      "deskripsi": "Kios di Pujasera, seberang kampus Telkom University. Spesialis katsu dan donburi: nasi katsu dengan aneka saus, set katsu, sampai burger.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Chicken%20Katsu'Na%20Telkom%20University%2C%20Pujasera%20Telkom%20University%2C%20Kios%20No.%2027%2C%20Sukapura%2C%20Dayeuhkolot%2C%20Kabupaten%20Bandung",
+      "checkedAt": "2026-10-30",
+      "_verifikasi": {
+        "dicek": "2026-10-30",
+        "googleMapsListing": "https://www.google.com/maps/place/Chicken+Katsu%27Na+Telkom+University/@-6.9729934,107.6338555,17z/data=!4m6!3m5!1s0x2e68e90e9b2318bd:0xbb65b61860d41632!8m2!3d-6.9729934!4d107.6338555!16s%2Fg%2F11j4dg_4gp",
+        "asal": "Bukan dari Appendix A; ditambahkan 30 Okt 2026 dari halaman kantin resmi Telkom University (kategori Kantin Pujasera).",
+        "catatan": [
+          "Halaman resmi kantin Telkom University (Kantin Pujasera, terbit 24 Jun 2024): tenan Pujasera di seberang kampus; masakan Jepang yang fokus pada katsu dan donburi (nasi katsu dengan saus brown, barbeque, black pepper, geprek, fire sauce; set katsu; donburi; burger).",
+          "Listing Google Maps: Japanese restaurant, 4,7 dari 124 ulasan, alamat \"Pujasera Telkom Universiti, Kios No. 27\", buka setiap hari 09.00–00.00.",
+          "Area dari aturan jalan: 12 m dari Jalan Sukabirus.",
+          "Google Maps, dibuka 30 Okt 2026 dengan login akun Google: \"harga per orang\" Rp1–25.000 (laporan pengunjung). Pita harga 1 dari titik tengah kisaran (Rp 13k)."
+        ]
+      }
+    },
+    {
+      "id": "kurasi-ayam-gepuk-nuklir-telkom",
+      "name": "Ayam Gepuk Nuklir Telkom",
+      "tier": 1,
+      "source": "kurasi",
+      "sourceUrl": "https://canteen.telkomuniversity.ac.id/ayam-geprek-nuklir/",
+      "lat": -6.9736315,
+      "lng": 107.6331288,
+      "locationSource": "user-pin",
+      "locationPrecision": "point",
+      "area": "sukabirus",
+      "address": "Pujasera dekat Gate 2, Jl. Telekomunikasi, Sukapura, Dayeuhkolot, Kabupaten Bandung",
+      "jenis": "restoran",
+      "masakan": [
+        "indonesia"
+      ],
+      "rasa": [
+        "pedas"
+      ],
+      "harga": 1,
+      "hargaTeks": "Sampai Rp 25k/orang (Google Maps)",
+      "jamBuka": "Sen–Sab 10.00–18.30 · Min tutup",
+      "cocok": [],
+      "signature": "Paket ayam gepuk dengan sambal pedas",
+      "deskripsi": "Di Pujasera dekat Gate 2, seberang kampus Telkom University. Paket ayam gepuk dengan nasi, tahu, dan tempe, plus sambal pedas.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Ayam%20Gepuk%20Nuklir%20Telkom%2C%20Pujasera%20dekat%20Gate%202%2C%20Jl.%20Telekomunikasi%2C%20Sukapura%2C%20Dayeuhkolot%2C%20Kabupaten%20Bandung",
+      "checkedAt": "2026-10-30",
+      "_verifikasi": {
+        "dicek": "2026-10-30",
+        "googleMapsListing": "https://www.google.com/maps/place/Ayam+Gepuk+Nuklir+Telkom/@-6.9736315,107.6331288,18z/data=!4m6!3m5!1s0x2e68e90aeeab5267:0x5a8b9ac3245081fa!8m2!3d-6.9736315!4d107.6331288!16s%2Fg%2F11f042nhsm",
+        "asal": "Bukan dari Appendix A; ditambahkan 30 Okt 2026 dari halaman kantin resmi Telkom University (kategori Kantin Pujasera).",
+        "catatan": [
+          "Halaman resmi kantin Telkom University (Kantin Pujasera, terbit 24 Jun 2024): tenan Pujasera; paket ayam gepuk (ayam, tahu, tempe, nasi), setiap paket dengan sambal pedas; disebut pilihan bagi yang mencari makanan pedas.",
+          "Listing Google Maps: Chicken restaurant, 4,4 dari 98 ulasan, alamat \"pujasera dekat gate 2, Jl. Telekomunikasi\", buka Senin–Sabtu 10.00–18.30, Minggu tutup.",
+          "Masakan Indonesia: menunya ayam gepuk dengan tahu, tempe, dan sambal.",
+          "Area dari aturan jalan: 7 m dari Jalan Sukabirus.",
+          "Google Maps, dibuka 30 Okt 2026 dengan login akun Google: \"harga per orang\" Rp1–25.000 (laporan pengunjung). Pita harga 1 dari titik tengah kisaran (Rp 13k)."
+        ]
+      }
+    },
+    {
+      "id": "kurasi-ayam-kremes-sambal-mangga-telkom",
+      "name": "Ayam Kremes Sambal Mangga Telkom",
+      "tier": 1,
+      "source": "kurasi",
+      "sourceUrl": "https://canteen.telkomuniversity.ac.id/ayam-kremes-sambal-mangga/",
+      "lat": -6.9727484,
+      "lng": 107.6341426,
+      "locationSource": "user-pin",
+      "locationPrecision": "point",
+      "area": "sukabirus",
+      "address": "Pujasera Telkom University, Jl. Telekomunikasi, Sukapura, Dayeuhkolot, Kabupaten Bandung",
+      "jenis": "restoran",
+      "masakan": [
+        "indonesia"
+      ],
+      "rasa": [
+        "pedas",
+        "gurih"
+      ],
+      "harga": 1,
+      "hargaTeks": "Sampai Rp 25k/orang (Google Maps)",
+      "jamBuka": "Setiap hari 09.00–22.00",
+      "cocok": [],
+      "signature": "Ayam kremes dengan sambal mangga",
+      "deskripsi": "Di Pujasera seberang kampus Telkom University. Ayam kremes dengan sambal mangga yang asam, manis, dan pedas; ada juga sate kulit, ati ampela, dan usus.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Ayam%20Kremes%20Sambal%20Mangga%20Telkom%2C%20Pujasera%20Telkom%20University%2C%20Jl.%20Telekomunikasi%2C%20Sukapura%2C%20Dayeuhkolot%2C%20Kabupaten%20Bandung",
+      "checkedAt": "2026-10-30",
+      "_verifikasi": {
+        "dicek": "2026-10-30",
+        "googleMapsListing": "https://www.google.com/maps/place/SAMBAL+MANGGA+ayam+Kremes+Telkom/@-6.9727484,107.6341426,18z/data=!4m6!3m5!1s0x2e68e9ac42154f59:0xcf722421de6ef84d!8m2!3d-6.9727484!4d107.6341426!16s%2Fg%2F11h1rhx14n",
+        "asal": "Bukan dari Appendix A; ditambahkan 30 Okt 2026 dari halaman kantin resmi Telkom University (kategori Kantin Pujasera).",
+        "catatan": [
+          "Halaman resmi kantin Telkom University (Kantin Pujasera, terbit 24 Jun 2024): tenan Pujasera; ayam kremes yang gurih dengan sambal mangga (asam, manis, pedas), sate kulit, sate ati ampela, sate usus.",
+          "Listing Google Maps \"SAMBAL MANGGA ayam Kremes Telkom\": Chicken restaurant, 4,2 dari 21 ulasan, Jl. Telekomunikasi (2JGM+WM2) dekat bundaran, buka setiap hari 09.00–22.00.",
+          "Listing tidak menyebut Pujasera, tapi letaknya di deretan yang sama, sekitar 66 m dari listing \"Pujasera Depan TEL U 1\".",
+          "Masakan Indonesia: ayam kremes dan sate kulit/jeroan.",
+          "Area dari aturan jalan: 13 m dari Jalan Sukabirus.",
+          "Google Maps, dibuka 30 Okt 2026 dengan login akun Google: \"harga per orang\" Rp1–25.000 (laporan pengunjung). Pita harga 1 dari titik tengah kisaran (Rp 13k)."
+        ]
+      }
+    },
+    {
+      "id": "kurasi-joseon-korean-chicken-telkom",
+      "name": "Joseon Korean Chicken Telkom",
+      "tier": 1,
+      "source": "kurasi",
+      "sourceUrl": "https://canteen.telkomuniversity.ac.id/joseon-korean-chicken/",
+      "lat": -6.973127,
+      "lng": 107.6336701,
+      "locationSource": "user-pin",
+      "locationPrecision": "point",
+      "area": "sukabirus",
+      "address": "Pujasera Telkom University, Jl. Telekomunikasi, Sukapura, Dayeuhkolot, Kabupaten Bandung",
+      "jenis": "restoran",
+      "masakan": [
+        "korea"
+      ],
+      "rasa": [
+        "gurih"
+      ],
+      "harga": null,
+      "hargaTeks": null,
+      "jamBuka": "Sen–Jum 09.00–19.30 · Sab 16.00–20.00 · Min tutup",
+      "cocok": [],
+      "signature": "Nasi ayam dengan saus Korea",
+      "deskripsi": "Di Pujasera seberang kampus Telkom University. Nasi ayam dengan pilihan saus Korea: original, keju, mayo yuzu, atau BBQ.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Joseon%20Korean%20Chicken%20Telkom%2C%20Pujasera%20Telkom%20University%2C%20Jl.%20Telekomunikasi%2C%20Sukapura%2C%20Dayeuhkolot%2C%20Kabupaten%20Bandung",
+      "checkedAt": "2026-10-30",
+      "_verifikasi": {
+        "dicek": "2026-10-30",
+        "googleMapsListing": "https://www.google.com/maps/place/Joseon+korean+chicken/data=!4m7!3m6!1s0x2e68e9006a6ae8b9:0xc13ba99d36b53b2d!8m2!3d-6.973127!4d107.6336701!16s%2Fg%2F11w275dv01!19sChIJuehqagDpaC4RLTu1Np2pO8E",
+        "asal": "Bukan dari Appendix A; ditambahkan 30 Okt 2026 dari halaman kantin resmi Telkom University (kategori Kantin Pujasera).",
+        "catatan": [
+          "Halaman resmi kantin Telkom University (Kantin Pujasera, terbit 24 Jun 2024): tenan Pujasera; masakan Korea berupa nasi ayam dengan saus Korea original, saus keju (disebut gurih), mayo yuzu, dan BBQ Korea.",
+          "Listing Google Maps \"Joseon korean chicken\": Chicken restaurant, 4,8 dari 4 ulasan, Jl. Telekomunikasi/Jl. Sukabirus (2JGM+M94), buka Senin–Jumat 09.00–19.30, Sabtu 16.00–20.00, Minggu tutup.",
+          "Ulasannya baru sedikit; keberadaan dan lokasinya cocok dengan halaman kantin. Cabang Joseon lain di Bandung tidak termasuk.",
+          "Harga hanya ada di foto menu, jadi tidak dicantumkan.",
+          "Area dari aturan jalan: 9 m dari Jalan Sukabirus."
+        ]
+      }
+    },
+    {
+      "id": "kurasi-luxury-fusion-bandung",
+      "name": "Luxury Fusion Bandung",
+      "tier": 1,
+      "source": "kurasi",
+      "sourceUrl": "https://ltmcbandung.com",
+      "lat": -6.9223279,
+      "lng": 107.6156515,
+      "locationSource": "user-pin",
+      "locationPrecision": "point",
+      "area": "kota-lain",
+      "address": "Jl. Asia Afrika No. 158, Paledang, Lengkong, Kota Bandung",
+      "jenis": "restoran",
+      "masakan": [],
+      "rasa": [],
+      "harga": 3,
+      "hargaTeks": "Rp 200–225k/orang (Google Maps)",
+      "jamBuka": "Setiap hari 10.00–21.00",
+      "cocok": [],
+      "signature": "Lobster laksa dan nasi goreng cumi",
+      "deskripsi": "Restoran, dapur terbuka, bar, dan lounge dalam satu ruang di Jalan Asia Afrika. Masakannya fusion: teknik modern dengan rasa lintas budaya.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Luxury%20Fusion%20Bandung%2C%20Jl.%20Asia%20Afrika%20No.%20158%2C%20Paledang%2C%20Lengkong%2C%20Kota%20Bandung",
+      "checkedAt": "2026-10-30",
+      "_verifikasi": {
+        "dicek": "2026-10-30",
+        "googleMapsListing": "https://www.google.com/maps/place/Luxury+Fusion+Bandung/@-6.9223279,107.6156515,17z/data=!4m6!3m5!1s0x2e68e746376548e1:0xec6d484582dca3db!8m2!3d-6.9223279!4d107.6156515!16s%2Fg%2F11zx76hr2n",
+        "asal": "Pilihan pribadi (30 Okt 2026).",
+        "catatan": [
+          "Situs resmi (ltmcbandung.com, PT Luxury Home Keramik Indonesia): restoran, dapur, bar, dan lounge; \"modern technique with cross-cultural flavour\"; menu andalan Lobster Laksa dan Nasi Goreng Cumi.",
+          "Listing Google Maps: Restaurant, 5,0 dari 59 ulasan, bisa reservasi, buka setiap hari 10.00–21.00.",
+          "Awalnya dicatat sebagai fine dining, tapi tidak ada sumber yang menyebutnya begitu, jadi jenisnya Restoran. Masakan fusion tidak masuk kategori mana pun.",
+          "Area: di luar area bernama (Kota lain).",
+          "Google Maps, dibuka 30 Okt 2026 dengan login akun Google: \"harga per orang\" Rp200.000–225.000 (laporan pengunjung). Pita harga 3 dari titik tengah kisaran (Rp 212,5k).",
+          "Menu resmi (PDF dari situs resminya, dibaca 30 Okt 2026): hidangan utama Rp165–495 ribu, pasta dan burger Rp99–145 ribu. Pita harga tetap dari kisaran per orang di Google Maps."
+        ]
+      }
+    },
+    {
+      "id": "kurasi-fong-sheng-paskal",
+      "name": "Fong Sheng Hongkong Bakmie (Paskal Hyper Square)",
+      "tier": 1,
+      "source": "kurasi",
+      "sourceUrl": "https://www.google.com/maps/place/%E4%B8%B0%E7%9B%9B%E6%B8%AF%E5%BC%8F%E9%A5%AD%E9%9D%A2%E5%AE%B6+Fong+Sheng+Hongkong+Bakmie.Steam+Nasi+PASKAL+HYPER+SQUARE/@-6.9142936,107.5928708,17z/data=!3m1!4b1!4m6!3m5!1s0x2e68e7d41702afbf:0x4212a7e088fee4f1!8m2!3d-6.9142936!4d107.5928708!16s%2Fg%2F11wj29bnst",
+      "lat": -6.9142936,
+      "lng": 107.5928708,
+      "locationSource": "user-pin",
+      "locationPrecision": "point",
+      "area": "kota-lain",
+      "address": "Paskal Hyper Square, Jl. Pasir Kaliki No. 25, Ciroyom, Andir, Kota Bandung",
+      "jenis": "restoran",
+      "masakan": [
+        "china"
+      ],
+      "rasa": [],
+      "harga": 2,
+      "hargaTeks": "Mie & nasi Rp 32–35k (foto menu Jul 2025)",
+      "jamBuka": "Setiap hari 06.00–03.00",
+      "cocok": [],
+      "signature": "Bakmi ala Hong Kong",
+      "deskripsi": "Kedai bakmi dan dimsum ala Hong Kong di Paskal Hyper Square. Buka dari pagi sampai jam 3 dini hari.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Fong%20Sheng%20Hongkong%20Bakmie%20(Paskal%20Hyper%20Square)%2C%20Paskal%20Hyper%20Square%2C%20Jl.%20Pasir%20Kaliki%20No.%2025%2C%20Ciroyom%2C%20Andir%2C%20Kota%20Bandung",
+      "checkedAt": "2026-10-30",
+      "_verifikasi": {
+        "dicek": "2026-10-30",
+        "googleMapsListing": "https://www.google.com/maps/place/%E4%B8%B0%E7%9B%9B%E6%B8%AF%E5%BC%8F%E9%A5%AD%E9%9D%A2%E5%AE%B6+Fong+Sheng+Hongkong+Bakmie.Steam+Nasi+PASKAL+HYPER+SQUARE/@-6.9142936,107.5928708,17z/data=!3m1!4b1!4m6!3m5!1s0x2e68e7d41702afbf:0x4212a7e088fee4f1!8m2!3d-6.9142936!4d107.5928708!16s%2Fg%2F11wj29bnst",
+        "asal": "Pilihan pribadi (30 Okt 2026).",
+        "catatan": [
+          "Dicari sebagai \"Fong Shen\"; listing yang cocok bernama \"丰盛港式饭面家 Fong Sheng Hongkong Bakmie.Steam Nasi PASKAL HYPER SQUARE\".",
+          "Listing Google Maps: Dumpling restaurant, 4,6 dari 298 ulasan, Jl. Pasir Kaliki No. 25, buka setiap hari 06.00–03.00; tautan Instagram @fongsheng_id.",
+          "Tidak ada sumber tertulis; masakan China dari nama tempatnya sendiri (Hongkong Bakmie).",
+          "Foto lembar pesanan di listing Google Maps (Jul 2025): bakmie, kuah mie, dan steam nasi berlauk Rp32.000–35.000. Bakmie polos (Rp19.000) dan nasi putih tidak dihitung sebagai menu utama. Dimsum Rp18.000–30.000 per porsi (foto Des 2025). Google Maps tidak menampilkan \"harga per orang\", jadi pita harga 2 diambil dari titik tengah harga menu utama (Rp 33,5k)."
+        ]
+      }
+    },
+    {
+      "id": "kurasi-ali-baba-restoran",
+      "name": "Ali Baba Restoran",
+      "tier": 1,
+      "source": "kurasi",
+      "sourceUrl": "https://www.google.com/maps/place/Ali+baba+restoran/@-6.9303619,107.6161892,17z/data=!4m6!3m5!1s0x2e68e900150368d3:0x7e420bf34ca27c9a!8m2!3d-6.9303619!4d107.6161892!16s%2Fg%2F11zf3gd8my",
+      "lat": -6.9303619,
+      "lng": 107.6161892,
+      "locationSource": "user-pin",
+      "locationPrecision": "point",
+      "area": "buah-batu",
+      "address": "Jl. Karapitan No. 127, Burangrang, Lengkong, Kota Bandung",
+      "jenis": "restoran",
+      "masakan": [
+        "india"
+      ],
+      "rasa": [],
+      "harga": 3,
+      "hargaTeks": "Rp 100–125k/orang (Google Maps)",
+      "jamBuka": "Setiap hari 10.00–22.00",
+      "cocok": [],
+      "deskripsi": "Restoran Pakistan di Jalan Karapitan, dekat Jalan Buah Batu.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Ali%20Baba%20Restoran%2C%20Jl.%20Karapitan%20No.%20127%2C%20Burangrang%2C%20Lengkong%2C%20Kota%20Bandung",
+      "checkedAt": "2026-10-30",
+      "_verifikasi": {
+        "dicek": "2026-10-30",
+        "googleMapsListing": "https://www.google.com/maps/place/Ali+baba+restoran/@-6.9303619,107.6161892,17z/data=!4m6!3m5!1s0x2e68e900150368d3:0x7e420bf34ca27c9a!8m2!3d-6.9303619!4d107.6161892!16s%2Fg%2F11zf3gd8my",
+        "asal": "Pilihan pribadi (30 Okt 2026).",
+        "catatan": [
+          "Listing Google Maps: Pakistani restaurant, 4,9 dari 21 ulasan, Jl. Karapitan No. 127, buka setiap hari 10.00–22.00.",
+          "Tidak ada sumber tertulis. Masuk kategori \"India & Pakistan\".",
+          "Google Maps, dibuka 30 Okt 2026 dengan login akun Google: \"harga per orang\" Rp100.000–125.000 (laporan pengunjung). Pita harga 3 dari titik tengah kisaran (Rp 112,5k)."
+        ]
+      }
+    },
+    {
+      "id": "kurasi-winglok-braga",
+      "osmId": "node/11991184982",
+      "name": "Winglok Hongkong Dimsum (Braga)",
+      "tier": 1,
+      "source": "kurasi",
+      "sourceUrl": "https://www.google.com/maps/place/WINGLOK+Hongkong+Dimsum+Braga/data=!4m7!3m6!1s0x2e68e70056e150f9:0xb54a41f80d1141d2!8m2!3d-6.9161098!4d107.6087488!16s%2Fg%2F11vrg2pw6h!19sChIJ-VDhVgDnaC4R0kERDfhBSrU",
+      "lat": -6.9161583,
+      "lng": 107.6088376,
+      "locationSource": "osm-node",
+      "locationPrecision": "point",
+      "area": "braga",
+      "address": "Jl. Braga No. 117, Braga, Sumur Bandung, Kota Bandung",
+      "jenis": "restoran",
+      "masakan": [
+        "china"
+      ],
+      "rasa": [],
+      "harga": 2,
+      "hargaTeks": "Rp 50–75k/orang (Google Maps)",
+      "jamBuka": "Buka 24 jam",
+      "cocok": [],
+      "signature": "Dimsum ala Hong Kong",
+      "deskripsi": "Dimsum ala Hong Kong di Jalan Braga, buka 24 jam.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Winglok%20Hongkong%20Dimsum%20(Braga)%2C%20Jl.%20Braga%20No.%20117%2C%20Braga%2C%20Sumur%20Bandung%2C%20Kota%20Bandung",
+      "checkedAt": "2026-10-30",
+      "_verifikasi": {
+        "dicek": "2026-10-30",
+        "googleMapsListing": "https://www.google.com/maps/place/WINGLOK+Hongkong+Dimsum+Braga/data=!4m7!3m6!1s0x2e68e70056e150f9:0xb54a41f80d1141d2!8m2!3d-6.9161098!4d107.6087488!16s%2Fg%2F11vrg2pw6h!19sChIJ-VDhVgDnaC4R0kERDfhBSrU",
+        "asal": "Pilihan pribadi (30 Okt 2026).",
+        "catatan": [
+          "Listing Google Maps \"WINGLOK Hongkong Dimsum Braga\": Asian restaurant, 4,9 dari 3.168 ulasan, Jl. Braga No. 117, buka 24 jam.",
+          "Koordinat dari node OSM \"Wing Lok\" (11 m dari pin listing); record ini menggantikannya.",
+          "Tidak ada sumber tertulis; masakan China dari nama tempatnya sendiri (Hongkong Dimsum).",
+          "Google Maps, dibuka 30 Okt 2026 dengan login akun Google: \"harga per orang\" Rp50.000–75.000 (laporan pengunjung). Pita harga 2 dari titik tengah kisaran (Rp 62,5k)."
+        ]
+      }
+    },
+    {
+      "id": "kurasi-winglok-sukajadi",
+      "name": "Winglok Hongkong Dimsum (Sukajadi)",
+      "tier": 1,
+      "source": "kurasi",
+      "sourceUrl": "https://www.google.com/maps/place/WINGLOK+Hongkong+Dimsum+Sukajadi/data=!4m7!3m6!1s0x2e68e7050d50f629:0x4e06d5b11c14d1c!8m2!3d-6.8808111!4d107.5960806!16s%2Fg%2F11vf0fvzb_!19sChIJKfZQDQXnaC4RHE3BEVtt4AQ",
+      "lat": -6.8808111,
+      "lng": 107.5960806,
+      "locationSource": "user-pin",
+      "locationPrecision": "point",
+      "area": "setiabudhi",
+      "address": "Jl. Sukajadi No. 193, Kota Bandung",
+      "jenis": "restoran",
+      "masakan": [
+        "china"
+      ],
+      "rasa": [],
+      "harga": 2,
+      "hargaTeks": "Menu utama Rp 35–55k (foto menu Agu 2026)",
+      "jamBuka": "Buka 24 jam",
+      "cocok": [],
+      "signature": "Dimsum ala Hong Kong",
+      "deskripsi": "Cabang Winglok di Jalan Sukajadi: dimsum ala Hong Kong, buka 24 jam.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Winglok%20Hongkong%20Dimsum%20(Sukajadi)%2C%20Jl.%20Sukajadi%20No.%20193%2C%20Kota%20Bandung",
+      "checkedAt": "2026-10-30",
+      "_verifikasi": {
+        "dicek": "2026-10-30",
+        "googleMapsListing": "https://www.google.com/maps/place/WINGLOK+Hongkong+Dimsum+Sukajadi/data=!4m7!3m6!1s0x2e68e7050d50f629:0x4e06d5b11c14d1c!8m2!3d-6.8808111!4d107.5960806!16s%2Fg%2F11vf0fvzb_!19sChIJKfZQDQXnaC4RHE3BEVtt4AQ",
+        "asal": "Pilihan pribadi (30 Okt 2026).",
+        "catatan": [
+          "Listing Google Maps \"WINGLOK Hongkong Dimsum Sukajadi\": Dim sum restaurant, 4,8 dari 3.042 ulasan, Jl. Sukajadi No. 193, buka 24 jam.",
+          "Tidak ada sumber tertulis; masakan China dari nama tempatnya sendiri.",
+          "Foto menu di listing Google Maps (Agu 2026): mie dan kuah mie berlauk Rp35.000 (versi polos Rp20.000, tidak dihitung), Nasi Hainan Kombinasi Rp55.000, chongfen Rp22.000–32.000. Google Maps tidak menampilkan kisaran per orang untuk cabang ini (cabang Braga: Rp50.000–75.000). Google Maps tidak menampilkan \"harga per orang\", jadi pita harga 2 diambil dari titik tengah harga menu utama (Rp 45k)."
+        ]
+      }
+    },
+    {
+      "id": "kurasi-spice-affair",
+      "osmId": "node/9842973417",
+      "name": "Spice Affair",
+      "tier": 1,
+      "source": "kurasi",
+      "sourceUrl": "https://whatsnewindonesia.com/bandung/ultimate-guide/food-and-drink/must-visit-indian-restaurants-in-bandung",
+      "lat": -6.8844363,
+      "lng": 107.59674,
+      "locationSource": "osm-node",
+      "locationPrecision": "point",
+      "area": "kota-lain",
+      "address": "Jl. Sukajadi No. 186, Pasteur, Sukajadi, Kota Bandung",
+      "jenis": "restoran",
+      "masakan": [
+        "india"
+      ],
+      "rasa": [],
+      "harga": 3,
+      "hargaTeks": "Rp 100–250k/orang (Google Maps)",
+      "jamBuka": "Setiap hari 11.30–22.00",
+      "cocok": [],
+      "signature": "Masala dosa, idli sambar, pani puri",
+      "deskripsi": "Restoran India di Jalan Sukajadi, buka sejak 2018. Dikenal dengan hidangan India Selatan seperti masala dosa.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Spice%20Affair%2C%20Jl.%20Sukajadi%20No.%20186%2C%20Pasteur%2C%20Sukajadi%2C%20Kota%20Bandung",
+      "checkedAt": "2026-10-30",
+      "_verifikasi": {
+        "dicek": "2026-10-30",
+        "googleMapsListing": "https://www.google.com/maps/place/Spice+Affair+Bandung+Indian+Fusion+Cuisine/@-6.8843906,107.5967754,17z/data=!4m6!3m5!1s0x2e68e7180b9465b7:0xc7f6955895ec5956!8m2!3d-6.8843906!4d107.5967754!16s%2Fg%2F11gxt8rtl9",
+        "asal": "Pilihan pribadi (30 Okt 2026).",
+        "catatan": [
+          "What's New Indonesia (29 Okt 2024): Jl. Sukajadi No. 186, beroperasi sejak 2018, hidangan India Selatan; menu Pani Poori Shots, Masala Dosa, Idli Sambar.",
+          "Listing Google Maps: Indian restaurant, 4,8 dari 2.657 ulasan, buka setiap hari 11.30–22.00 (OSM menulis 21.30; dipakai yang di listing).",
+          "Koordinat dari node OSM \"Spice Affair\" (6 m dari pin listing); record ini menggantikannya.",
+          "Google Maps, dibuka 30 Okt 2026 dengan login akun Google: \"harga per orang\" Rp100.000–250.000 (laporan pengunjung). Pita harga 3 dari titik tengah kisaran (Rp 175k)."
+        ]
+      }
+    },
+    {
+      "id": "kurasi-santung-restaurant",
+      "name": "Santung Restaurant",
+      "tier": 1,
+      "source": "kurasi",
+      "sourceUrl": "https://whatsnewindonesia.com/bandung/ultimate-guide/best-chinese-restaurants-bandung",
+      "lat": -6.9199972,
+      "lng": 107.5927537,
+      "locationSource": "user-pin",
+      "locationPrecision": "point",
+      "area": "kota-lain",
+      "address": "Jl. Cibadak No. 305, Jamika, Bojongloa Kaler, Kota Bandung",
+      "jenis": "restoran",
+      "masakan": [
+        "china"
+      ],
+      "rasa": [],
+      "harga": 2,
+      "hargaTeks": "Rp 25–75k/orang (Google Maps)",
+      "jamBuka": "Setiap hari 09.00–22.00",
+      "cocok": [],
+      "signature": "Pangsit dan yamien",
+      "deskripsi": "Restoran Chinese halal di Jalan Cibadak, berdiri sejak 1972. Terkenal dengan pangsit dan yamien.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Santung%20Restaurant%2C%20Jl.%20Cibadak%20No.%20305%2C%20Jamika%2C%20Bojongloa%20Kaler%2C%20Kota%20Bandung",
+      "checkedAt": "2026-10-30",
+      "_verifikasi": {
+        "dicek": "2026-10-30",
+        "googleMapsListing": "https://www.google.com/maps/place/Santung+Restaurant/@-6.9199972,107.5927537,17z/data=!3m1!4b1!4m6!3m5!1s0x2e68e621c255daed:0xeaccdb1bd26a24c0!8m2!3d-6.9199972!4d107.5927537!16s%2Fg%2F1xtdz_6p",
+        "asal": "Bukan dari Appendix A; ditambahkan 30 Okt 2026 dari panduan kuliner tertulis (lihat sourceUrl).",
+        "catatan": [
+          "What's New Indonesia (22 Jan 2026): Jl. Cibadak No. 305, halal, pangsit sejak 1972, yamien, kangkung tumis sapi, ceker ayam.",
+          "Listing Google Maps: Chinese restaurant, 4,4 dari 428 ulasan, buka setiap hari 09.00–22.00.",
+          "Google Maps, dibuka 30 Okt 2026 dengan login akun Google: \"harga per orang\" Rp25.000–75.000 (laporan pengunjung). Pita harga 2 dari titik tengah kisaran (Rp 50k)."
+        ]
+      }
+    },
+    {
+      "id": "kurasi-499-restoran",
+      "name": "499 Restoran",
+      "tier": 1,
+      "source": "kurasi",
+      "sourceUrl": "https://whatsnewindonesia.com/bandung/ultimate-guide/best-chinese-restaurants-bandung",
+      "lat": -6.9069179,
+      "lng": 107.6462734,
+      "locationSource": "user-pin",
+      "locationPrecision": "point",
+      "area": "kota-lain",
+      "address": "Jl. A. Yani No. 687, Padasuka, Cibeunying Kidul, Kota Bandung",
+      "jenis": "restoran",
+      "masakan": [
+        "china"
+      ],
+      "rasa": [],
+      "harga": 3,
+      "hargaTeks": "Rp 50–100k/orang (Google Maps)",
+      "jamBuka": "Setiap hari 09.00–21.00",
+      "cocok": [],
+      "signature": "Nasi goreng 499",
+      "deskripsi": "Restoran Chinese halal di Jalan A. Yani. Menu andalannya nasi goreng 499, kwetiau, dan fu yung hai.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=499%20Restoran%2C%20Jl.%20A.%20Yani%20No.%20687%2C%20Padasuka%2C%20Cibeunying%20Kidul%2C%20Kota%20Bandung",
+      "checkedAt": "2026-10-30",
+      "_verifikasi": {
+        "dicek": "2026-10-30",
+        "googleMapsListing": "https://www.google.com/maps/place/499+Restoran/@-6.9069179,107.6462734,17z/data=!4m6!3m5!1s0x2e68e7eab9fd4271:0x9f66c2b25173b5c7!8m2!3d-6.9069179!4d107.6462734!16s%2Fg%2F1hc37t_bk",
+        "asal": "Bukan dari Appendix A; ditambahkan 30 Okt 2026 dari panduan kuliner tertulis (lihat sourceUrl).",
+        "catatan": [
+          "What's New Indonesia (22 Jan 2026): Jl. A. Yani No. 687, halal; Nasi Goreng 499, Kwetiaw, Fu Yung Hai.",
+          "Listing Google Maps: Chinese restaurant, 4,6 dari 1.960 ulasan, buka setiap hari 09.00–21.00.",
+          "Google Maps, dibuka 30 Okt 2026 dengan login akun Google: \"harga per orang\" Rp50.000–100.000 (laporan pengunjung). Pita harga 3 dari titik tengah kisaran (Rp 75k)."
+        ]
+      }
+    },
+    {
+      "id": "kurasi-al-jazeerah-signature",
+      "name": "Al Jazeerah Signature",
+      "tier": 1,
+      "source": "kurasi",
+      "sourceUrl": "https://www.liputan6.com/regional/read/5927773/6-rekomendasi-restoran-masakan-timur-tengah-enak-di-kota-bandung",
+      "lat": -6.9080383,
+      "lng": 107.6142433,
+      "locationSource": "user-pin",
+      "locationPrecision": "point",
+      "area": "riau",
+      "address": "Jl. Ternate No. 3, Citarum, Bandung Wetan, Kota Bandung",
+      "jenis": "restoran",
+      "masakan": [
+        "timur-tengah"
+      ],
+      "rasa": [],
+      "harga": 3,
+      "hargaTeks": "Maqlubah Rp 150–200k/porsi (foto menu Mei 2026)",
+      "jamBuka": "Setiap hari 07.00–00.00",
+      "cocok": [],
+      "signature": "Nasi mandhi, kabsah, dan nasi kebuli",
+      "deskripsi": "Restoran Timur Tengah di Jalan Ternate. Menunya antara lain nasi mandhi, kabsah, nasi kebuli, dan camilan khas Timur Tengah.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Al%20Jazeerah%20Signature%2C%20Jl.%20Ternate%20No.%203%2C%20Citarum%2C%20Bandung%20Wetan%2C%20Kota%20Bandung",
+      "checkedAt": "2026-10-30",
+      "_verifikasi": {
+        "dicek": "2026-10-30",
+        "googleMapsListing": "https://www.google.com/maps/place/Al+Jazeerah+Signature+Middle+East+Restaurant+And+Cafe+Bandung/@-6.9080383,107.6142433,17z/data=!3m1!4b1!4m6!3m5!1s0x2e68e6361a449a25:0xd069357007a640c5!8m2!3d-6.9080383!4d107.6142433!16s%2Fg%2F11df1vk2vp",
+        "asal": "Bukan dari Appendix A; ditambahkan 30 Okt 2026 dari panduan kuliner tertulis (lihat sourceUrl).",
+        "catatan": [
+          "Liputan6 (22 Feb 2025): Jl. Ternate No. 3; mandhi, kabsah, nasi kebuli, camilan Timur Tengah; buka 09.00–00.00.",
+          "Listing Google Maps: Middle Eastern restaurant, 4,4 dari 5.591 ulasan, buka setiap hari 07.00–00.00 (dipakai yang di listing).",
+          "Foto menu di listing Google Maps (Mei 2026): Maqlubah porsi reguler dengan ayam Rp150.000, dengan kambing Rp200.000 (porsi quarter untuk 5 orang Rp450.000–650.000, tidak dihitung). Hanya halaman ini yang memuat menu utama dan terbaca jelas, jadi kisarannya dari dua harga itu. Google Maps tidak menampilkan \"harga per orang\", jadi pita harga 3 diambil dari titik tengah harga menu utama (Rp 175k)."
+        ]
+      }
+    },
+    {
+      "id": "kurasi-matbakhi-arabian-food",
+      "name": "Matbakhi Arabian Food",
+      "tier": 1,
+      "source": "kurasi",
+      "sourceUrl": "https://www.liputan6.com/regional/read/5927773/6-rekomendasi-restoran-masakan-timur-tengah-enak-di-kota-bandung",
+      "lat": -6.9279348,
+      "lng": 107.621051,
+      "locationSource": "user-pin",
+      "locationPrecision": "point",
+      "area": "kota-lain",
+      "address": "Jl. Talaga Bodas No. 17, Malabar, Lengkong, Kota Bandung",
+      "jenis": "restoran",
+      "masakan": [
+        "timur-tengah"
+      ],
+      "rasa": [],
+      "harga": 3,
+      "hargaTeks": "Menu utama Rp 65–90k (menu resmi)",
+      "jamBuka": "Setiap hari 10.00–22.00",
+      "cocok": [
+        "keluarga"
+      ],
+      "signature": "Nasi kebuli dan nasi mandhi kambing",
+      "deskripsi": "Restoran Arab di Jalan Talaga Bodas. Ada nasi kebuli, nasi mandhi kambing, dan kunafa; suasananya nyaman untuk keluarga besar.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Matbakhi%20Arabian%20Food%2C%20Jl.%20Talaga%20Bodas%20No.%2017%2C%20Malabar%2C%20Lengkong%2C%20Kota%20Bandung",
+      "checkedAt": "2026-10-30",
+      "_verifikasi": {
+        "dicek": "2026-10-30",
+        "googleMapsListing": "https://www.google.com/maps/place/Matbakhi+Arabian+Food+Bandung/@-6.9279348,107.621051,17z/data=!3m1!4b1!4m6!3m5!1s0x2e68e9b2ca88d189:0xf58863d9fc8469c3!8m2!3d-6.9279348!4d107.621051!16s%2Fg%2F11y76j53h5",
+        "asal": "Bukan dari Appendix A; ditambahkan 30 Okt 2026 dari panduan kuliner tertulis (lihat sourceUrl).",
+        "catatan": [
+          "Liputan6 (22 Feb 2025): Jl. Talaga Bodas No. 17; nasi kebuli, nasi mandhi kambing, kunafa; nyaman \"terutama bagi keluarga besar\"; buka 09.00–22.00.",
+          "Listing Google Maps: Arab restaurant, 4,6 dari 323 ulasan, buka setiap hari 10.00–22.00 (dipakai yang di listing).",
+          "Menu web order resmi Matbakhi Bandung (bandung.matbakhi.co.id, dibuka 30 Okt 2026), kategori Personal: nasi mandhi, briyani, dan zurbiyan dengan ayam kampung Rp65.000, dengan kambing Rp90.000; Chicken Fahm Mandhi/Biryani Rp65.000 (saat dicek sedang promo Rp45.500). Paket nampan untuk beberapa orang tidak dihitung. Google Maps tidak menampilkan \"harga per orang\", jadi pita harga 3 diambil dari titik tengah harga menu utama (Rp 77,5k)."
+        ]
+      }
+    },
+    {
+      "id": "kurasi-korean-house-bandung",
+      "name": "Korean House Bandung",
+      "tier": 1,
+      "source": "kurasi",
+      "sourceUrl": "https://whatsnewindonesia.com/ultimate-guide/bandung/food-and-drink/5-best-korean-restaurants-bandung",
+      "lat": -6.8831238,
+      "lng": 107.5962544,
+      "locationSource": "user-pin",
+      "locationPrecision": "point",
+      "area": "kota-lain",
+      "address": "Jl. Sukajadi No. 175, Sukabungah, Sukajadi, Kota Bandung",
+      "jenis": "restoran",
+      "masakan": [
+        "korea"
+      ],
+      "rasa": [],
+      "harga": null,
+      "hargaTeks": null,
+      "jamBuka": "Setiap hari 10.00–22.00",
+      "cocok": [],
+      "signature": "Paket BBQ Korea",
+      "deskripsi": "Restoran Korea di Jalan Sukajadi dengan area dalam ruangan dan taman terbuka. Ada paket BBQ Korea.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Korean%20House%20Bandung%2C%20Jl.%20Sukajadi%20No.%20175%2C%20Sukabungah%2C%20Sukajadi%2C%20Kota%20Bandung",
+      "checkedAt": "2026-10-30",
+      "_verifikasi": {
+        "dicek": "2026-10-30",
+        "googleMapsListing": "https://www.google.com/maps/place/Korean+House+Bandung/@-6.8831238,107.5962544,17z/data=!3m1!4b1!4m6!3m5!1s0x2e68e7cbd35656c1:0xf680d76f5b9a2793!8m2!3d-6.8831238!4d107.5962544!16s%2Fg%2F11r3rzf3sm",
+        "asal": "Bukan dari Appendix A; ditambahkan 30 Okt 2026 dari panduan kuliner tertulis (lihat sourceUrl).",
+        "catatan": [
+          "What's New Indonesia (23 Okt 2024): Jl. Sukajadi No. 175; area indoor dan outdoor di taman; paket Korean BBQ.",
+          "Listing Google Maps: Korean restaurant, 4,6 dari 977 ulasan, buka setiap hari 10.00–22.00."
+        ]
+      }
+    },
+    {
+      "id": "kurasi-bornga-bandung",
+      "osmId": "node/4321020958",
+      "name": "Bornga Korean Restaurant",
+      "tier": 1,
+      "source": "kurasi",
+      "sourceUrl": "https://whatsnewindonesia.com/ultimate-guide/bandung/food-and-drink/5-best-korean-restaurants-bandung",
+      "lat": -6.9039231,
+      "lng": 107.5989336,
+      "locationSource": "osm-node",
+      "locationPrecision": "point",
+      "area": "kota-lain",
+      "address": "Tama Boutique Building Lt. 1–2, Jl. Dr. Rajiman No. 5, Pasirkaliki, Cicendo, Kota Bandung",
+      "jenis": "restoran",
+      "masakan": [
+        "korea"
+      ],
+      "rasa": [],
+      "harga": 3,
+      "hargaTeks": "Menu utama Rp 108–120k (foto menu Mei 2025)",
+      "jamBuka": "Setiap hari 10.30–22.00",
+      "cocok": [],
+      "signature": "BBQ Korea",
+      "deskripsi": "Restoran BBQ Korea di Jalan Dr. Rajiman, dengan ruang VIP yang bisa dipesan untuk acara khusus.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Bornga%20Korean%20Restaurant%2C%20Tama%20Boutique%20Building%20Lt.%201%E2%80%932%2C%20Jl.%20Dr.%20Rajiman%20No.%205%2C%20Pasirkaliki%2C%20Cicendo%2C%20Kota%20Bandung",
+      "checkedAt": "2026-10-30",
+      "_verifikasi": {
+        "dicek": "2026-10-30",
+        "googleMapsListing": "https://www.google.com/maps/place/Bornga+Korean+Restaurant/@-6.9037419,107.5986924,17z/data=!3m1!4b1!4m6!3m5!1s0x2e68e641e9792bb7:0xb19cf52702a4fffe!8m2!3d-6.9037419!4d107.5986924!16s%2Fg%2F11cm3qdybs",
+        "asal": "Bukan dari Appendix A; ditambahkan 30 Okt 2026 dari panduan kuliner tertulis (lihat sourceUrl).",
+        "catatan": [
+          "What's New Indonesia (23 Okt 2024): Jl. Dr. Rajiman No. 5; spesialis Korean BBQ; ruang VIP untuk acara khusus; interior mewah.",
+          "Listing Google Maps: Korean barbecue restaurant, 4,5 dari 1.253 ulasan, buka setiap hari 10.30–22.00.",
+          "Koordinat dari node OSM \"Bornga\" (33 m dari pin listing); record ini menggantikannya.",
+          "Foto menu di listing Google Maps (diunggah Mei 2025, dibuka 30 Okt 2026): Bangye-tang Rp120.000, Yukgaejang Rp108.000, Sobulgogi-jjigae Rp118.000, Special Lunch Meal Rp110.000–120.000. BBQ (galbi Rp438.000–460.000, Special Set Rp530.000–550.000) minimal 2 porsi, jadi tidak dihitung. Google Maps tidak menampilkan \"harga per orang\", jadi pita harga 3 diambil dari titik tengah harga menu utama (Rp 114k)."
+        ]
+      }
+    },
+    {
+      "id": "kurasi-kitchen-korea",
+      "name": "Kitchen Korea",
+      "tier": 1,
+      "source": "kurasi",
+      "sourceUrl": "https://kumparan.com/katalog-resto/13-rekomendasi-restoran-korea-di-bandung-untuk-manjakan-lidah-22wUbLah441",
+      "lat": -6.8874273,
+      "lng": 107.581462,
+      "locationSource": "user-pin",
+      "locationPrecision": "point",
+      "area": "kota-lain",
+      "address": "Jl. Prof. drg. Soeria Soemantri No. 58, Sukagalih, Sukajadi, Kota Bandung",
+      "jenis": "restoran",
+      "masakan": [
+        "korea"
+      ],
+      "rasa": [],
+      "harga": 1,
+      "hargaTeks": "Sampai Rp 25k/orang (Google Maps)",
+      "jamBuka": "Sab–Kam 10.00–21.00 · Jum 13.00–21.00",
+      "cocok": [],
+      "signature": "Kimchi dan mujigae daebak",
+      "deskripsi": "Restoran Korea di Jalan Surya Sumantri. Menurut Kumparan, harganya terjangkau, terutama untuk mahasiswa.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kitchen%20Korea%2C%20Jl.%20Prof.%20drg.%20Soeria%20Soemantri%20No.%2058%2C%20Sukagalih%2C%20Sukajadi%2C%20Kota%20Bandung",
+      "checkedAt": "2026-10-30",
+      "_verifikasi": {
+        "dicek": "2026-10-30",
+        "googleMapsListing": "https://www.google.com/maps/place/Kitchen+Korea/@-6.8874273,107.581462,17z/data=!3m1!4b1!4m6!3m5!1s0x2e68e68742bcf297:0x1932549bfdf3883a!8m2!3d-6.8874273!4d107.581462!16s%2Fg%2F11dymnk36s",
+        "asal": "Bukan dari Appendix A; ditambahkan 30 Okt 2026 dari panduan kuliner tertulis (lihat sourceUrl).",
+        "catatan": [
+          "Kumparan Katalog Resto (15 Jun 2024; konten pengguna, bukan redaksi): Jl. Surya Sumantri, kimchi dan mujigae daebak, harga terjangkau terutama untuk mahasiswa, Jumat buka 13.00.",
+          "Listing Google Maps: Korean restaurant, 4,5 dari 152 ulasan, Sabtu–Kamis 10.00–21.00, Jumat 13.00–21.00 (cocok dengan Kumparan).",
+          "Google Maps, dibuka 30 Okt 2026 dengan login akun Google: \"harga per orang\" Rp1–25.000 (laporan pengunjung). Pita harga 1 dari titik tengah kisaran (Rp 13k)."
+        ]
+      }
+    },
+    {
+      "id": "kurasi-nichi-izakaya",
+      "osmId": "way/512884399",
+      "name": "Nichi Izakaya",
+      "tier": 1,
+      "source": "kurasi",
+      "sourceUrl": "https://whatsnewindonesia.com/bandung/ultimate-guide/food-and-drink/best-japanese-restaurants-bandung",
+      "lat": -6.914619,
+      "lng": 107.618134,
+      "locationSource": "osm-way",
+      "locationPrecision": "building",
+      "area": "kota-lain",
+      "address": "Jl. Sumbawa No. 12, Merdeka, Sumur Bandung, Kota Bandung",
+      "jenis": "restoran",
+      "masakan": [
+        "jepang"
+      ],
+      "rasa": [],
+      "harga": 3,
+      "hargaTeks": "Rp 75–200k/orang (Google Maps)",
+      "jamBuka": "Setiap hari 11.00–22.00",
+      "cocok": [],
+      "signature": "Bubur (porridge) andalan",
+      "deskripsi": "Izakaya di Jalan Sumbawa dengan suasana hangat dan interior yang menonjol. Menurut pengunjung, buburnya yang terbaik.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Nichi%20Izakaya%2C%20Jl.%20Sumbawa%20No.%2012%2C%20Merdeka%2C%20Sumur%20Bandung%2C%20Kota%20Bandung",
+      "checkedAt": "2026-10-30",
+      "_verifikasi": {
+        "dicek": "2026-10-30",
+        "googleMapsListing": "https://www.google.com/maps/place/NICHI+IZAKAYA/@-6.9146646,107.6179974,17z/data=!3m1!4b1!4m6!3m5!1s0x2e68e75f92f82d83:0x55a434cd8973ee8!8m2!3d-6.9146646!4d107.6179974!16s%2Fg%2F11tn0rf5cb",
+        "asal": "Bukan dari Appendix A; ditambahkan 30 Okt 2026 dari panduan kuliner tertulis (lihat sourceUrl).",
+        "catatan": [
+          "What's New Indonesia (11 Agu 2026): Jl. Sumbawa No. 12; hidangan bubur yang menurut pengunjung terbaik; suasana hangat, interior menonjol.",
+          "Listing Google Maps: Japanese restaurant, 4,9 dari 2.575 ulasan, buka setiap hari 11.00–22.00.",
+          "Koordinat dari bangunan OSM \"Nichi Izakaya Bar & Yakiniku\" (16 m dari pin listing); record ini menggantikannya.",
+          "Google Maps, dibuka 30 Okt 2026 dengan login akun Google: \"harga per orang\" Rp75.000–200.000 (laporan pengunjung). Pita harga 3 dari titik tengah kisaran (Rp 137,5k)."
+        ]
+      }
+    },
+    {
+      "id": "kurasi-midori-bandung",
+      "osmId": "way/376352109",
+      "name": "Midori Japanese Restaurant",
+      "tier": 1,
+      "source": "kurasi",
+      "sourceUrl": "https://whatsnewindonesia.com/bandung/ultimate-guide/food-and-drink/best-japanese-restaurants-bandung",
+      "lat": -6.9035569,
+      "lng": 107.6154432,
+      "locationSource": "osm-way",
+      "locationPrecision": "building",
+      "area": "kota-lain",
+      "address": "Jl. Sultan Tirtayasa No. 31, Citarum, Bandung Wetan, Kota Bandung",
+      "jenis": "restoran",
+      "masakan": [
+        "jepang"
+      ],
+      "rasa": [],
+      "harga": 3,
+      "hargaTeks": "Rp 75–200k/orang (Google Maps)",
+      "jamBuka": "Setiap hari 10.00–22.00",
+      "cocok": [],
+      "signature": "Sushi, shabu-shabu, dan ramen",
+      "deskripsi": "Restoran Jepang yang tenang dengan interior bergaya Jepang. Menunya dari sushi, shabu-shabu, ikan bakar, kari Jepang, sampai ramen.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Midori%20Japanese%20Restaurant%2C%20Jl.%20Sultan%20Tirtayasa%20No.%2031%2C%20Citarum%2C%20Bandung%20Wetan%2C%20Kota%20Bandung",
+      "checkedAt": "2026-10-30",
+      "_verifikasi": {
+        "dicek": "2026-10-30",
+        "googleMapsListing": "https://www.google.com/maps/place/Midori+Japanese+Restaurant+Bandung/@-6.9036022,107.6153215,17z/data=!3m1!4b1!4m6!3m5!1s0x2e68e6492afc4889:0x201831185e5e2eb5!8m2!3d-6.9036022!4d107.6153215!16s%2Fg%2F1tfdw86k",
+        "asal": "Bukan dari Appendix A; ditambahkan 30 Okt 2026 dari panduan kuliner tertulis (lihat sourceUrl).",
+        "catatan": [
+          "What's New Indonesia (11 Agu 2026): Jl. Sultan Tirtayasa No. 31; sushi, shabu-shabu, ikan bakar, kari Jepang, ramen; suasana tenang, interior bergaya Jepang.",
+          "Listing Google Maps: Japanese restaurant, 4,7 dari 1.794 ulasan, buka setiap hari 10.00–22.00.",
+          "Koordinat dari bangunan OSM \"Midori\" (14 m dari pin listing); record ini menggantikannya.",
+          "Google Maps, dibuka 30 Okt 2026 dengan login akun Google: \"harga per orang\" Rp75.000–200.000 (laporan pengunjung). Pita harga 3 dari titik tengah kisaran (Rp 137,5k)."
+        ]
+      }
+    },
+    {
+      "id": "kurasi-saisan-teppan-izakaya",
+      "osmId": "node/4329516993",
+      "name": "Saisan Teppan & Izakaya",
+      "tier": 1,
+      "source": "kurasi",
+      "sourceUrl": "https://whatsnewindonesia.com/bandung/ultimate-guide/food-and-drink/best-japanese-restaurants-bandung",
+      "lat": -6.8874739,
+      "lng": 107.6132269,
+      "locationSource": "osm-node",
+      "locationPrecision": "point",
+      "area": "dago",
+      "address": "Jl. Ir. H. Juanda No. 161, Lebak Siliwangi, Coblong, Kota Bandung",
+      "jenis": "restoran",
+      "masakan": [
+        "jepang"
+      ],
+      "rasa": [],
+      "harga": null,
+      "hargaTeks": null,
+      "jamBuka": "Setiap hari 11.00–22.00",
+      "cocok": [],
+      "signature": "Teppan dan sumibiyaki",
+      "deskripsi": "Teppanyaki dan izakaya di Jalan Dago dengan suasana yang terasa mewah.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Saisan%20Teppan%20%26%20Izakaya%2C%20Jl.%20Ir.%20H.%20Juanda%20No.%20161%2C%20Lebak%20Siliwangi%2C%20Coblong%2C%20Kota%20Bandung",
+      "checkedAt": "2026-10-30",
+      "_verifikasi": {
+        "dicek": "2026-10-30",
+        "googleMapsListing": "https://www.google.com/maps/place/Saisan+Teppan+and+Izakaya/@-6.8876428,107.6131408,17z/data=!3m1!4b1!4m6!3m5!1s0x2e68e6f4650b46b7:0x389d1a7b5dbb0b63!8m2!3d-6.8876428!4d107.6131408!16s%2Fg%2F1hfcy_45b",
+        "asal": "Bukan dari Appendix A; ditambahkan 30 Okt 2026 dari panduan kuliner tertulis (lihat sourceUrl).",
+        "catatan": [
+          "What's New Indonesia (11 Agu 2026): Jl. Ir. H. Juanda No. 161; menu teppan dan sumibiyaki; suasana \"fancy\".",
+          "Listing Google Maps: Japanese restaurant, 4,6 dari 1.244 ulasan, buka setiap hari 11.00–22.00.",
+          "Koordinat dari node OSM \"Saisan\" (21 m dari pin listing); record ini menggantikannya."
+        ]
+      }
+    },
+    {
+      "id": "kurasi-rui-bandung",
+      "name": "RUI",
+      "tier": 1,
+      "source": "kurasi",
+      "sourceUrl": "https://whatsnewindonesia.com/bandung/ultimate-guide/food-and-drink/best-japanese-restaurants-bandung",
+      "lat": -6.9050361,
+      "lng": 107.6154231,
+      "locationSource": "user-pin",
+      "locationPrecision": "point",
+      "area": "riau",
+      "address": "Jl. Bahureksa No. 21, Citarum, Bandung Wetan, Kota Bandung",
+      "jenis": "restoran",
+      "masakan": [
+        "jepang"
+      ],
+      "rasa": [],
+      "harga": 3,
+      "hargaTeks": "Rp 100–250k/orang (Google Maps)",
+      "jamBuka": "Sen–Jum 11.00–23.00 · Sab–Min 10.00–23.00",
+      "cocok": [
+        "keluarga"
+      ],
+      "deskripsi": "Restoran Jepang di Jalan Bahureksa yang elegan tapi ramah keluarga; pas untuk makan santai maupun acara khusus.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=RUI%2C%20Jl.%20Bahureksa%20No.%2021%2C%20Citarum%2C%20Bandung%20Wetan%2C%20Kota%20Bandung",
+      "checkedAt": "2026-10-30",
+      "_verifikasi": {
+        "dicek": "2026-10-30",
+        "googleMapsListing": "https://www.google.com/maps/place/RUI+%E7%90%89%E5%81%89/@-6.9050361,107.6154231,17z/data=!3m1!4b1!4m6!3m5!1s0x2e68e79376adb62d:0xc128188e881aa98b!8m2!3d-6.9050361!4d107.6154231!16s%2Fg%2F11y48phtpr",
+        "asal": "Bukan dari Appendix A; ditambahkan 30 Okt 2026 dari panduan kuliner tertulis (lihat sourceUrl).",
+        "catatan": [
+          "What's New Indonesia (11 Agu 2026): Jl. Bahureksa No. 21; elegan tapi ramah keluarga, cocok untuk acara santai maupun khusus.",
+          "Listing Google Maps \"RUI 琉偉\": Japanese restaurant, 4,7 dari 2.063 ulasan, Senin–Jumat 11.00–23.00, Sabtu–Minggu 10.00–23.00.",
+          "Google Maps, dibuka 30 Okt 2026 dengan login akun Google: \"harga per orang\" Rp100.000–250.000 (laporan pengunjung). Pita harga 3 dari titik tengah kisaran (Rp 175k)."
+        ]
+      }
+    },
+    {
+      "id": "kurasi-matsuri-jiro",
+      "name": "Matsuri Jiro",
+      "tier": 1,
+      "source": "kurasi",
+      "sourceUrl": "https://whatsnewindonesia.com/bandung/ultimate-guide/food-and-drink/best-japanese-restaurants-bandung",
+      "lat": -6.8829829,
+      "lng": 107.6029472,
+      "locationSource": "user-pin",
+      "locationPrecision": "point",
+      "area": "setiabudhi",
+      "address": "Jl. Dr. Setiabudi No. 24A, Hegarmanah, Cidadap, Kota Bandung",
+      "jenis": "restoran",
+      "masakan": [
+        "jepang"
+      ],
+      "rasa": [],
+      "harga": 3,
+      "hargaTeks": "Rp 100–250k/orang (Google Maps)",
+      "jamBuka": "Setiap hari 11.00–21.00",
+      "cocok": [],
+      "signature": "Okonomiyaki dan osashimi",
+      "deskripsi": "Restoran Jepang di Jalan Setiabudi dengan ruang privat bertatami. Ada otsumami, okonomiyaki, osashimi, dan paket keluarga.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Matsuri%20Jiro%2C%20Jl.%20Dr.%20Setiabudi%20No.%2024A%2C%20Hegarmanah%2C%20Cidadap%2C%20Kota%20Bandung",
+      "checkedAt": "2026-10-30",
+      "_verifikasi": {
+        "dicek": "2026-10-30",
+        "googleMapsListing": "https://www.google.com/maps/place/Matsuri+Jiro/@-6.8829829,107.6029472,17z/data=!3m1!4b1!4m6!3m5!1s0x2e68e6f4109272a5:0xe475acd1b17452cb!8m2!3d-6.8829829!4d107.6029472!16s%2Fg%2F11b6g470xs",
+        "asal": "Bukan dari Appendix A; ditambahkan 30 Okt 2026 dari panduan kuliner tertulis (lihat sourceUrl).",
+        "catatan": [
+          "What's New Indonesia (11 Agu 2026): Jl. Dr. Setiabudi No. 24A; otsumami, okonomiyaki, osashimi, paket keluarga; ruang privat bertatami.",
+          "Listing Google Maps: Japanese restaurant, 4,6 dari 951 ulasan, buka setiap hari 11.00–21.00.",
+          "Google Maps, dibuka 30 Okt 2026 dengan login akun Google: \"harga per orang\" Rp100.000–250.000 (laporan pengunjung). Pita harga 3 dari titik tengah kisaran (Rp 175k)."
+        ]
+      }
+    },
+    {
+      "id": "kurasi-parit-9-seafood",
+      "osmId": "node/4320870346",
+      "name": "Parit 9 Seafood",
+      "tier": 1,
+      "source": "kurasi",
+      "sourceUrl": "https://www.whatsnewindonesia.com/bandung/ultimate-guide/food-and-drink/best-seafood-restaurants-bandung",
+      "lat": -6.9104912,
+      "lng": 107.6306581,
+      "locationSource": "osm-node",
+      "locationPrecision": "point",
+      "area": "kota-lain",
+      "address": "Jl. Anggrek No. 61, Cihapit, Bandung Wetan, Kota Bandung",
+      "jenis": "restoran",
+      "masakan": [
+        "seafood"
+      ],
+      "rasa": [],
+      "harga": 3,
+      "hargaTeks": "Rp 50–200k/orang (Google Maps)",
+      "jamBuka": "Setiap hari 10.00–22.00",
+      "cocok": [],
+      "signature": "Kepiting saus Singapura",
+      "deskripsi": "Restoran seafood di Jalan Anggrek dengan harga terjangkau. Menu andalannya kepiting saus Singapura.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Parit%209%20Seafood%2C%20Jl.%20Anggrek%20No.%2061%2C%20Cihapit%2C%20Bandung%20Wetan%2C%20Kota%20Bandung",
+      "checkedAt": "2026-10-30",
+      "_verifikasi": {
+        "dicek": "2026-10-30",
+        "googleMapsListing": "https://www.google.com/maps/place/Parit+9+Seafood/@-6.9104172,107.6304567,17z/data=!3m1!4b1!4m6!3m5!1s0x2e68e7c8e1d8e1e3:0xff73c77a4836d2c7!8m2!3d-6.9104172!4d107.6304567!16s%2Fg%2F1hm2jr9by",
+        "asal": "Bukan dari Appendix A; ditambahkan 30 Okt 2026 dari panduan kuliner tertulis (lihat sourceUrl).",
+        "catatan": [
+          "What's New Indonesia (3 Sep 2025): Jl. Anggrek No. 61; terjangkau; menu andalan Singaporean Sauce Crab.",
+          "Listing Google Maps: Seafood restaurant, 4,3 dari 7.461 ulasan, buka setiap hari 10.00–22.00.",
+          "Koordinat dari node OSM \"Parit 9 Seafood\" (24 m dari pin listing); record ini menggantikannya.",
+          "Google Maps, dibuka 30 Okt 2026 dengan login akun Google: \"harga per orang\" Rp50.000–200.000 (laporan pengunjung). Pita harga 3 dari titik tengah kisaran (Rp 125k)."
+        ]
+      }
+    },
+    {
+      "id": "kurasi-kepiting-chef-epi-pasteur",
+      "name": "Kepiting Chef Epi (Pasteur)",
+      "tier": 1,
+      "source": "kurasi",
+      "sourceUrl": "https://www.whatsnewindonesia.com/bandung/ultimate-guide/food-and-drink/best-seafood-restaurants-bandung",
+      "lat": -6.9005761,
+      "lng": 107.5993836,
+      "locationSource": "user-pin",
+      "locationPrecision": "point",
+      "area": "pasteur",
+      "address": "Jl. Pasteur No. 29, Pasteur, Sukajadi, Kota Bandung",
+      "jenis": "restoran",
+      "masakan": [
+        "seafood"
+      ],
+      "rasa": [],
+      "harga": 3,
+      "hargaTeks": "Rp 100–250k/orang (Google Maps)",
+      "jamBuka": "Setiap hari 10.00–21.00",
+      "cocok": [],
+      "signature": "Kepiting dan udang gulung",
+      "deskripsi": "Restoran seafood di Jalan Pasteur yang terkenal dengan kepitingnya; udang gulungnya juga direkomendasikan.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kepiting%20Chef%20Epi%20(Pasteur)%2C%20Jl.%20Pasteur%20No.%2029%2C%20Pasteur%2C%20Sukajadi%2C%20Kota%20Bandung",
+      "checkedAt": "2026-10-30",
+      "_verifikasi": {
+        "dicek": "2026-10-30",
+        "googleMapsListing": "https://www.google.com/maps/place/Kepiting+Chef+Epi/@-6.9005761,107.5993836,17z/data=!3m1!4b1!4m6!3m5!1s0x2e68e6e9d037d78f:0x3d9b5a06fa86ab0f!8m2!3d-6.9005761!4d107.5993836!16s%2Fg%2F11bxf9qhwn",
+        "asal": "Bukan dari Appendix A; ditambahkan 30 Okt 2026 dari panduan kuliner tertulis (lihat sourceUrl).",
+        "catatan": [
+          "What's New Indonesia (3 Sep 2025): Jl. Pasteur No. 29; dikenal dengan kepiting; udang gulung direkomendasikan; harga terjangkau.",
+          "Listing Google Maps: Seafood restaurant, 4,5 dari 1.552 ulasan, buka setiap hari 10.00–21.00.",
+          "OSM juga punya node \"Kepiting Chef Epi\" di Jl. Ciumbuleuit No. 154 (sekitar 4 km dari sini); itu lokasi lain dan tidak diganti.",
+          "Google Maps, dibuka 30 Okt 2026 dengan login akun Google: \"harga per orang\" Rp100.000–250.000 (laporan pengunjung). Pita harga 3 dari titik tengah kisaran (Rp 175k)."
+        ]
+      }
+    },
+    {
+      "id": "kurasi-hdl-293-seafood",
+      "name": "HDL 293 Seafood",
+      "tier": 1,
+      "source": "kurasi",
+      "sourceUrl": "https://www.whatsnewindonesia.com/bandung/ultimate-guide/food-and-drink/best-seafood-restaurants-bandung",
+      "lat": -6.9052686,
+      "lng": 107.6276133,
+      "locationSource": "user-pin",
+      "locationPrecision": "point",
+      "area": "kota-lain",
+      "address": "Jl. Cilaki No. 36, Cihapit, Bandung Wetan, Kota Bandung",
+      "jenis": "restoran",
+      "masakan": [
+        "seafood"
+      ],
+      "rasa": [],
+      "harga": null,
+      "hargaTeks": null,
+      "jamBuka": "Setiap hari 10.00–22.00",
+      "cocok": [
+        "keluarga"
+      ],
+      "deskripsi": "Restoran seafood lama di Jalan Cilaki dengan menu seafood lengkap; pas untuk makan bareng keluarga.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=HDL%20293%20Seafood%2C%20Jl.%20Cilaki%20No.%2036%2C%20Cihapit%2C%20Bandung%20Wetan%2C%20Kota%20Bandung",
+      "checkedAt": "2026-10-30",
+      "_verifikasi": {
+        "dicek": "2026-10-30",
+        "googleMapsListing": "https://www.google.com/maps/place/HDL+293+Seafood/@-6.9052686,107.6276133,17z/data=!3m1!4b1!4m6!3m5!1s0x2e68e7b45354f91f:0xb3ce3ea490814121!8m2!3d-6.9052686!4d107.6276133!16s%2Fg%2F11h0nx6th",
+        "asal": "Bukan dari Appendix A; ditambahkan 30 Okt 2026 dari panduan kuliner tertulis (lihat sourceUrl).",
+        "catatan": [
+          "What's New Indonesia (3 Sep 2025): Jl. Cilaki No. 36; menu seafood lengkap; ajakan membawa keluarga untuk pesta seafood.",
+          "Listing Google Maps: Seafood restaurant, 4,4 dari 2.931 ulasan, buka setiap hari 10.00–22.00."
+        ]
+      }
+    },
+    {
+      "id": "kurasi-jalaseafood-lengkong",
+      "name": "Jalaseafood (Lengkong Kecil)",
+      "tier": 1,
+      "source": "kurasi",
+      "sourceUrl": "https://www.whatsnewindonesia.com/bandung/ultimate-guide/food-and-drink/best-seafood-restaurants-bandung",
+      "lat": -6.9230687,
+      "lng": 107.6129201,
+      "locationSource": "user-pin",
+      "locationPrecision": "point",
+      "area": "kota-lain",
+      "address": "Jl. Lengkong Kecil No. 19, Paledang, Lengkong, Kota Bandung",
+      "jenis": "restoran",
+      "masakan": [
+        "seafood"
+      ],
+      "rasa": [
+        "pedas"
+      ],
+      "harga": 3,
+      "hargaTeks": "Rp 50–200k/orang (Google Maps)",
+      "jamBuka": "Setiap hari 12.00–23.00",
+      "cocok": [],
+      "signature": "Seafood tumpah",
+      "deskripsi": "Seafood tumpah (kepiting, udang, kerang) dengan pilihan saus Padang yang pedas, telur asin, atau lada hitam.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Jalaseafood%20(Lengkong%20Kecil)%2C%20Jl.%20Lengkong%20Kecil%20No.%2019%2C%20Paledang%2C%20Lengkong%2C%20Kota%20Bandung",
+      "checkedAt": "2026-10-30",
+      "_verifikasi": {
+        "dicek": "2026-10-30",
+        "googleMapsListing": "https://www.google.com/maps/place/jalaseafood+by+Golden+Monkey+-+Lengkong+Kecil/@-6.9230687,107.6129201,17z/data=!3m1!4b1!4m6!3m5!1s0x2e68e769b7f8f9a7:0x7a76567949faeb5d!8m2!3d-6.9230687!4d107.6129201!16s%2Fg%2F11v6dcs9y6",
+        "asal": "Bukan dari Appendix A; ditambahkan 30 Okt 2026 dari panduan kuliner tertulis (lihat sourceUrl).",
+        "catatan": [
+          "What's New Indonesia (3 Sep 2025): Jl. Lengkong Kecil No. 19; paket mulai sekitar Rp50.000 per orang; seafood tumpah (kepiting, udang, kerang) dengan saus Padang (disebut pedas), telur asin, lada hitam.",
+          "Listing Google Maps \"jalaseafood by Golden Monkey - Lengkong Kecil\": Seafood restaurant, 4,9 dari 2.647 ulasan, buka setiap hari 12.00–23.00.",
+          "Google Maps, dibuka 30 Okt 2026 dengan login akun Google: \"harga per orang\" Rp50.000–200.000 (laporan pengunjung). Pita harga 3 dari titik tengah kisaran (Rp 125k)."
+        ]
+      }
+    },
+    {
+      "id": "kurasi-golden-bay-seafood",
+      "osmId": "node/13034037539",
+      "name": "Golden Bay Live Seafood Restaurant",
+      "tier": 1,
+      "source": "kurasi",
+      "sourceUrl": "https://www.whatsnewindonesia.com/bandung/ultimate-guide/food-and-drink/best-seafood-restaurants-bandung",
+      "lat": -6.9110387,
+      "lng": 107.6274018,
+      "locationSource": "osm-node",
+      "locationPrecision": "point",
+      "area": "riau",
+      "address": "Jl. L.L.R.E. Martadinata No. 187, Merdeka, Bandung Wetan, Kota Bandung",
+      "jenis": "restoran",
+      "masakan": [
+        "seafood"
+      ],
+      "rasa": [],
+      "harga": null,
+      "hargaTeks": null,
+      "jamBuka": "Setiap hari 11.00–22.00",
+      "cocok": [],
+      "signature": "Kepiting saus cabai Singapura",
+      "deskripsi": "Restoran seafood hidup di Jalan Riau. Ada kepiting saus cabai Singapura, tiram kukus bawang putih, dan sapo tahu seafood.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Golden%20Bay%20Live%20Seafood%20Restaurant%2C%20Jl.%20L.L.R.E.%20Martadinata%20No.%20187%2C%20Merdeka%2C%20Bandung%20Wetan%2C%20Kota%20Bandung",
+      "checkedAt": "2026-10-30",
+      "_verifikasi": {
+        "dicek": "2026-10-30",
+        "googleMapsListing": "https://www.google.com/maps/place/Golden+Bay+Live+Seafood+Restaurant+Bandung/@-6.9112391,107.6275403,17z/data=!3m1!4b1!4m6!3m5!1s0x2e68e7fbbe754e69:0x5f6790f0c91a735a!8m2!3d-6.9112391!4d107.6275403!16s%2Fg%2F11khkgys6h",
+        "asal": "Bukan dari Appendix A; ditambahkan 30 Okt 2026 dari panduan kuliner tertulis (lihat sourceUrl).",
+        "catatan": [
+          "What's New Indonesia (3 Sep 2025): Jl. L. L. R.E. Martadinata No. 187; Singapore chili crab, oyster garlic steam, sapo tahu seafood.",
+          "Listing Google Maps: Seafood restaurant, 4,9 dari 9.820 ulasan, buka setiap hari 11.00–22.00.",
+          "Koordinat dari node OSM \"Golden Bay\" (27 m dari pin listing); record ini menggantikannya."
+        ]
+      }
+    },
+    {
+      "id": "kurasi-plataran-bandung",
+      "name": "Plataran Bandung",
+      "tier": 1,
+      "source": "kurasi",
+      "sourceUrl": "https://whatsnewindonesia.com/bandung/ultimate-guide/best-fine-dining-restaurants-bandung",
+      "lat": -6.9009228,
+      "lng": 107.6174078,
+      "locationSource": "user-pin",
+      "locationPrecision": "point",
+      "area": "kota-lain",
+      "address": "Jl. Diponegoro No. 27, Citarum, Bandung Wetan, Kota Bandung",
+      "jenis": "fine-dining",
+      "masakan": [],
+      "rasa": [],
+      "harga": 3,
+      "hargaTeks": "Rp 250k+/orang (Google Maps)",
+      "jamBuka": "Setiap hari 11.00–22.00",
+      "cocok": [],
+      "deskripsi": "Restoran fine dining di Jalan Diponegoro dengan sajian kuliner warisan dari berbagai negara.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Plataran%20Bandung%2C%20Jl.%20Diponegoro%20No.%2027%2C%20Citarum%2C%20Bandung%20Wetan%2C%20Kota%20Bandung",
+      "checkedAt": "2026-10-30",
+      "_verifikasi": {
+        "dicek": "2026-10-30",
+        "googleMapsListing": "https://www.google.com/maps/place/Plataran+Bandung/@-6.9009228,107.6174078,17z/data=!3m1!4b1!4m6!3m5!1s0x2e68e707b75dbcc9:0x49b15320016adc23!8m2!3d-6.9009228!4d107.6174078!16s%2Fg%2F11k9nzd7l4",
+        "asal": "Bukan dari Appendix A; ditambahkan 30 Okt 2026 dari panduan kuliner tertulis (lihat sourceUrl).",
+        "catatan": [
+          "What's New Indonesia (14 Okt 2025): Jl. Diponegoro No. 27; disebut \"fine dining restaurant\"; curated international heritage cuisines.",
+          "Listing Google Maps: Fine dining restaurant, 4,8 dari 1.239 ulasan, buka setiap hari 11.00–22.00.",
+          "Google Maps, dibuka 30 Okt 2026 dengan login akun Google: \"harga per orang\" Rp250.000+ (laporan pengunjung). Pita harga 3 karena batas bawahnya saja sudah di atas Rp 70k."
+        ]
+      }
+    },
+    {
+      "id": "kurasi-jung-chan-dining",
+      "name": "Jung Chan Dining",
+      "tier": 1,
+      "source": "kurasi",
+      "sourceUrl": "https://whatsnewindonesia.com/bandung/ultimate-guide/best-fine-dining-restaurants-bandung",
+      "lat": -6.8606223,
+      "lng": 107.633656,
+      "locationSource": "user-pin",
+      "locationPrecision": "point",
+      "area": "dago",
+      "address": "Jl. Bukit Pakar Timur No. 76E, Ciburial, Cimenyan, Kabupaten Bandung",
+      "jenis": "fine-dining",
+      "masakan": [
+        "korea"
+      ],
+      "rasa": [],
+      "harga": 3,
+      "hargaTeks": "Rp 250k+/orang (Google Maps)",
+      "jamBuka": "Rab–Jum 19.00–22.22 · Sab 18.00–21.21 · Min–Sel tutup",
+      "cocok": [],
+      "signature": "Hidangan Korea berbahan fermentasi",
+      "deskripsi": "Disebut restoran fine dining Korea pertama di Indonesia, fokus pada bahan fermentasi. Hanya enam kursi, jadi sebaiknya reservasi.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Jung%20Chan%20Dining%2C%20Jl.%20Bukit%20Pakar%20Timur%20No.%2076E%2C%20Ciburial%2C%20Cimenyan%2C%20Kabupaten%20Bandung",
+      "checkedAt": "2026-10-30",
+      "_verifikasi": {
+        "dicek": "2026-10-30",
+        "googleMapsListing": "https://www.google.com/maps/place/Jung+Chan+Dining/@-6.8606223,107.633656,17z/data=!3m1!4b1!4m6!3m5!1s0x2e68e74e3d374143:0xef516c35ca4f613c!8m2!3d-6.8606223!4d107.633656!16s%2Fg%2F11rvdfjbw5",
+        "asal": "Bukan dari Appendix A; ditambahkan 30 Okt 2026 dari panduan kuliner tertulis (lihat sourceUrl).",
+        "catatan": [
+          "What's New Indonesia (14 Okt 2025): Jl. Bukit Pakar Timur No. 76E; \"the first Korean fine dining restaurant in Indonesia\"; bahan fermentasi; enam kursi, sebaiknya reservasi; menyebut Kamis–Minggu malam.",
+          "Listing Google Maps: Fine dining restaurant, 5,0 dari 269 ulasan, Rabu–Jumat 19.00–22.22, Sabtu 18.00–21.21, Minggu–Selasa tutup (dipakai yang di listing).",
+          "Area diset manual ke Dago: di perbukitan Dago Pakar, seperti Kopi Selasar Sunaryo dan Cafe D'Pakar.",
+          "Google Maps, dibuka 30 Okt 2026 dengan login akun Google: \"harga per orang\" Rp250.000+ (laporan pengunjung). Pita harga 3 karena batas bawahnya saja sudah di atas Rp 70k."
+        ]
+      }
+    },
+    {
+      "id": "kurasi-mmbs-restaurant",
+      "name": "MMBS (Mari Merangkai Bunga Seroja)",
+      "tier": 1,
+      "source": "kurasi",
+      "sourceUrl": "https://whatsnewindonesia.com/bandung/ultimate-guide/best-fine-dining-restaurants-bandung",
+      "lat": -6.895995,
+      "lng": 107.6079666,
+      "locationSource": "user-pin",
+      "locationPrecision": "point",
+      "area": "kota-lain",
+      "address": "Jl. Pelesiran No. 28, Tamansari, Coblong, Kota Bandung",
+      "jenis": "fine-dining",
+      "masakan": [
+        "sunda"
+      ],
+      "rasa": [],
+      "harga": 3,
+      "hargaTeks": "Bayar seikhlasnya; pengunjung: Rp 175–200k/orang (Google Maps)",
+      "jamBuka": "Sab–Kam 11.00–20.00 · Jum 14.00–20.00",
+      "cocok": [],
+      "deskripsi": "Fine dining Sunda modern di Jalan Pelesiran, hanya 16 kursi, dengan sistem bayar seikhlasnya.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=MMBS%20(Mari%20Merangkai%20Bunga%20Seroja)%2C%20Jl.%20Pelesiran%20No.%2028%2C%20Tamansari%2C%20Coblong%2C%20Kota%20Bandung",
+      "checkedAt": "2026-10-30",
+      "_verifikasi": {
+        "dicek": "2026-10-30",
+        "googleMapsListing": "https://www.google.com/maps/place/MMBS+(Mari+Merangkai+Bunga+Seroja)/@-6.895995,107.6079666,17z/data=!3m1!4b1!4m6!3m5!1s0x2e68e7c439b9644d:0x47b25441d8bbfa8!8m2!3d-6.895995!4d107.6079666!16s%2Fg%2F11w1qcqdm8",
+        "asal": "Bukan dari Appendix A; ditambahkan 30 Okt 2026 dari panduan kuliner tertulis (lihat sourceUrl).",
+        "catatan": [
+          "What's New Indonesia (14 Okt 2025): Jl. Pelesiran No. 28; \"modern Sundanese fine dining\"; 16 kursi; sistem pay-as-you-wish; menu Betawi pada Kamis–Sabtu saat menu khusus.",
+          "Listing Google Maps: Indonesian restaurant, 4,8 dari 76 ulasan, Sabtu–Kamis 11.00–20.00, Jumat 14.00–20.00.",
+          "Google Maps, dibuka 30 Okt 2026 dengan login akun Google: \"harga per orang\" Rp175.000–200.000 (laporan pengunjung). Pita harga 3 dari titik tengah kisaran (Rp 187,5k).",
+          "Sistemnya bayar seikhlasnya (What's New Indonesia), jadi kisaran Google Maps adalah yang dilaporkan pengunjung, bukan harga tetap; teks harga di aplikasi menyebut keduanya."
+        ]
+      }
+    },
+    {
+      "id": "kurasi-karbon-dago-pakar",
+      "name": "Karbon",
+      "tier": 1,
+      "source": "kurasi",
+      "sourceUrl": "https://whatsnewindonesia.com/bandung/ultimate-guide/best-fine-dining-restaurants-bandung",
+      "lat": -6.8666334,
+      "lng": 107.628834,
+      "locationSource": "user-pin",
+      "locationPrecision": "point",
+      "area": "dago",
+      "address": "Jl. Raya Resort Dago Pakar Raya No. 3, Ciburial, Cimenyan, Bandung",
+      "jenis": "fine-dining",
+      "masakan": [],
+      "rasa": [],
+      "harga": 3,
+      "hargaTeks": "Rp 250k+/orang (Google Maps)",
+      "jamBuka": "Rab–Kam, Min 17.00–01.00 · Jum–Sab 17.00–02.00 · Sen–Sel tutup",
+      "cocok": [],
+      "signature": "Daging bakar di api terbuka",
+      "deskripsi": "Pengalaman fine dining dengan masakan api terbuka, termasuk daging bakar arang, di Resort Dago Pakar.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Karbon%2C%20Jl.%20Raya%20Resort%20Dago%20Pakar%20Raya%20No.%203%2C%20Ciburial%2C%20Cimenyan%2C%20Bandung",
+      "checkedAt": "2026-10-30",
+      "_verifikasi": {
+        "dicek": "2026-10-30",
+        "googleMapsListing": "https://www.google.com/maps/place/Karbon/@-6.8666334,107.628834,17z/data=!3m1!4b1!4m6!3m5!1s0x2e68e79b448629a5:0x7d9f975563af02b9!8m2!3d-6.8666334!4d107.628834!16s%2Fg%2F11yggjxzrp",
+        "asal": "Bukan dari Appendix A; ditambahkan 30 Okt 2026 dari panduan kuliner tertulis (lihat sourceUrl).",
+        "catatan": [
+          "What's New Indonesia (14 Okt 2025): Jl. Raya Resort Dago Pakar Raya No. 3; \"fine dining experience\"; masakan api terbuka, daging bakar arang.",
+          "Listing Google Maps: Barbecue restaurant, 4,7 dari 270 ulasan, Rabu–Kamis dan Minggu 17.00–01.00, Jumat–Sabtu 17.00–02.00, Senin–Selasa tutup.",
+          "Area diset manual ke Dago: di perbukitan Dago Pakar.",
+          "Google Maps, dibuka 30 Okt 2026 dengan login akun Google: \"harga per orang\" Rp250.000+ (laporan pengunjung). Pita harga 3 karena batas bawahnya saja sudah di atas Rp 70k."
+        ]
+      }
+    },
+    {
+      "id": "kurasi-braci-bandung",
+      "name": "Braci",
+      "tier": 1,
+      "source": "kurasi",
+      "sourceUrl": "https://whatsnewindonesia.com/bandung/ultimate-guide/best-fine-dining-restaurants-bandung",
+      "lat": -6.900191,
+      "lng": 107.6116829,
+      "locationSource": "user-pin",
+      "locationPrecision": "point",
+      "area": "dago",
+      "address": "Jl. Sulanjana No. 5, Tamansari, Bandung Wetan, Kota Bandung",
+      "jenis": "fine-dining",
+      "masakan": [
+        "barat"
+      ],
+      "rasa": [],
+      "harga": 3,
+      "hargaTeks": "Menu utama Rp 59–220k++ (foto menu Jun 2026)",
+      "jamBuka": "Min–Rab 09.00–00.00 · Kam–Sab 09.00–01.00",
+      "cocok": [],
+      "deskripsi": "Casual fine dining di Jalan Sulanjana dengan pengaruh Italia, Asia, dan Barat; pas untuk acara khusus.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Braci%2C%20Jl.%20Sulanjana%20No.%205%2C%20Tamansari%2C%20Bandung%20Wetan%2C%20Kota%20Bandung",
+      "checkedAt": "2026-10-30",
+      "_verifikasi": {
+        "dicek": "2026-10-30",
+        "googleMapsListing": "https://www.google.com/maps/place/Braci+by+Matoa+Group/@-6.900191,107.6116829,17z/data=!3m1!4b1!4m6!3m5!1s0x2e68e700183520ab:0xabcf7ceba52e5323!8m2!3d-6.900191!4d107.6116829!16s%2Fg%2F11wn11jf81",
+        "asal": "Bukan dari Appendix A; ditambahkan 30 Okt 2026 dari panduan kuliner tertulis (lihat sourceUrl).",
+        "catatan": [
+          "What's New Indonesia (14 Okt 2025): Jl. Sulanjana No. 5; \"casual fine dining and special occasions\"; pengaruh Asia, Italia, dan Barat.",
+          "Listing Google Maps \"Braci by Matoa Group\": Italian restaurant, 4,8 dari 2.302 ulasan, Minggu–Rabu 09.00–00.00, Kamis–Sabtu 09.00–01.00.",
+          "Foto menu di listing Google Maps (Jun 2026; harga dalam ribuan rupiah, belum termasuk pajak 10% dan servis 5%): Asian Rp59–148 ribu, pasta Rp69–139 ribu, Western Rp70–220 ribu. Google Maps tidak menampilkan \"harga per orang\", jadi pita harga 3 diambil dari titik tengah harga menu utama (Rp 139,5k)."
+        ]
+      }
+    }
+  ]
+}
